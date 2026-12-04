@@ -1,7 +1,7 @@
 {
  "schema": "epicenter/1",
- "generatedAt": "2026-12-04T19:12:59.413Z",
- "generatedAtPT": "Dec 4, 11:12 am PT",
+ "generatedAt": "2026-12-04T20:16:39.119Z",
+ "generatedAtPT": "Dec 4, 12:16 pm PT",
  "about": "Which Collector Crypt gacha machine gives a bankroll the best chance to double before it runs out, from 30,000 simulated sessions per bankroll, selling every card back instantly. Every machine loses money on average; this only ranks them against each other. Not financial advice.",
  "site": "https://epicenter.saprozoic.dev",
  "source": {
@@ -48,10 +48,10 @@
    "name": "Pokemon $5000",
    "packPriceUsd": 5000,
    "buybackPct": 93.0,
-   "sustainPct": 96.47,
-   "floorLossUsd": 1568.12,
+   "sustainPct": 96.4,
+   "floorLossUsd": 1570.55,
    "stepUpUsd": 1527.52,
-   "hitSizeUsd": 18884
+   "hitSizeUsd": 18852
   },
   {
    "code": "dragonball_100",
@@ -68,9 +68,9 @@
    "name": "Watch $250",
    "packPriceUsd": 250,
    "buybackPct": 90.0,
-   "sustainPct": 95.93,
+   "sustainPct": 96.01,
    "floorLossUsd": 92.67,
-   "stepUpUsd": 98.61,
+   "stepUpUsd": 99.65,
    "hitSizeUsd": 1042
   },
   {
@@ -84,6 +84,16 @@
    "hitSizeUsd": 407
   },
   {
+   "code": "ewatch_500",
+   "name": "Watch $500",
+   "packPriceUsd": 500,
+   "buybackPct": 93.0,
+   "sustainPct": 95.2,
+   "floorLossUsd": 190.66,
+   "stepUpUsd": 22.14,
+   "hitSizeUsd": 2791
+  },
+  {
    "code": "riftbound_100",
    "name": "Riftbound 100",
    "packPriceUsd": 100,
@@ -92,16 +102,6 @@
    "floorLossUsd": 33.05,
    "stepUpUsd": 20.54,
    "hitSizeUsd": 417
-  },
-  {
-   "code": "ewatch_500",
-   "name": "Watch $500",
-   "packPriceUsd": 500,
-   "buybackPct": 93.0,
-   "sustainPct": 95.13,
-   "floorLossUsd": 191.05,
-   "stepUpUsd": 21.62,
-   "hitSizeUsd": 2792
   },
   {
    "code": "riftbound_50",
@@ -118,9 +118,9 @@
    "name": "Sports $500",
    "packPriceUsd": 500,
    "buybackPct": 93.0,
-   "sustainPct": 94.85,
-   "floorLossUsd": 183.95,
-   "stepUpUsd": 140.87,
+   "sustainPct": 94.88,
+   "floorLossUsd": 183.81,
+   "stepUpUsd": 140.92,
    "hitSizeUsd": 2181
   },
   {
@@ -164,13 +164,23 @@
    "hitSizeUsd": 1028
   },
   {
+   "code": "baseball_100",
+   "name": "Baseball $100",
+   "packPriceUsd": 100,
+   "buybackPct": 90.0,
+   "sustainPct": 94.6,
+   "floorLossUsd": 35.0,
+   "stepUpUsd": 22.69,
+   "hitSizeUsd": 426
+  },
+  {
    "code": "pokemon_100",
    "name": "Bronze $100",
    "packPriceUsd": 100,
    "buybackPct": 90.0,
    "sustainPct": 94.59,
    "floorLossUsd": 30.63,
-   "stepUpUsd": 21.86,
+   "stepUpUsd": 21.85,
    "hitSizeUsd": 416
   },
   {
@@ -178,8 +188,8 @@
    "name": "Football $100",
    "packPriceUsd": 100,
    "buybackPct": 90.0,
-   "sustainPct": 94.56,
-   "floorLossUsd": 34.12,
+   "sustainPct": 94.59,
+   "floorLossUsd": 34.08,
    "stepUpUsd": 19.86,
    "hitSizeUsd": 423
   },
@@ -188,19 +198,19 @@
    "name": "Basketball $100",
    "packPriceUsd": 100,
    "buybackPct": 90.0,
-   "sustainPct": 94.55,
+   "sustainPct": 94.57,
    "floorLossUsd": 35.8,
-   "stepUpUsd": 18.49,
+   "stepUpUsd": 18.52,
    "hitSizeUsd": 454
   },
   {
-   "code": "baseball_100",
-   "name": "Baseball $100",
+   "code": "sports_100",
+   "name": "Sports $100",
    "packPriceUsd": 100,
    "buybackPct": 90.0,
    "sustainPct": 94.54,
-   "floorLossUsd": 35.05,
-   "stepUpUsd": 22.65,
+   "floorLossUsd": 35.89,
+   "stepUpUsd": 25.79,
    "hitSizeUsd": 426
   },
   {
@@ -214,22 +224,12 @@
    "hitSizeUsd": 1098
   },
   {
-   "code": "sports_100",
-   "name": "Sports $100",
-   "packPriceUsd": 100,
-   "buybackPct": 90.0,
-   "sustainPct": 94.51,
-   "floorLossUsd": 35.91,
-   "stepUpUsd": 25.78,
-   "hitSizeUsd": 426
-  },
-  {
    "code": "soccer_250",
    "name": "Soccer $250",
    "packPriceUsd": 250,
    "buybackPct": 90.0,
    "sustainPct": 94.51,
-   "floorLossUsd": 93.53,
+   "floorLossUsd": 93.55,
    "stepUpUsd": 52.45,
    "hitSizeUsd": 1169
   },
@@ -258,70 +258,60 @@
    "name": "Football $250",
    "packPriceUsd": 250,
    "buybackPct": 90.0,
-   "sustainPct": 94.49,
+   "sustainPct": 94.48,
    "floorLossUsd": 84.8,
    "stepUpUsd": 7.25,
    "hitSizeUsd": 1217
-  },
-  {
-   "code": "soccer_50",
-   "name": "Soccer $50",
-   "packPriceUsd": 50,
-   "buybackPct": 90.0,
-   "sustainPct": 94.49,
-   "floorLossUsd": 18.79,
-   "stepUpUsd": 14.53,
-   "hitSizeUsd": 219
-  },
-  {
-   "code": "soccer_100",
-   "name": "Soccer $100",
-   "packPriceUsd": 100,
-   "buybackPct": 90.0,
-   "sustainPct": 94.46,
-   "floorLossUsd": 37.17,
-   "stepUpUsd": 24.04,
-   "hitSizeUsd": 451
   },
   {
    "code": "pokemon_250",
    "name": "Pokemon $250",
    "packPriceUsd": 250,
    "buybackPct": 90.0,
-   "sustainPct": 94.45,
+   "sustainPct": 94.44,
    "floorLossUsd": 85.18,
-   "stepUpUsd": -4.24,
+   "stepUpUsd": -4.3,
    "hitSizeUsd": 1267
+  },
+  {
+   "code": "soccer_50",
+   "name": "Soccer $50",
+   "packPriceUsd": 50,
+   "buybackPct": 90.0,
+   "sustainPct": 94.43,
+   "floorLossUsd": 18.8,
+   "stepUpUsd": 14.45,
+   "hitSizeUsd": 219
   },
   {
    "code": "baseball_250",
    "name": "Baseball $250",
    "packPriceUsd": 250,
    "buybackPct": 90.0,
-   "sustainPct": 94.43,
+   "sustainPct": 94.41,
    "floorLossUsd": 85.09,
    "stepUpUsd": 2.28,
-   "hitSizeUsd": 1239
+   "hitSizeUsd": 1238
+  },
+  {
+   "code": "soccer_100",
+   "name": "Soccer $100",
+   "packPriceUsd": 100,
+   "buybackPct": 90.0,
+   "sustainPct": 94.39,
+   "floorLossUsd": 37.24,
+   "stepUpUsd": 23.93,
+   "hitSizeUsd": 451
   },
   {
    "code": "pokemon_25",
    "name": "Starter $25",
    "packPriceUsd": 25,
    "buybackPct": 85.0,
-   "sustainPct": 93.79,
-   "floorLossUsd": 6.54,
-   "stepUpUsd": 3.44,
+   "sustainPct": 93.81,
+   "floorLossUsd": 6.55,
+   "stepUpUsd": 3.49,
    "hitSizeUsd": 78
-  },
-  {
-   "code": "pokemon_50",
-   "name": "Elite $50",
-   "packPriceUsd": 50,
-   "buybackPct": 85.0,
-   "sustainPct": 93.72,
-   "floorLossUsd": 15.65,
-   "stepUpUsd": 7.42,
-   "hitSizeUsd": 215
   },
   {
    "code": "e10_10",
@@ -354,6 +344,16 @@
    "hitSizeUsd": 205
   },
   {
+   "code": "pokemon_50",
+   "name": "Elite $50",
+   "packPriceUsd": 50,
+   "buybackPct": 85.0,
+   "sustainPct": 93.39,
+   "floorLossUsd": 15.87,
+   "stepUpUsd": 7.42,
+   "hitSizeUsd": 215
+  },
+  {
    "code": "anime_75",
    "name": "Anime $75",
    "packPriceUsd": 75,
@@ -370,7 +370,7 @@
    "best": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "chanceToDoublePct": 5.64,
+    "chanceToDoublePct": 5.66,
     "medianPacks": 1
    },
    "runnerUp": null,
@@ -387,7 +387,7 @@
    "best": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "chanceToDoublePct": 13.72,
+    "chanceToDoublePct": 13.63,
     "medianPacks": 7
    },
    "runnerUp": {
@@ -414,7 +414,7 @@
    "runnerUp": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "chanceToDoublePct": 16.5
+    "chanceToDoublePct": 16.58
    },
    "tie": true,
    "chanceToReach5000Pct": 0.28,
@@ -427,18 +427,18 @@
   {
    "bankrollUsd": 150,
    "best": {
-    "code": "dragonball_50",
-    "name": "Dragonball $50",
-    "chanceToDoublePct": 19.92,
-    "medianPacks": 14
-   },
-   "runnerUp": {
     "code": "lorcana_50",
     "name": "Lorcana $50",
-    "chanceToDoublePct": 19.83
+    "chanceToDoublePct": 19.83,
+    "medianPacks": 12
+   },
+   "runnerUp": {
+    "code": "dragonball_50",
+    "name": "Dragonball $50",
+    "chanceToDoublePct": 19.8
    },
    "tie": true,
-   "chanceToReach5000Pct": 0.68,
+   "chanceToReach5000Pct": 0.57,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
@@ -456,7 +456,7 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 20.49
+    "chanceToDoublePct": 20.5
    },
    "tie": false,
    "chanceToReach5000Pct": 0.86,
@@ -477,7 +477,7 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 20.25
+    "chanceToDoublePct": 20.48
    },
    "tie": false,
    "chanceToReach5000Pct": 1.11,
@@ -505,7 +505,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 130
+    "medianPacks": 129
    }
   },
   {
@@ -526,7 +526,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 158
+    "medianPacks": 159
    }
   },
   {
@@ -540,14 +540,14 @@
    "runnerUp": {
     "code": "pokemon_50",
     "name": "Elite $50",
-    "chanceToDoublePct": 21.51
+    "chanceToDoublePct": 21.14
    },
    "tie": false,
    "chanceToReach5000Pct": 1.95,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 189
+    "medianPacks": 190
    }
   },
   {
@@ -561,14 +561,14 @@
    "runnerUp": {
     "code": "pokemon_50",
     "name": "Elite $50",
-    "chanceToDoublePct": 21.26
+    "chanceToDoublePct": 21.01
    },
    "tie": false,
    "chanceToReach5000Pct": 2.23,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 219
+    "medianPacks": 220
    }
   },
   {
@@ -580,16 +580,16 @@
     "medianPacks": 92
    },
    "runnerUp": {
-    "code": "pokemon_50",
-    "name": "Elite $50",
-    "chanceToDoublePct": 20.8
+    "code": "riftbound_50",
+    "name": "Riftbound 50",
+    "chanceToDoublePct": 20.64
    },
    "tie": false,
    "chanceToReach5000Pct": 2.46,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 249
+    "medianPacks": 251
    }
   },
   {
@@ -601,16 +601,16 @@
     "medianPacks": 122
    },
    "runnerUp": {
-    "code": "sports_100",
-    "name": "Sports $100",
-    "chanceToDoublePct": 20.6
+    "code": "soccer_50",
+    "name": "Soccer $50",
+    "chanceToDoublePct": 20.55
    },
    "tie": true,
    "chanceToReach5000Pct": 3.08,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 312
+    "medianPacks": 311
    }
   },
   {
@@ -618,20 +618,20 @@
    "best": {
     "code": "sports_100",
     "name": "Sports $100",
-    "chanceToDoublePct": 21.33,
+    "chanceToDoublePct": 21.29,
     "medianPacks": 44
    },
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 20.71
+    "chanceToDoublePct": 20.57
    },
-   "tie": true,
-   "chanceToReach5000Pct": 2.01,
+   "tie": false,
+   "chanceToReach5000Pct": 1.99,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 374
+    "medianPacks": 373
    }
   },
   {
@@ -639,41 +639,41 @@
    "best": {
     "code": "sports_100",
     "name": "Sports $100",
-    "chanceToDoublePct": 21.7,
+    "chanceToDoublePct": 21.78,
     "medianPacks": 54
    },
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 21.05
+    "chanceToDoublePct": 21.34
    },
    "tie": true,
-   "chanceToReach5000Pct": 2.43,
+   "chanceToReach5000Pct": 2.35,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 436
+    "medianPacks": 437
    }
   },
   {
    "bankrollUsd": 900,
    "best": {
-    "code": "dragonball_50",
-    "name": "Dragonball $50",
-    "chanceToDoublePct": 21.93,
-    "medianPacks": 252
-   },
-   "runnerUp": {
     "code": "sports_100",
     "name": "Sports $100",
-    "chanceToDoublePct": 21.78
+    "chanceToDoublePct": 21.86,
+    "medianPacks": 64
+   },
+   "runnerUp": {
+    "code": "dragonball_50",
+    "name": "Dragonball $50",
+    "chanceToDoublePct": 21.76
    },
    "tie": true,
-   "chanceToReach5000Pct": 6.31,
+   "chanceToReach5000Pct": 2.74,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 500
+    "medianPacks": 501
    }
   },
   {
@@ -681,20 +681,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 22.64,
-    "medianPacks": 292
+    "chanceToDoublePct": 22.35,
+    "medianPacks": 293
    },
    "runnerUp": {
     "code": "sports_100",
     "name": "Sports $100",
-    "chanceToDoublePct": 21.34
+    "chanceToDoublePct": 21.68
    },
-   "tie": false,
-   "chanceToReach5000Pct": 7.22,
+   "tie": true,
+   "chanceToReach5000Pct": 7.21,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 562
+    "medianPacks": 564
    }
   },
   {
@@ -702,20 +702,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 22.77,
-    "medianPacks": 336
+    "chanceToDoublePct": 23.03,
+    "medianPacks": 335
    },
    "runnerUp": {
-    "code": "onepiece_250",
-    "name": "One Piece $250",
-    "chanceToDoublePct": 21.21
+    "code": "sports_100",
+    "name": "Sports $100",
+    "chanceToDoublePct": 21.26
    },
    "tie": false,
-   "chanceToReach5000Pct": 7.95,
+   "chanceToReach5000Pct": 8.05,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 628
+    "medianPacks": 627
    }
   },
   {
@@ -723,8 +723,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.0,
-    "medianPacks": 378
+    "chanceToDoublePct": 23.29,
+    "medianPacks": 382
    },
    "runnerUp": {
     "code": "dragonball_100",
@@ -732,7 +732,7 @@
     "chanceToDoublePct": 21.31
    },
    "tie": false,
-   "chanceToReach5000Pct": 9.03,
+   "chanceToReach5000Pct": 8.97,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
@@ -744,20 +744,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.18,
+    "chanceToDoublePct": 23.42,
     "medianPacks": 423
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 21.74
+    "chanceToDoublePct": 21.66
    },
    "tie": false,
-   "chanceToReach5000Pct": 9.99,
+   "chanceToReach5000Pct": 10.03,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 754
+    "medianPacks": 756
    }
   },
   {
@@ -765,20 +765,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.57,
-    "medianPacks": 470
+    "chanceToDoublePct": 23.67,
+    "medianPacks": 474
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 22.11
+    "chanceToDoublePct": 21.96
    },
    "tie": false,
-   "chanceToReach5000Pct": 10.9,
+   "chanceToReach5000Pct": 11.01,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 817
+    "medianPacks": 819
    }
   },
   {
@@ -786,20 +786,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.94,
-    "medianPacks": 519
+    "chanceToDoublePct": 23.69,
+    "medianPacks": 517
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 22.45
+    "chanceToDoublePct": 22.6
    },
    "tie": false,
-   "chanceToReach5000Pct": 12.0,
+   "chanceToReach5000Pct": 11.92,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 880
+    "medianPacks": 885
    }
   },
   {
@@ -807,20 +807,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.94,
-    "medianPacks": 570
+    "chanceToDoublePct": 23.86,
+    "medianPacks": 569
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 22.64
+    "chanceToDoublePct": 22.78
    },
    "tie": false,
-   "chanceToReach5000Pct": 13.05,
+   "chanceToReach5000Pct": 13.2,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 943
+    "medianPacks": 948
    }
   },
   {
@@ -828,20 +828,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.29,
-    "medianPacks": 622
+    "chanceToDoublePct": 24.07,
+    "medianPacks": 618
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 23.07
+    "chanceToDoublePct": 23.26
    },
    "tie": false,
-   "chanceToReach5000Pct": 14.0,
+   "chanceToReach5000Pct": 14.17,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1006
+    "medianPacks": 1010
    }
   },
   {
@@ -849,20 +849,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.37,
-    "medianPacks": 675
+    "chanceToDoublePct": 24.29,
+    "medianPacks": 668
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 23.2
+    "chanceToDoublePct": 23.14
    },
    "tie": false,
-   "chanceToReach5000Pct": 15.38,
+   "chanceToReach5000Pct": 15.28,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1072
+    "medianPacks": 1075
    }
   },
   {
@@ -870,20 +870,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.59,
+    "chanceToDoublePct": 24.54,
     "medianPacks": 728
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 23.34
+    "chanceToDoublePct": 23.24
    },
    "tie": false,
-   "chanceToReach5000Pct": 16.48,
+   "chanceToReach5000Pct": 16.35,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1135
+    "medianPacks": 1139
    }
   },
   {
@@ -891,20 +891,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.42,
-    "medianPacks": 776
+    "chanceToDoublePct": 24.58,
+    "medianPacks": 786
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 23.71
+    "chanceToDoublePct": 23.46
    },
    "tie": false,
-   "chanceToReach5000Pct": 17.74,
+   "chanceToReach5000Pct": 17.87,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1201
+    "medianPacks": 1204
    }
   },
   {
@@ -912,16 +912,16 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.3,
-    "medianPacks": 840
+    "chanceToDoublePct": 24.2,
+    "medianPacks": 841
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 23.43
+    "chanceToDoublePct": 23.46
    },
    "tie": false,
-   "chanceToReach5000Pct": 18.57,
+   "chanceToReach5000Pct": 18.67,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
@@ -933,20 +933,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.15,
-    "medianPacks": 896
+    "chanceToDoublePct": 24.26,
+    "medianPacks": 902
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 23.34
+    "chanceToDoublePct": 23.41
    },
    "tie": false,
-   "chanceToReach5000Pct": 19.94,
+   "chanceToReach5000Pct": 20.04,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1329
+    "medianPacks": 1330
    }
   },
   {
@@ -954,20 +954,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.13,
-    "medianPacks": 957
+    "chanceToDoublePct": 23.95,
+    "medianPacks": 961
    },
    "runnerUp": {
-    "code": "baseball_250",
-    "name": "Baseball $250",
-    "chanceToDoublePct": 23.5
+    "code": "football_250",
+    "name": "Football $250",
+    "chanceToDoublePct": 23.3
    },
    "tie": true,
-   "chanceToReach5000Pct": 21.25,
+   "chanceToReach5000Pct": 20.99,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1392
+    "medianPacks": 1393
    }
   },
   {
@@ -975,16 +975,16 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.72,
-    "medianPacks": 1022
+    "chanceToDoublePct": 23.91,
+    "medianPacks": 1018
    },
    "runnerUp": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.45
+    "chanceToDoublePct": 23.52
    },
    "tie": true,
-   "chanceToReach5000Pct": 22.27,
+   "chanceToReach5000Pct": 22.47,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
@@ -994,43 +994,43 @@
   {
    "bankrollUsd": 2500,
    "best": {
-    "code": "dragonball_50",
-    "name": "Dragonball $50",
-    "chanceToDoublePct": 23.51,
-    "medianPacks": 1071
-   },
-   "runnerUp": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.41
+    "chanceToDoublePct": 23.63,
+    "medianPacks": 58
+   },
+   "runnerUp": {
+    "code": "dragonball_50",
+    "name": "Dragonball $50",
+    "chanceToDoublePct": 23.62
    },
    "tie": true,
-   "chanceToReach5000Pct": 23.51,
+   "chanceToReach5000Pct": 23.63,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1521
+    "medianPacks": 1524
    }
   },
   {
    "bankrollUsd": 2600,
    "best": {
-    "code": "baseball_250",
-    "name": "Baseball $250",
-    "chanceToDoublePct": 23.67,
-    "medianPacks": 63
-   },
-   "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.35
+    "chanceToDoublePct": 23.49,
+    "medianPacks": 1138
+   },
+   "runnerUp": {
+    "code": "baseball_250",
+    "name": "Baseball $250",
+    "chanceToDoublePct": 23.46
    },
    "tie": true,
-   "chanceToReach5000Pct": 24.76,
+   "chanceToReach5000Pct": 25.05,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1587
+    "medianPacks": 1584
    }
   },
   {
@@ -1038,16 +1038,16 @@
    "best": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.68,
+    "chanceToDoublePct": 23.71,
     "medianPacks": 66
    },
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.1
+    "chanceToDoublePct": 23.09
    },
    "tie": true,
-   "chanceToReach5000Pct": 25.9,
+   "chanceToReach5000Pct": 25.85,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
@@ -1059,20 +1059,20 @@
    "best": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.8,
+    "chanceToDoublePct": 23.76,
     "medianPacks": 71
    },
    "runnerUp": {
-    "code": "football_250",
-    "name": "Football $250",
-    "chanceToDoublePct": 22.89
+    "code": "dragonball_50",
+    "name": "Dragonball $50",
+    "chanceToDoublePct": 22.91
    },
    "tie": false,
-   "chanceToReach5000Pct": 27.23,
+   "chanceToReach5000Pct": 27.15,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1713
+    "medianPacks": 1718
    }
   },
   {
@@ -1080,20 +1080,20 @@
    "best": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.77,
-    "medianPacks": 75
+    "chanceToDoublePct": 23.89,
+    "medianPacks": 74
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 22.68
+    "chanceToDoublePct": 22.5
    },
    "tie": false,
-   "chanceToReach5000Pct": 28.4,
+   "chanceToReach5000Pct": 28.24,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1779
+    "medianPacks": 1783
    }
   },
   {
@@ -1101,20 +1101,20 @@
    "best": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.94,
+    "chanceToDoublePct": 23.72,
     "medianPacks": 79
    },
    "runnerUp": {
     "code": "football_250",
     "name": "Football $250",
-    "chanceToDoublePct": 22.89
+    "chanceToDoublePct": 22.81
    },
    "tie": false,
    "chanceToReach5000Pct": 29.78,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1841
+    "medianPacks": 1842
    }
   },
   {
@@ -1131,15 +1131,15 @@
     "chanceToDoublePct": 22.13
    },
    "tie": false,
-   "chanceToReach5000Pct": 36.77
+   "chanceToReach5000Pct": 36.84
   },
   {
    "bankrollUsd": 4000,
    "best": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 23.53,
-    "medianPacks": 89
+    "chanceToDoublePct": 23.32,
+    "medianPacks": 90
    },
    "runnerUp": {
     "code": "dragonball_250",
@@ -1147,30 +1147,30 @@
     "chanceToDoublePct": 22.37
    },
    "tie": false,
-   "chanceToReach5000Pct": 44.19
+   "chanceToReach5000Pct": 44.53
   },
   {
    "bankrollUsd": 4500,
    "best": {
     "code": "baseball_250",
     "name": "Baseball $250",
-    "chanceToDoublePct": 22.73,
-    "medianPacks": 108
+    "chanceToDoublePct": 22.67,
+    "medianPacks": 109
    },
    "runnerUp": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 22.39
+    "chanceToDoublePct": 22.46
    },
    "tie": true,
-   "chanceToReach5000Pct": 53.81
+   "chanceToReach5000Pct": 53.93
   },
   {
    "bankrollUsd": 5000,
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 24.35,
+    "chanceToDoublePct": 24.42,
     "medianPacks": 36
    },
    "runnerUp": {
@@ -1185,7 +1185,7 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 26.9,
+    "chanceToDoublePct": 26.95,
     "medianPacks": 44
    },
    "runnerUp": {
@@ -1200,8 +1200,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 28.25,
-    "medianPacks": 53
+    "chanceToDoublePct": 28.41,
+    "medianPacks": 54
    },
    "runnerUp": {
     "code": "onepiece_1000",
@@ -1215,8 +1215,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 28.86,
-    "medianPacks": 63
+    "chanceToDoublePct": 28.92,
+    "medianPacks": 64
    },
    "runnerUp": {
     "code": "pokemon_1000",
@@ -1230,7 +1230,7 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 29.03,
+    "chanceToDoublePct": 29.09,
     "medianPacks": 74
    },
    "runnerUp": {
@@ -1245,7 +1245,7 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 29.03,
+    "chanceToDoublePct": 29.22,
     "medianPacks": 85
    },
    "runnerUp": {
@@ -1260,8 +1260,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 28.72,
-    "medianPacks": 108
+    "chanceToDoublePct": 28.88,
+    "medianPacks": 109
    },
    "runnerUp": {
     "code": "pokemon_1000",
@@ -1275,8 +1275,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 28.14,
-    "medianPacks": 135
+    "chanceToDoublePct": 28.36,
+    "medianPacks": 136
    },
    "runnerUp": {
     "code": "pokemon_1000",
@@ -1290,8 +1290,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 27.79,
-    "medianPacks": 167
+    "chanceToDoublePct": 27.96,
+    "medianPacks": 168
    },
    "runnerUp": {
     "code": "pokemon_1000",
@@ -1305,8 +1305,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 26.84,
-    "medianPacks": 211
+    "chanceToDoublePct": 27.23,
+    "medianPacks": 209
    },
    "runnerUp": {
     "code": "pokemon_1000",
@@ -1320,8 +1320,8 @@
    "best": {
     "code": "ewatch_500",
     "name": "Watch $500",
-    "chanceToDoublePct": 25.79,
-    "medianPacks": 254
+    "chanceToDoublePct": 26.07,
+    "medianPacks": 255
    },
    "runnerUp": {
     "code": "pokemon_1000",
