@@ -290,6 +290,20 @@ td.pick{font-weight:700;color:var(--zc)}
 .stale{color:var(--warn);font-weight:600}
 .tiemark{font-size:11.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 5px;margin-left:8px;vertical-align:1px}
 .reconpill,.thinpill{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 6px;border-radius:3px;background:var(--a-bg);color:var(--a);margin-left:8px;vertical-align:1px}
+#otbl tr.top td{background:var(--c-bg)}
+#otbl tr.top td:first-child{color:var(--c)}
+#otbl tr.off td{color:var(--faint)}
+#otbl td.gap{color:var(--muted)}
+#otbl .pickpill{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 6px;border-radius:3px;background:var(--c-bg);color:var(--c);border:1px solid var(--c);vertical-align:1px}
+#otbl thead th{padding:0}
+#otbl .sortbtn{all:unset;box-sizing:border-box;display:flex;justify-content:flex-end;align-items:center;gap:6px;width:100%;padding:10px 14px;cursor:pointer;font:inherit;color:inherit}
+#otbl th:first-child .sortbtn{justify-content:flex-start}
+#otbl .sortbtn:hover{background:var(--sunk)}
+#otbl .sortbtn:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+#otbl .sortbtn::after{content:"\2195";font-size:11px;color:var(--faint);opacity:.6}
+#otbl th[aria-sort="ascending"] .sortbtn::after{content:"\25B2";color:var(--acc);opacity:1}
+#otbl th[aria-sort="descending"] .sortbtn::after{content:"\25BC";color:var(--acc);opacity:1}
+#otbl td.mf-empty{text-align:center;color:var(--muted);padding:28px 14px;white-space:normal}
 #etbl tr.top td{background:var(--c-bg)}
 #etbl tr.top td:first-child{color:var(--c)}
 #etbl tr.off td{color:var(--muted)}
@@ -389,7 +403,7 @@ __CALLOUTS__
 
 <div class="mainpane">
 <nav class="toc"><div class="tabrow" role="tablist" aria-label="Sections">
-  <button class="tab" role="tab" id="tab-table" aria-controls="table" data-tab="table">Full table</button><button class="tab" role="tab" id="tab-epics" aria-controls="epics" data-tab="epics">Epics</button><button class="tab" role="tab" id="tab-machines" aria-controls="machines" data-tab="machines">All machines</button><button class="tab" role="tab" id="tab-about" aria-controls="about" data-tab="about">About the data</button>
+  <button class="tab" role="tab" id="tab-table" aria-controls="table" data-tab="table">Full table</button><button class="tab" role="tab" id="tab-epics" aria-controls="epics" data-tab="epics">Epics</button><button class="tab" role="tab" id="tab-odds" aria-controls="odds" data-tab="odds">Odds by machine</button><button class="tab" role="tab" id="tab-machines" aria-controls="machines" data-tab="machines">All machines</button><button class="tab" role="tab" id="tab-about" aria-controls="about" data-tab="about">About the data</button>
 </div></nav>
 
 <main>
@@ -427,6 +441,29 @@ __CALLOUTS__
     <tbody></tbody>
   </table></div>
   <p class="note"><span class="tiemark" style="margin-left:0">TIE</span> = within sim noise (2 std errors) &rarr; interchangeable. Median packs = typical session; the avg runs 3&ndash;7&times; higher (early epics). <b>Above $3k:</b> sessions stop at 2&times; or bust; machines only simmed up to 100 packs of bankroll.</p>
+</section>
+
+<section id="odds" role="tabpanel" aria-labelledby="tab-odds" tabindex="0">
+  <div class="shead"><h2>Every machine at your bankroll</h2><span class="eyebrow" id="osortnote">Uses your bankroll (left) &middot; click a column to sort</span></div>
+  <p class="panel esum" id="osum"></p>
+  <details class="keybox" open><summary><span>Column key</span><span class="ch-i" aria-hidden="true"></span></summary>
+  <dl class="defs">
+    <div class="term sim"><dt>Reach 2&times;</dt><dd>How often a session doubles your bankroll before you can&rsquo;t buy a pack. The column shows the target, e.g. Reach $1,000 at $500.</dd></div>
+    <div class="term sim"><dt>Reach $5,000</dt><dd>How often a session ever reaches $5,000. Shown for bankrolls under $5k.</dd></div>
+    <div class="term sim"><dt>Median packs</dt><dd>Packs a typical session lasts. Half run shorter, half longer.</dd></div>
+    <div class="term sim"><dt>Vs the pick</dt><dd>Points behind the best machine on Reach 2&times;. <span class="tiemark" style="margin-left:0">TIE</span> = within sim noise, play either.</dd></div>
+  </dl>
+  </details>
+  <div class="mfilters">
+    <div class="mf-row"><span class="mf-lab" id="ofCatLab">Category</span><div class="chips" id="ofCat" role="group" aria-labelledby="ofCatLab"></div></div>
+    <div class="mf-row"><span class="mf-lab" id="ofPackLab">Pack</span><div class="chips" id="ofPack" role="group" aria-labelledby="ofPackLab"></div></div>
+    <div class="mf-foot"><span class="mf-count" id="ofCount" aria-live="polite"></span><button type="button" class="mf-reset" id="ofReset">Reset filters &amp; sort</button></div>
+  </div>
+  <div class="tblbox"><table id="otbl">
+    <thead><tr><th data-k="n">Machine</th><th data-k="cost">Pack</th><th data-k="p2" data-term="reach 2&times;" id="oHead2">Reach 2&times;</th><th data-k="k1" data-term="reach $5,000">Reach $5,000</th><th data-k="md">Median packs</th><th data-k="gap" data-term="vs the pick">Vs the pick</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note">Same 30,000 simulated sessions per machine and bankroll as the Full table, selling every card back instantly. Bankrolls between rows use the nearest simulated one. Greyed rows weren&rsquo;t simulated: the pack costs more than your bankroll, or (above $3k) your bankroll is over 100 packs. Every machine loses on average; this only compares them.</p>
 </section>
 
 <section id="machines" role="tabpanel" aria-labelledby="tab-machines" tabindex="0">
@@ -670,9 +707,88 @@ function drawEpic(v){
       `~<b>${Math.round(r.pulls).toLocaleString()} pulls</b>, <b>${pct(r.ch)}</b> chance, $${Math.round(r.m.eavg).toLocaleString()} avg epic.`;
   } else { esum.innerHTML=''; }
 }
+// ---- Odds by machine: every machine at the typed bankroll, with filters + sorting ----
+const G=D.grid, ob=document.querySelector('#otbl tbody'), osum=document.getElementById('osum');
+const OSORT={n:['asc','machine'],cost:['asc','pack price'],p2:['desc','chance to double'],k1:['desc','chance of $5,000'],md:['desc','median packs'],gap:['desc','gap to the pick']};
+const ODEF={cats:[],packs:[],sort:null,dir:null};
+let OF;try{OF=Object.assign({},ODEF,JSON.parse(localStorage.getItem('epi-odds')||'{}'));}catch(e){OF={...ODEF};}
+const saveOF=()=>{try{localStorage.setItem('epi-odds',JSON.stringify(OF));}catch(e){}};
+let oLast=NaN;
+function oChips(el,items,key,label){
+  el.innerHTML='';
+  items.forEach(v=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.v=String(v);b.textContent=label(v);
+    b.onclick=()=>{const a=OF[key],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);saveOF();drawOdds(oLast);};el.appendChild(b);});
+}
+oChips(document.getElementById('ofCat'),mCats,'cats',v=>v);
+oChips(document.getElementById('ofPack'),mPacks,'packs',v=>money(v));
+document.querySelectorAll('#otbl thead th').forEach(th=>{
+  const b=document.createElement('button');b.type='button';b.className='sortbtn';b.innerHTML=th.innerHTML;th.textContent='';th.appendChild(b);
+  b.onclick=()=>{const k=th.dataset.k;
+    if(OF.sort!==k){OF.sort=k;OF.dir=OSORT[k][0];}
+    else if(OF.dir===OSORT[k][0]){OF.dir=OF.dir==='asc'?'desc':'asc';}
+    else{OF.sort=null;OF.dir=null;}
+    saveOF();drawOdds(oLast);};
+});
+document.getElementById('ofReset').onclick=()=>{OF={...ODEF,cats:[],packs:[]};try{localStorage.removeItem('epi-odds');}catch(e){}drawOdds(oLast);};
+const p1=x=>x==null?'&mdash;':(x<0.05&&x>0?'&lt;0.1%':x.toFixed(1)+'%');
+function drawOdds(v){
+  oLast=v;
+  const h2=document.querySelector('#oHead2 .sortbtn');
+  document.querySelectorAll('#ofCat .chip').forEach(b=>b.setAttribute('aria-pressed',OF.cats.includes(b.dataset.v)));
+  document.querySelectorAll('#ofPack .chip').forEach(b=>b.setAttribute('aria-pressed',OF.packs.includes(+b.dataset.v)));
+  document.querySelectorAll('#otbl thead th').forEach(th=>{if(th.dataset.k===OF.sort)th.setAttribute('aria-sort',OF.dir==='asc'?'ascending':'descending');else th.removeAttribute('aria-sort');});
+  const fon=OF.cats.length||OF.packs.length||OF.sort;
+  document.getElementById('ofReset').disabled=!fon;
+  document.getElementById('osortnote').innerHTML=OF.sort?`Sorted by ${OSORT[OF.sort][1]}${OF.dir==='asc'?' (low to high)':' (high to low)'} &middot; click again to flip`
+    :'Uses your bankroll (left) &middot; click a column to sort';
+  if(!G){ osum.innerHTML='This table appears after the next hourly update.'; ob.innerHTML=''; return; }
+  if(isNaN(v)||v<25){
+    osum.innerHTML = isNaN(v) ? 'Enter a bankroll on the left to fill this table.' : 'Below one pack &mdash; cheapest is $25 (Starter).';
+    if(h2) h2.innerHTML='Reach 2&times;'; ob.innerHTML=''; document.getElementById('ofCount').textContent=''; return;
+  }
+  const r=nearest(v), i=G.banks.indexOf(r.bank), T=D.T||30000;
+  if(h2) h2.innerHTML='Reach '+money(r.bank*2);
+  let all=D.mach.map(m=>{const c=G.m[m.n]?G.m[m.n][i]:null;
+    return {m, n:m.n, cost:m.cost, p2:c?c[0]:null, k1:c?c[1]:null, md:c?c[2]:null};});
+  const sim=all.filter(x=>x.p2!=null);
+  const top=sim.reduce((a,b)=>(!a||b.p2>a.p2)?b:a,null);
+  sim.forEach(x=>{x.gap=x.p2-top.p2;
+    const p=top.p2/100,q=x.p2/100,se=Math.sqrt(p*(1-p)/T+q*(1-q)/T);
+    x.tie=x!==top&&Math.abs(p-q)<2*se;});
+  const near = r.bank===v ? '' : ` <span class="dim n" style="font-size:13px">(nearest simulated bankroll ${money(r.bank)})</span>`;
+  osum.innerHTML=`<span class="eyebrow">At ${money(v)}${near}</span><br>`+
+    `Best: <b>${nm(top.n)}</b>, <b>${top.p2.toFixed(1)}%</b> to reach ${money(r.bank*2)}`+
+    (r.bank<5000?`, ${p1(top.k1)} to reach $5,000`:'')+`. `+
+    `${sim.length} of ${all.length} machines simulated at this bankroll.`;
+  let list=all.filter(x=>(!OF.cats.length||OF.cats.includes(catOf(x.m)))&&(!OF.packs.length||OF.packs.includes(x.cost)));
+  const k=OF.sort&&OSORT[OF.sort]?OF.sort:'p2', s=OF.sort?(OF.dir==='asc'?1:-1):-1;
+  list=[...list].sort((a,b)=>{
+    const na=a.p2==null, nb=b.p2==null; if(na!==nb) return na?1:-1;      // not simulated: always last
+    if(na) return a.cost-b.cost;
+    const x=a[k], y=b[k];
+    if(x==null||y==null) return (x==null)-(y==null)||b.p2-a.p2;
+    return (typeof x==='string'?x.localeCompare(y,undefined,{numeric:true}):x-y)*s||b.p2-a.p2;});
+  const why=x=>x.cost>r.bank?'can&rsquo;t afford':'not simmed';
+  ob.replaceChildren(...list.map(x=>{
+    const tr=document.createElement('tr');
+    if(x.p2==null){ tr.className='off';
+      tr.innerHTML=`<td style="font-weight:600">${nm(x.n)}</td><td class="n">$${x.cost.toLocaleString()}</td>`+
+        `<td class="n">&mdash;</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="n gap">${why(x)}</td>`;
+      return tr; }
+    if(x===top) tr.className='top';
+    tr.innerHTML=`<td style="font-weight:600">${nm(x.n)}</td>`+
+      `<td class="n">$${x.cost.toLocaleString()}</td>`+
+      `<td class="n" style="font-weight:600">${x.p2.toFixed(1)}%</td>`+
+      `<td class="n">${r.bank>=5000?'&mdash;':p1(x.k1)}</td>`+
+      `<td class="n dim">${x.md.toLocaleString()}</td>`+
+      `<td class="n gap">${x===top?'<span class="pickpill">PICK</span>':(x.tie?'<span class="tiemark" style="margin-left:0">TIE</span>':'&minus;'+Math.abs(x.gap).toFixed(1)+' pts')}</td>`;
+    return tr;}));
+  if(!list.length){const tr=document.createElement('tr');tr.innerHTML='<td class="mf-empty" colspan="6">No machines match these filters.</td>';ob.appendChild(tr);}
+  document.getElementById('ofCount').textContent=(OF.cats.length||OF.packs.length)?`Showing ${list.length} of ${all.length} machines`:`${all.length} machines`;
+}
 function render(){
   const raw=parseInt(String(inp.value).replace(/[^0-9]/g,''),10);
-  drawEpic(raw);
+  drawEpic(raw); drawOdds(raw);
   if(isNaN(raw)){
     try{localStorage.removeItem('cc-bank');}catch(e){}
     ans.style.setProperty('--zc','var(--muted)'); ans.style.setProperty('--zbg','var(--sunk)');
@@ -827,10 +943,10 @@ redraw();
 })();
 
 (function(){   // column key <-> table column highlight
-  [['#epics','etbl'],['#table','tbl'],['#machines','mtbl']].forEach(([sec,tid])=>{
+  [['#epics','etbl'],['#odds','otbl'],['#table','tbl'],['#machines','mtbl']].forEach(([sec,tid])=>{
     const s=document.querySelector(sec), t=document.getElementById(tid); if(!s||!t) return;
     const norm=x=>x.textContent.replace(/\s+/g,' ').trim().toLowerCase();
-    const heads=[...t.querySelectorAll('thead th')].map(norm);
+    const heads=[...t.querySelectorAll('thead th')].map(th=>th.dataset.term?th.dataset.term.replace(/&times;/g,'\u00d7').toLowerCase():norm(th));
     const terms=[...s.querySelectorAll('.term')];
     const pill={'tie':'.tiemark','thin tier':'.thinpill'};
     function on(term, yes){

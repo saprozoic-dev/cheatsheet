@@ -73,7 +73,7 @@ def zones(rows):
 def tier_stats(x):
     return {k: [x.tiers[k]['items'], x.tiers[k]['avg']] for k in TIERS}
 
-def open_data(pull, stamp, rows, mach, X, cc):
+def open_data(pull, stamp, rows, mach, X, cc, grid=None):
     """epicenter.json: the page's results as an open data file, published next to the page
     (https://epicenter.saprozoic.dev/data/epicenter.json) for anyone to build on."""
     code = lambda n: cc.get(n, n)
@@ -94,6 +94,13 @@ def open_data(pull, stamp, rows, mach, X, cc):
         if r['bank'] < 5000: e['chanceToReach5000Pct'] = r['k1']
         if r['bank'] <= 3000: e['longestSession'] = dict(code=code(r['lng']), name=r['lng'], medianPacks=r['lngmd'])
         best.append(e)
+    every = None
+    if grid:   # every machine at every bankroll (the page's "Odds by machine" tab), compact
+        every = dict(bankrollsUsd=grid['banks'],
+                     columns=['chanceToDoublePct', 'chanceToReach5000Pct', 'medianPacks'],
+                     note='One entry per bankroll in bankrollsUsd; null = not simulated (pack costs more than the '
+                          'bankroll, or above $3,000 the bankroll is over 100 packs). chanceToReach5000Pct is null from $5,000 up.',
+                     machines={code(n): v for n, v in grid['m'].items()})
     return dict(
         schema='epicenter/1',
         generatedAt=pull['t'], generatedAtPT=stamp,
@@ -113,8 +120,9 @@ def open_data(pull, stamp, rows, mach, X, cc):
             medianPacks='packs a typical session lasts',
             tie='best and runner-up are within simulation noise (2 standard errors)',
             chanceToReach5000Pct='% of sessions that ever reach $5,000 (bankrolls under $5,000)',
-            longestSession='the machine a bankroll lasts longest on (bankrolls up to $3,000)'),
-        machines=machines, bestByBankroll=best)
+            longestSession='the machine a bankroll lasts longest on (bankrolls up to $3,000)',
+            everyMachineByBankroll='chance to double, chance of $5,000 and median packs for every machine at every simulated bankroll'),
+        machines=machines, bestByBankroll=best, everyMachineByBankroll=every)
 
 def main(pull_path, prev_path=None):
     D = json.load(open('sheetdata.json')); pull = json.load(open(pull_path))
@@ -250,7 +258,7 @@ def main(pull_path, prev_path=None):
     mach = [{k: v for k, v in m.items() if k != 'bot'} for m in D['mach'] if not m['bot']]
     import site2db
     cc = {name: code for code, name, *_ in site2db.parse(pull)[0]}   # sheet name -> Collector Crypt machine code
-    R['__D__'] = json.dumps(dict(rows=rows, mach=mach, T=D['T'], epic=E, cc=cc), separators=(',', ':'))
+    R['__D__'] = json.dumps(dict(rows=rows, mach=mach, T=D['T'], epic=E, cc=cc, grid=D.get('grid')), separators=(',', ':'))
 
     h = open('page_template.html').read()
     for k, v in R.items():
@@ -258,7 +266,10 @@ def main(pull_path, prev_path=None):
         h = h.replace(k, v)
     assert '__' not in h.replace('__proto__', '').replace('__gap', ''), [l for l in h.splitlines() if '__' in l][:3]
     open('bankroll-table.html', 'w').write(h)
-    json.dump(open_data(pull, stamp, rows, mach, X, cc), open('epicenter.json', 'w'), indent=1, ensure_ascii=False)
+    import re   # keep plain number lists on one line, so the per-machine grid stays small
+    txt = json.dumps(open_data(pull, stamp, rows, mach, X, cc, D.get('grid')), indent=1, ensure_ascii=False)
+    txt = re.sub(r'\[\s*([-0-9.,\snul]*?)\s*\]', lambda m: '[' + re.sub(r'\s+', '', m.group(1)).replace(',', ', ') + ']', txt)
+    open('epicenter.json', 'w').write(txt)
     json.dump(dict(t=pull['t'], stamp=stamp, sus=sus, tiers={n: tier_stats(x) for n, x in X.items()},
                    rows=[[r['bank'], r['best'], r['p2'], r['tie']] for r in rows],
                    rows_nobot=[[r['bank'], r['best'], r['p2'], r['tie']] for r in rowsn]),

@@ -101,6 +101,14 @@ def merge():
     rows_bot   = rank(names)
     rows_nobot = rank([n for n in names if '+ bot' not in n])
 
+    # Every machine at every bankroll, for the page's "Odds by machine" tab:
+    # [chance to double %, chance of $5,000 % (None from $5,000 up), median packs], or None if not simulated
+    def cell(nm, B):
+        z = res.get((nm, B))
+        if z is None: return None
+        return [round(z['d2']*100, 2), round(z['k1']*100, 2) if B < 5000 else None, z['md']]
+    grid = dict(banks=BANKS, m={nm: [cell(nm, B) for B in BANKS] for nm in names if '+ bot' not in nm})
+
     ms = []
     for nm, x, fr, f in MACH:
         c = x.tiers['common']; u = x.tiers['uncommon']
@@ -111,7 +119,7 @@ def merge():
                        step=round(u['avg']*mul - x.cost, 2),
                        fresh=fr, bot=bool(f), recon=fam(nm) in RECON))
     ms.sort(key=lambda z: -z['sus'])
-    json.dump(dict(rows=rows_bot, rows_nobot=rows_nobot, mach=ms, T=T),
+    json.dump(dict(rows=rows_bot, rows_nobot=rows_nobot, mach=ms, T=T, grid=grid),
               open('sheetdata.json', 'w'))
 
     for lab, rr in [("WITH BOT", rows_bot), ("NO BOT", rows_nobot)]:
