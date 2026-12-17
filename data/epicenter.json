@@ -1,7 +1,7 @@
 {
  "schema": "epicenter/1",
- "generatedAt": "2026-12-17T04:51:23.926Z",
- "generatedAtPT": "Dec 16, 8:51 pm PT",
+ "generatedAt": "2026-12-17T05:48:08.436Z",
+ "generatedAtPT": "Dec 16, 9:48 pm PT",
  "about": "Which Collector Crypt gacha machine gives a bankroll the best chance to double before it runs out, from 30,000 simulated sessions per bankroll, selling every card back instantly. Every machine loses money on average; this only ranks them against each other. Not financial advice.",
  "site": "https://epicenter.saprozoic.dev",
  "source": {
@@ -29,8 +29,8 @@
    "name": "Dragonball $50",
    "packPriceUsd": 50,
    "buybackPct": 93.0,
-   "sustainPct": 97.74,
-   "floorLossUsd": 14.62,
+   "sustainPct": 97.75,
+   "floorLossUsd": 14.61,
    "stepUpUsd": 10.88,
    "hitSizeUsd": 203
   },
@@ -69,8 +69,8 @@
    "name": "Dragonball $100",
    "packPriceUsd": 100,
    "buybackPct": 93.0,
-   "sustainPct": 95.85,
-   "floorLossUsd": 33.08,
+   "sustainPct": 95.9,
+   "floorLossUsd": 33.01,
    "stepUpUsd": 17.96,
    "hitSizeUsd": 441
   },
@@ -215,6 +215,26 @@
    "hitSizeUsd": 1113
   },
   {
+   "code": "pokemon_100",
+   "name": "Bronze $100",
+   "packPriceUsd": 100,
+   "buybackPct": 90.0,
+   "sustainPct": 94.5,
+   "floorLossUsd": 30.23,
+   "stepUpUsd": 19.11,
+   "hitSizeUsd": 416
+  },
+  {
+   "code": "basketball_100",
+   "name": "Basketball $100",
+   "packPriceUsd": 100,
+   "buybackPct": 90.0,
+   "sustainPct": 94.5,
+   "floorLossUsd": 35.93,
+   "stepUpUsd": 19.61,
+   "hitSizeUsd": 450
+  },
+  {
    "code": "sports_100",
    "name": "Sports $100",
    "packPriceUsd": 100,
@@ -255,16 +275,6 @@
    "hitSizeUsd": 1144
   },
   {
-   "code": "pokemon_100",
-   "name": "Bronze $100",
-   "packPriceUsd": 100,
-   "buybackPct": 90.0,
-   "sustainPct": 94.48,
-   "floorLossUsd": 30.24,
-   "stepUpUsd": 19.11,
-   "hitSizeUsd": 416
-  },
-  {
    "code": "soccer_250",
    "name": "Soccer $250",
    "packPriceUsd": 250,
@@ -273,16 +283,6 @@
    "floorLossUsd": 94.02,
    "stepUpUsd": 53.91,
    "hitSizeUsd": 1169
-  },
-  {
-   "code": "basketball_100",
-   "name": "Basketball $100",
-   "packPriceUsd": 100,
-   "buybackPct": 90.0,
-   "sustainPct": 94.46,
-   "floorLossUsd": 35.98,
-   "stepUpUsd": 19.6,
-   "hitSizeUsd": 450
   },
   {
    "code": "pokemon_500",
@@ -329,8 +329,8 @@
    "name": "Elite $50",
    "packPriceUsd": 50,
    "buybackPct": 85.0,
-   "sustainPct": 93.86,
-   "floorLossUsd": 15.53,
+   "sustainPct": 93.75,
+   "floorLossUsd": 15.6,
    "stepUpUsd": 7.95,
    "hitSizeUsd": 213
   },
@@ -349,8 +349,8 @@
    "name": "Starter $25",
    "packPriceUsd": 25,
    "buybackPct": 85.0,
-   "sustainPct": 92.95,
-   "floorLossUsd": 6.84,
+   "sustainPct": 93.47,
+   "floorLossUsd": 6.67,
    "stepUpUsd": 3.58,
    "hitSizeUsd": 78
   },
@@ -399,8 +399,8 @@
    "name": "Winter $100",
    "packPriceUsd": 100,
    "buybackPct": 85.0,
-   "sustainPct": 89.2,
-   "floorLossUsd": 39.89,
+   "sustainPct": 89.19,
+   "floorLossUsd": 39.9,
    "stepUpUsd": 6.67,
    "hitSizeUsd": 456
   },
@@ -409,10 +409,10 @@
    "name": "Winter $50",
    "packPriceUsd": 50,
    "buybackPct": 85.0,
-   "sustainPct": 88.6,
+   "sustainPct": 89.02,
    "floorLossUsd": 20.68,
    "stepUpUsd": 1.99,
-   "hitSizeUsd": 238
+   "hitSizeUsd": 242
   }
  ],
  "bestByBankroll": [
@@ -421,7 +421,7 @@
    "best": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "chanceToDoublePct": 5.83,
+    "chanceToDoublePct": 5.99,
     "medianPacks": 1
    },
    "runnerUp": null,
@@ -438,7 +438,7 @@
    "best": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "chanceToDoublePct": 12.28,
+    "chanceToDoublePct": 12.84,
     "medianPacks": 7
    },
    "runnerUp": {
@@ -463,16 +463,16 @@
     "medianPacks": 5
    },
    "runnerUp": {
-    "code": "dragonball_50",
-    "name": "Dragonball $50",
-    "chanceToDoublePct": 15.4
+    "code": "pokemon_25",
+    "name": "Starter $25",
+    "chanceToDoublePct": 15.7
    },
-   "tie": false,
+   "tie": true,
    "chanceToReach5000Pct": 0.25,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 23
+    "medianPacks": 25
    }
   },
   {
@@ -480,7 +480,7 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 19.51,
+    "chanceToDoublePct": 19.45,
     "medianPacks": 14
    },
    "runnerUp": {
@@ -489,11 +489,11 @@
     "chanceToDoublePct": 19.32
    },
    "tie": true,
-   "chanceToReach5000Pct": 0.73,
+   "chanceToReach5000Pct": 0.71,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 44
+    "medianPacks": 47
    }
   },
   {
@@ -507,14 +507,14 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 20.36
+    "chanceToDoublePct": 20.23
    },
    "tie": true,
    "chanceToReach5000Pct": 0.7,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 67
+    "medianPacks": 72
    }
   },
   {
@@ -528,14 +528,14 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 20.22
+    "chanceToDoublePct": 20.28
    },
    "tie": false,
    "chanceToReach5000Pct": 0.98,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 92
+    "medianPacks": 98
    }
   },
   {
@@ -556,7 +556,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 118
+    "medianPacks": 125
    }
   },
   {
@@ -570,14 +570,14 @@
    "runnerUp": {
     "code": "pokemon_50",
     "name": "Elite $50",
-    "chanceToDoublePct": 21.44
+    "chanceToDoublePct": 21.42
    },
    "tie": true,
    "chanceToReach5000Pct": 1.42,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 144
+    "medianPacks": 153
    }
   },
   {
@@ -585,8 +585,8 @@
    "best": {
     "code": "pokemon_50",
     "name": "Elite $50",
-    "chanceToDoublePct": 21.57,
-    "medianPacks": 47
+    "chanceToDoublePct": 21.75,
+    "medianPacks": 46
    },
    "runnerUp": {
     "code": "lorcana_50",
@@ -598,7 +598,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 170
+    "medianPacks": 181
    }
   },
   {
@@ -606,8 +606,8 @@
    "best": {
     "code": "pokemon_50",
     "name": "Elite $50",
-    "chanceToDoublePct": 21.27,
-    "medianPacks": 56
+    "chanceToDoublePct": 21.16,
+    "medianPacks": 55
    },
    "runnerUp": {
     "code": "lorcana_50",
@@ -619,7 +619,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 196
+    "medianPacks": 210
    }
   },
   {
@@ -627,20 +627,20 @@
    "best": {
     "code": "pokemon_50",
     "name": "Elite $50",
-    "chanceToDoublePct": 20.7,
+    "chanceToDoublePct": 20.72,
     "medianPacks": 65
    },
    "runnerUp": {
-    "code": "pokemon_100",
-    "name": "Bronze $100",
-    "chanceToDoublePct": 20.52
+    "code": "riftbound_50",
+    "name": "Riftbound 50",
+    "chanceToDoublePct": 20.49
    },
    "tie": true,
-   "chanceToReach5000Pct": 0.33,
+   "chanceToReach5000Pct": 0.3,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 225
+    "medianPacks": 239
    }
   },
   {
@@ -661,7 +661,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 278
+    "medianPacks": 297
    }
   },
   {
@@ -675,14 +675,14 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 20.63
+    "chanceToDoublePct": 20.57
    },
-   "tie": true,
+   "tie": false,
    "chanceToReach5000Pct": 2.18,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 332
+    "medianPacks": 357
    }
   },
   {
@@ -696,35 +696,35 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 21.21
+    "chanceToDoublePct": 20.94
    },
-   "tie": true,
+   "tie": false,
    "chanceToReach5000Pct": 2.51,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 387
+    "medianPacks": 418
    }
   },
   {
    "bankrollUsd": 900,
    "best": {
-    "code": "sports_100",
-    "name": "Sports $100",
-    "chanceToDoublePct": 21.74,
-    "medianPacks": 63
-   },
-   "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 21.54
+    "chanceToDoublePct": 21.8,
+    "medianPacks": 249
+   },
+   "runnerUp": {
+    "code": "sports_100",
+    "name": "Sports $100",
+    "chanceToDoublePct": 21.74
    },
    "tie": true,
-   "chanceToReach5000Pct": 2.79,
+   "chanceToReach5000Pct": 6.34,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 445
+    "medianPacks": 476
    }
   },
   {
@@ -732,8 +732,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 22.13,
-    "medianPacks": 290
+    "chanceToDoublePct": 22.19,
+    "medianPacks": 291
    },
    "runnerUp": {
     "code": "sports_100",
@@ -741,11 +741,11 @@
     "chanceToDoublePct": 21.58
    },
    "tie": true,
-   "chanceToReach5000Pct": 7.21,
+   "chanceToReach5000Pct": 7.36,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 501
+    "medianPacks": 536
    }
   },
   {
@@ -753,7 +753,7 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 22.5,
+    "chanceToDoublePct": 22.58,
     "medianPacks": 332
    },
    "runnerUp": {
@@ -762,11 +762,11 @@
     "chanceToDoublePct": 21.33
    },
    "tie": false,
-   "chanceToReach5000Pct": 8.11,
+   "chanceToReach5000Pct": 8.16,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 556
+    "medianPacks": 598
    }
   },
   {
@@ -774,20 +774,20 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.02,
-    "medianPacks": 376
+    "chanceToDoublePct": 22.84,
+    "medianPacks": 375
    },
    "runnerUp": {
     "code": "dragonball_100",
     "name": "Dragonball $100",
-    "chanceToDoublePct": 21.27
+    "chanceToDoublePct": 21.36
    },
    "tie": false,
-   "chanceToReach5000Pct": 9.05,
+   "chanceToReach5000Pct": 8.98,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 613
+    "medianPacks": 660
    }
   },
   {
@@ -795,7 +795,7 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.25,
+    "chanceToDoublePct": 23.45,
     "medianPacks": 421
    },
    "runnerUp": {
@@ -804,11 +804,11 @@
     "chanceToDoublePct": 21.77
    },
    "tie": false,
-   "chanceToReach5000Pct": 10.06,
+   "chanceToReach5000Pct": 9.93,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 671
+    "medianPacks": 720
    }
   },
   {
@@ -816,8 +816,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.53,
-    "medianPacks": 465
+    "chanceToDoublePct": 23.56,
+    "medianPacks": 467
    },
    "runnerUp": {
     "code": "football_250",
@@ -825,11 +825,11 @@
     "chanceToDoublePct": 22.09
    },
    "tie": false,
-   "chanceToReach5000Pct": 11.0,
+   "chanceToReach5000Pct": 11.09,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 726
+    "medianPacks": 779
    }
   },
   {
@@ -837,8 +837,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.78,
-    "medianPacks": 514
+    "chanceToDoublePct": 23.82,
+    "medianPacks": 519
    },
    "runnerUp": {
     "code": "football_250",
@@ -846,11 +846,11 @@
     "chanceToDoublePct": 22.46
    },
    "tie": false,
-   "chanceToReach5000Pct": 12.01,
+   "chanceToReach5000Pct": 12.06,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 781
+    "medianPacks": 840
    }
   },
   {
@@ -858,7 +858,7 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.96,
+    "chanceToDoublePct": 23.76,
     "medianPacks": 563
    },
    "runnerUp": {
@@ -867,11 +867,11 @@
     "chanceToDoublePct": 22.69
    },
    "tie": false,
-   "chanceToReach5000Pct": 13.1,
+   "chanceToReach5000Pct": 13.2,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 836
+    "medianPacks": 900
    }
   },
   {
@@ -879,7 +879,7 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.3,
+    "chanceToDoublePct": 24.38,
     "medianPacks": 614
    },
    "runnerUp": {
@@ -888,11 +888,11 @@
     "chanceToDoublePct": 23.15
    },
    "tie": false,
-   "chanceToReach5000Pct": 14.26,
+   "chanceToReach5000Pct": 14.18,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 892
+    "medianPacks": 962
    }
   },
   {
@@ -900,8 +900,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.37,
-    "medianPacks": 663
+    "chanceToDoublePct": 24.49,
+    "medianPacks": 666
    },
    "runnerUp": {
     "code": "football_250",
@@ -909,11 +909,11 @@
     "chanceToDoublePct": 23.04
    },
    "tie": false,
-   "chanceToReach5000Pct": 15.38,
+   "chanceToReach5000Pct": 15.5,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 951
+    "medianPacks": 1024
    }
   },
   {
@@ -921,8 +921,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.51,
-    "medianPacks": 725
+    "chanceToDoublePct": 24.53,
+    "medianPacks": 720
    },
    "runnerUp": {
     "code": "football_250",
@@ -930,11 +930,11 @@
     "chanceToDoublePct": 23.28
    },
    "tie": false,
-   "chanceToReach5000Pct": 16.53,
+   "chanceToReach5000Pct": 16.7,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1006
+    "medianPacks": 1084
    }
   },
   {
@@ -942,8 +942,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.39,
-    "medianPacks": 771
+    "chanceToDoublePct": 24.64,
+    "medianPacks": 780
    },
    "runnerUp": {
     "code": "football_250",
@@ -951,11 +951,11 @@
     "chanceToDoublePct": 23.36
    },
    "tie": false,
-   "chanceToReach5000Pct": 17.68,
+   "chanceToReach5000Pct": 17.82,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1063
+    "medianPacks": 1146
    }
   },
   {
@@ -963,8 +963,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.28,
-    "medianPacks": 830
+    "chanceToDoublePct": 24.35,
+    "medianPacks": 832
    },
    "runnerUp": {
     "code": "football_250",
@@ -972,11 +972,11 @@
     "chanceToDoublePct": 23.38
    },
    "tie": false,
-   "chanceToReach5000Pct": 18.85,
+   "chanceToReach5000Pct": 18.83,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1118
+    "medianPacks": 1205
    }
   },
   {
@@ -984,8 +984,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.32,
-    "medianPacks": 885
+    "chanceToDoublePct": 24.23,
+    "medianPacks": 886
    },
    "runnerUp": {
     "code": "football_250",
@@ -993,11 +993,11 @@
     "chanceToDoublePct": 23.43
    },
    "tie": false,
-   "chanceToReach5000Pct": 20.19,
+   "chanceToReach5000Pct": 20.1,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1175
+    "medianPacks": 1266
    }
   },
   {
@@ -1005,8 +1005,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.12,
-    "medianPacks": 946
+    "chanceToDoublePct": 23.99,
+    "medianPacks": 944
    },
    "runnerUp": {
     "code": "baseball_250",
@@ -1014,11 +1014,11 @@
     "chanceToDoublePct": 23.61
    },
    "tie": true,
-   "chanceToReach5000Pct": 21.43,
+   "chanceToReach5000Pct": 21.28,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1231
+    "medianPacks": 1326
    }
   },
   {
@@ -1026,8 +1026,8 @@
    "best": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 24.05,
-    "medianPacks": 1002
+    "chanceToDoublePct": 24.13,
+    "medianPacks": 1000
    },
    "runnerUp": {
     "code": "baseball_250",
@@ -1035,53 +1035,53 @@
     "chanceToDoublePct": 23.73
    },
    "tie": true,
-   "chanceToReach5000Pct": 22.61,
+   "chanceToReach5000Pct": 22.75,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1288
+    "medianPacks": 1389
    }
   },
   {
    "bankrollUsd": 2500,
    "best": {
-    "code": "baseball_250",
-    "name": "Baseball $250",
-    "chanceToDoublePct": 23.76,
-    "medianPacks": 60
-   },
-   "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.65
+    "chanceToDoublePct": 23.93,
+    "medianPacks": 1064
+   },
+   "runnerUp": {
+    "code": "baseball_250",
+    "name": "Baseball $250",
+    "chanceToDoublePct": 23.76
    },
    "tie": true,
-   "chanceToReach5000Pct": 23.76,
+   "chanceToReach5000Pct": 23.93,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1343
+    "medianPacks": 1450
    }
   },
   {
    "bankrollUsd": 2600,
    "best": {
-    "code": "baseball_250",
-    "name": "Baseball $250",
-    "chanceToDoublePct": 23.75,
-    "medianPacks": 63
-   },
-   "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.56
+    "chanceToDoublePct": 23.76,
+    "medianPacks": 1124
+   },
+   "runnerUp": {
+    "code": "baseball_250",
+    "name": "Baseball $250",
+    "chanceToDoublePct": 23.75
    },
    "tie": true,
-   "chanceToReach5000Pct": 24.93,
+   "chanceToReach5000Pct": 25.24,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1402
+    "medianPacks": 1507
    }
   },
   {
@@ -1095,14 +1095,14 @@
    "runnerUp": {
     "code": "dragonball_50",
     "name": "Dragonball $50",
-    "chanceToDoublePct": 23.31
+    "chanceToDoublePct": 23.2
    },
    "tie": true,
    "chanceToReach5000Pct": 25.99,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1457
+    "medianPacks": 1570
    }
   },
   {
@@ -1114,16 +1114,16 @@
     "medianPacks": 71
    },
    "runnerUp": {
-    "code": "football_250",
-    "name": "Football $250",
-    "chanceToDoublePct": 23.02
+    "code": "dragonball_50",
+    "name": "Dragonball $50",
+    "chanceToDoublePct": 23.05
    },
    "tie": false,
    "chanceToReach5000Pct": 27.57,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1515
+    "medianPacks": 1631
    }
   },
   {
@@ -1135,16 +1135,16 @@
     "medianPacks": 76
    },
    "runnerUp": {
-    "code": "football_250",
-    "name": "Football $250",
-    "chanceToDoublePct": 22.69
+    "code": "dragonball_50",
+    "name": "Dragonball $50",
+    "chanceToDoublePct": 22.79
    },
    "tie": false,
    "chanceToReach5000Pct": 28.52,
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1571
+    "medianPacks": 1692
    }
   },
   {
@@ -1165,7 +1165,7 @@
    "longestSession": {
     "code": "pokemon_25",
     "name": "Starter $25",
-    "medianPacks": 1626
+    "medianPacks": 1756
    }
   },
   {
@@ -1393,45 +1393,45 @@
   "machines": {
    "pokemon_50": [
     null,
-    [5.06, 0.01, 1],
-    [10.22, 0.02, 5],
-    [13.14, 0.04, 10],
-    [16.31, 0.12, 17],
-    [19.05, 0.16, 24],
-    [20.61, 0.18, 31],
-    [21.44, 0.25, 38],
-    [21.57, 0.27, 47],
-    [21.27, 0.28, 56],
-    [20.7, 0.33, 65],
-    [19.85, 0.45, 87],
-    [18.39, 0.54, 110],
-    [17.24, 0.62, 134],
-    [16.18, 0.78, 157],
-    [15.32, 0.94, 183],
-    [14.28, 1.06, 208],
-    [13.46, 1.21, 235],
-    [12.74, 1.37, 262],
-    [12.14, 1.6, 288],
-    [11.38, 1.98, 317],
-    [10.92, 2.05, 344],
-    [10.13, 2.54, 373],
-    [9.57, 2.77, 401],
-    [9.03, 2.91, 431],
-    [8.27, 3.28, 460],
-    [7.76, 3.71, 488],
-    [7.19, 4.13, 516],
-    [6.6, 4.41, 549],
-    [6.17, 5.05, 578],
-    [5.62, 5.62, 606],
-    [4.97, 6.13, 637],
-    [4.66, 6.89, 664],
-    [4.38, 7.6, 698],
-    [3.84, 8.26, 731],
-    [3.69, 9.09, 761],
-    [2.36, 14.51, 890],
-    [1.52, 23.08, 1051],
-    [0.85, 40.16, 1215],
-    [0.67, null, 1374],
+    [5.08, 0.0, 1],
+    [10.12, 0.03, 5],
+    [12.77, 0.09, 10],
+    [16.33, 0.11, 17],
+    [18.89, 0.15, 23],
+    [20.45, 0.13, 30],
+    [21.42, 0.21, 38],
+    [21.75, 0.27, 46],
+    [21.16, 0.28, 55],
+    [20.72, 0.3, 65],
+    [19.38, 0.39, 86],
+    [18.44, 0.52, 108],
+    [17.25, 0.64, 132],
+    [16.15, 0.68, 156],
+    [14.9, 0.83, 181],
+    [14.04, 1.1, 208],
+    [13.14, 1.14, 233],
+    [12.61, 1.35, 258],
+    [11.81, 1.66, 286],
+    [11.22, 1.81, 312],
+    [10.68, 2.05, 342],
+    [9.88, 2.28, 367],
+    [9.29, 2.45, 395],
+    [8.82, 2.89, 423],
+    [8.29, 3.27, 453],
+    [7.6, 3.61, 481],
+    [6.95, 4.01, 508],
+    [6.4, 4.37, 538],
+    [5.79, 4.75, 573],
+    [5.42, 5.42, 601],
+    [4.97, 6.05, 626],
+    [4.71, 6.82, 656],
+    [4.24, 7.46, 688],
+    [3.72, 7.81, 720],
+    [3.62, 9.02, 745],
+    [2.24, 14.15, 880],
+    [1.37, 22.99, 1037],
+    [0.86, 39.64, 1197],
+    [0.51, null, 1356],
     null,
     null,
     null,
@@ -1445,45 +1445,45 @@
    ],
    "dragonball_50": [
     null,
-    [6.68, 0.08, 1],
-    [15.4, 0.37, 6],
-    [19.51, 0.73, 14],
-    [20.36, 1.11, 24],
-    [20.22, 1.4, 36],
-    [20.0, 1.72, 48],
-    [19.86, 2.14, 62],
-    [19.53, 2.42, 76],
-    [19.5, 2.76, 92],
-    [19.63, 3.17, 107],
-    [19.95, 4.05, 139],
-    [20.63, 4.74, 175],
-    [21.21, 5.4, 211],
-    [21.54, 6.3, 250],
-    [22.13, 7.21, 290],
-    [22.5, 8.11, 332],
-    [23.02, 9.05, 376],
-    [23.25, 10.06, 421],
-    [23.53, 11.0, 465],
-    [23.78, 12.01, 514],
-    [23.96, 13.1, 563],
-    [24.3, 14.26, 614],
-    [24.37, 15.38, 663],
-    [24.51, 16.53, 725],
-    [24.39, 17.68, 771],
-    [24.28, 18.85, 830],
-    [24.32, 20.19, 885],
-    [24.12, 21.43, 946],
-    [24.05, 22.61, 1002],
-    [23.65, 23.65, 1064],
-    [23.56, 25.1, 1131],
-    [23.31, 26.41, 1188],
-    [22.78, 27.54, 1260],
-    [22.61, 28.85, 1318],
-    [22.09, 30.25, 1379],
-    [20.35, 37.74, 1316],
-    [18.27, 46.31, 1643],
-    [16.2, 57.77, 2003],
-    [14.82, null, 2349],
+    [6.64, 0.08, 1],
+    [15.57, 0.35, 6],
+    [19.45, 0.71, 14],
+    [20.23, 1.1, 24],
+    [20.28, 1.48, 36],
+    [20.04, 1.76, 49],
+    [19.75, 2.16, 62],
+    [19.63, 2.47, 77],
+    [19.48, 2.93, 92],
+    [19.71, 3.21, 108],
+    [20.1, 4.0, 140],
+    [20.57, 4.8, 175],
+    [20.94, 5.54, 212],
+    [21.8, 6.34, 249],
+    [22.19, 7.36, 291],
+    [22.58, 8.16, 332],
+    [22.84, 8.98, 375],
+    [23.45, 9.93, 421],
+    [23.56, 11.09, 467],
+    [23.82, 12.06, 519],
+    [23.76, 13.2, 563],
+    [24.38, 14.18, 614],
+    [24.49, 15.5, 666],
+    [24.53, 16.7, 720],
+    [24.64, 17.82, 780],
+    [24.35, 18.83, 832],
+    [24.23, 20.1, 886],
+    [23.99, 21.28, 944],
+    [24.13, 22.75, 1000],
+    [23.93, 23.93, 1064],
+    [23.76, 25.24, 1124],
+    [23.2, 26.13, 1193],
+    [23.05, 27.68, 1258],
+    [22.79, 29.09, 1314],
+    [22.41, 30.33, 1385],
+    [20.3, 37.86, 1330],
+    [18.38, 46.2, 1645],
+    [16.66, 57.43, 1975],
+    [15.02, null, 2348],
     null,
     null,
     null,
@@ -1496,42 +1496,42 @@
     null
    ],
    "pokemon_25": [
-    [5.83, 0.0, 1],
-    [12.28, 0.0, 7],
-    [15.13, 0.0, 23],
-    [13.19, 0.0, 44],
-    [10.52, 0.0, 67],
-    [7.99, 0.0, 92],
-    [6.09, 0.0, 118],
-    [4.09, 0.0, 144],
-    [3.02, 0.0, 170],
-    [2.08, 0.0, 196],
-    [1.33, 0.0, 225],
-    [0.72, 0.0, 278],
-    [0.35, 0.0, 332],
-    [0.16, 0.0, 387],
-    [0.07, 0.0, 445],
-    [0.05, 0.0, 501],
-    [0.02, 0.0, 556],
-    [0.01, 0.0, 613],
-    [0.0, 0.0, 671],
-    [0.0, 0.0, 726],
-    [0.0, 0.0, 781],
-    [0.0, 0.0, 836],
-    [0.0, 0.0, 892],
-    [0.0, 0.0, 951],
-    [0.0, 0.0, 1006],
-    [0.0, 0.0, 1063],
-    [0.0, 0.0, 1118],
-    [0.0, 0.0, 1175],
-    [0.0, 0.0, 1231],
-    [0.0, 0.0, 1288],
-    [0.0, 0.0, 1343],
-    [0.0, 0.0, 1402],
-    [0.0, 0.0, 1457],
-    [0.0, 0.0, 1515],
-    [0.0, 0.0, 1571],
-    [0.0, 0.0, 1626],
+    [5.99, 0.0, 1],
+    [12.84, 0.0, 7],
+    [15.7, 0.0, 25],
+    [14.09, 0.0, 47],
+    [11.51, 0.0, 72],
+    [8.67, 0.0, 98],
+    [6.58, 0.0, 125],
+    [4.72, 0.0, 153],
+    [3.54, 0.0, 181],
+    [2.29, 0.0, 210],
+    [1.86, 0.0, 239],
+    [0.97, 0.0, 297],
+    [0.43, 0.0, 357],
+    [0.21, 0.0, 418],
+    [0.12, 0.0, 476],
+    [0.05, 0.0, 536],
+    [0.03, 0.0, 598],
+    [0.02, 0.0, 660],
+    [0.01, 0.0, 720],
+    [0.0, 0.0, 779],
+    [0.0, 0.0, 840],
+    [0.0, 0.0, 900],
+    [0.0, 0.0, 962],
+    [0.0, 0.0, 1024],
+    [0.0, 0.0, 1084],
+    [0.0, 0.0, 1146],
+    [0.0, 0.0, 1205],
+    [0.0, 0.0, 1266],
+    [0.0, 0.0, 1326],
+    [0.0, 0.0, 1389],
+    [0.0, 0.0, 1450],
+    [0.0, 0.0, 1507],
+    [0.0, 0.0, 1570],
+    [0.0, 0.0, 1631],
+    [0.0, 0.0, 1692],
+    [0.0, 0.0, 1756],
     null,
     null,
     null,
@@ -1550,49 +1550,49 @@
    "pokemon_100": [
     null,
     null,
-    [6.11, 0.09, 1],
-    [11.97, 0.19, 3],
-    [16.43, 0.32, 5],
-    [17.87, 0.44, 8],
-    [18.83, 0.62, 11],
-    [19.71, 0.76, 15],
-    [20.01, 0.88, 19],
-    [20.12, 1.05, 24],
-    [20.52, 1.18, 29],
-    [20.01, 1.46, 39],
-    [19.25, 1.79, 50],
-    [18.17, 2.1, 62],
-    [17.12, 2.45, 74],
-    [15.94, 2.75, 87],
-    [15.18, 3.08, 100],
-    [14.44, 3.49, 113],
-    [13.66, 3.74, 126],
-    [12.8, 4.19, 140],
-    [12.21, 4.5, 154],
-    [11.5, 4.94, 168],
-    [11.28, 5.26, 182],
-    [10.77, 5.58, 197],
-    [10.36, 6.17, 212],
-    [10.23, 6.4, 227],
-    [9.9, 6.98, 242],
-    [9.6, 7.29, 256],
-    [9.23, 7.89, 272],
-    [9.17, 8.5, 288],
-    [9.22, 9.22, 300],
-    [8.92, 9.63, 318],
-    [8.94, 10.57, 334],
-    [9.01, 11.28, 345],
-    [8.83, 11.99, 364],
-    [8.63, 12.92, 380],
-    [8.09, 18.06, 422],
-    [7.05, 27.6, 501],
-    [5.94, 43.98, 585],
-    [4.82, null, 672],
-    [3.17, null, 848],
-    [1.89, null, 1023],
-    [1.24, null, 1206],
-    [0.72, null, 1382],
-    [0.58, null, 1554],
+    [6.07, 0.09, 1],
+    [12.02, 0.17, 3],
+    [16.14, 0.31, 5],
+    [17.71, 0.43, 8],
+    [18.76, 0.58, 11],
+    [19.3, 0.77, 15],
+    [20.08, 0.89, 19],
+    [20.24, 1.05, 24],
+    [20.46, 1.18, 29],
+    [20.15, 1.6, 39],
+    [18.99, 1.83, 51],
+    [18.3, 2.15, 62],
+    [17.19, 2.4, 74],
+    [16.37, 2.72, 87],
+    [15.35, 3.11, 100],
+    [14.35, 3.45, 113],
+    [13.92, 3.8, 126],
+    [12.76, 4.16, 140],
+    [12.19, 4.52, 155],
+    [11.77, 4.89, 167],
+    [11.31, 5.33, 183],
+    [10.93, 5.7, 198],
+    [10.4, 6.13, 213],
+    [10.3, 6.61, 227],
+    [10.06, 7.1, 240],
+    [9.77, 7.65, 256],
+    [9.61, 8.07, 274],
+    [9.41, 8.68, 285],
+    [9.25, 9.25, 303],
+    [9.15, 9.87, 318],
+    [8.97, 10.47, 332],
+    [9.07, 11.24, 348],
+    [8.69, 12.05, 366],
+    [8.75, 12.84, 379],
+    [8.2, 18.33, 421],
+    [7.11, 27.56, 502],
+    [6.04, 44.06, 584],
+    [5.04, null, 670],
+    [3.18, null, 847],
+    [1.94, null, 1025],
+    [1.26, null, 1206],
+    [0.77, null, 1379],
+    [0.63, null, 1562],
     null,
     null,
     null,
@@ -1654,49 +1654,49 @@
    "dragonball_100": [
     null,
     null,
-    [6.23, 0.24, 1],
-    [9.17, 0.5, 3],
-    [11.36, 0.81, 5],
-    [12.77, 1.11, 8],
-    [14.23, 1.5, 11],
-    [15.35, 1.95, 15],
-    [16.59, 2.24, 18],
-    [17.4, 2.63, 22],
-    [18.47, 2.96, 26],
-    [19.83, 3.73, 34],
-    [20.54, 4.41, 43],
-    [20.77, 5.24, 52],
-    [20.8, 6.04, 62],
-    [21.01, 6.84, 73],
-    [21.08, 7.77, 85],
-    [21.27, 8.69, 96],
-    [21.4, 9.48, 107],
-    [21.48, 10.36, 119],
-    [21.9, 11.37, 132],
-    [22.05, 12.38, 145],
-    [22.41, 13.22, 159],
-    [22.28, 14.24, 172],
-    [22.29, 15.25, 186],
-    [21.95, 16.35, 202],
-    [22.14, 17.22, 216],
-    [22.22, 18.43, 230],
-    [21.95, 19.56, 247],
-    [21.87, 20.63, 261],
-    [21.76, 21.76, 277],
-    [21.56, 22.77, 293],
-    [21.56, 24.13, 310],
-    [21.44, 25.42, 325],
-    [21.37, 26.68, 341],
-    [21.08, 28.04, 360],
-    [20.11, 35.42, 347],
-    [18.55, 44.24, 426],
-    [17.18, 55.75, 514],
-    [15.75, null, 605],
-    [12.81, null, 806],
-    [10.5, null, 1023],
-    [8.61, null, 1245],
-    [6.64, null, 1472],
-    [5.47, null, 1703],
+    [6.27, 0.23, 1],
+    [9.19, 0.49, 3],
+    [11.3, 0.78, 5],
+    [12.81, 1.18, 8],
+    [14.17, 1.52, 11],
+    [15.3, 1.85, 15],
+    [16.52, 2.25, 18],
+    [17.49, 2.7, 22],
+    [18.38, 3.08, 26],
+    [19.78, 3.69, 34],
+    [20.44, 4.53, 43],
+    [20.76, 5.33, 52],
+    [20.88, 6.05, 62],
+    [21.04, 7.01, 73],
+    [21.2, 7.84, 85],
+    [21.36, 8.7, 96],
+    [21.59, 9.41, 108],
+    [21.66, 10.49, 120],
+    [21.82, 11.64, 133],
+    [21.94, 12.31, 146],
+    [22.21, 13.44, 159],
+    [22.07, 14.26, 174],
+    [22.03, 15.21, 188],
+    [22.3, 16.48, 202],
+    [22.28, 17.47, 218],
+    [22.06, 18.39, 230],
+    [22.12, 19.69, 247],
+    [22.01, 20.83, 264],
+    [21.91, 21.91, 278],
+    [21.92, 23.22, 295],
+    [21.78, 24.43, 311],
+    [21.53, 25.57, 327],
+    [21.54, 26.98, 345],
+    [21.15, 28.16, 360],
+    [20.19, 35.57, 348],
+    [18.85, 44.27, 427],
+    [17.51, 56.28, 512],
+    [15.79, null, 609],
+    [13.11, null, 811],
+    [10.76, null, 1026],
+    [8.93, null, 1242],
+    [6.97, null, 1481],
+    [5.68, null, 1715],
     null,
     null,
     null,
@@ -1706,49 +1706,49 @@
    "basketball_100": [
     null,
     null,
-    [6.41, 0.17, 1],
-    [9.94, 0.34, 2],
-    [12.94, 0.6, 5],
-    [14.03, 0.84, 7],
-    [14.68, 1.12, 10],
-    [15.66, 1.35, 13],
-    [16.39, 1.7, 17],
-    [16.98, 1.99, 20],
-    [17.39, 2.23, 24],
-    [17.97, 2.85, 32],
-    [18.25, 3.49, 40],
-    [17.84, 4.03, 49],
-    [17.73, 4.74, 58],
-    [17.92, 5.55, 67],
-    [18.15, 6.19, 77],
-    [18.61, 6.97, 86],
-    [18.87, 7.67, 97],
-    [19.27, 8.54, 107],
-    [19.7, 9.41, 118],
-    [20.0, 10.4, 129],
-    [20.04, 11.36, 141],
-    [20.39, 12.11, 152],
-    [20.07, 13.03, 164],
-    [20.15, 14.04, 175],
-    [20.34, 15.19, 188],
-    [19.98, 16.08, 202],
-    [19.94, 17.16, 213],
-    [19.62, 18.3, 226],
-    [19.36, 19.36, 240],
-    [19.17, 20.68, 255],
-    [18.61, 21.53, 267],
-    [18.23, 22.8, 280],
-    [17.68, 23.97, 295],
-    [17.53, 25.14, 308],
-    [15.51, 31.54, 317],
-    [13.36, 39.36, 391],
-    [11.6, 51.43, 467],
-    [9.93, null, 549],
-    [7.4, null, 717],
-    [5.13, null, 894],
-    [3.78, null, 1070],
-    [2.73, null, 1252],
-    [1.86, null, 1426],
+    [6.45, 0.16, 1],
+    [10.12, 0.34, 2],
+    [12.86, 0.56, 5],
+    [13.97, 0.78, 7],
+    [14.75, 1.11, 10],
+    [15.5, 1.42, 13],
+    [16.41, 1.67, 17],
+    [17.06, 1.99, 20],
+    [17.42, 2.27, 24],
+    [17.98, 2.8, 32],
+    [18.2, 3.39, 40],
+    [17.78, 4.15, 48],
+    [17.91, 4.8, 58],
+    [17.86, 5.6, 67],
+    [18.08, 6.27, 77],
+    [18.63, 7.09, 87],
+    [18.86, 7.78, 98],
+    [19.52, 8.68, 108],
+    [19.56, 9.45, 119],
+    [19.93, 10.39, 130],
+    [20.06, 11.46, 142],
+    [20.42, 12.42, 154],
+    [20.63, 13.34, 166],
+    [20.29, 14.12, 178],
+    [20.29, 15.17, 188],
+    [20.15, 16.22, 202],
+    [20.08, 17.25, 216],
+    [19.66, 18.16, 229],
+    [19.52, 19.52, 240],
+    [19.22, 20.71, 255],
+    [18.68, 21.6, 267],
+    [18.42, 22.97, 282],
+    [17.95, 24.11, 296],
+    [17.39, 25.26, 311],
+    [15.42, 31.73, 319],
+    [13.38, 39.34, 394],
+    [11.68, 51.75, 471],
+    [9.95, null, 555],
+    [7.47, null, 715],
+    [5.22, null, 895],
+    [3.83, null, 1078],
+    [2.84, null, 1253],
+    [1.98, null, 1431],
     null,
     null,
     null,
@@ -2022,50 +2022,50 @@
     null,
     null,
     [4.56, 0.62, 1],
-    [5.25, 0.74, 1],
-    [7.67, 1.13, 2],
-    [9.4, 1.52, 3],
-    [11.04, 1.87, 4],
-    [12.35, 2.31, 4],
-    [14.69, 3.19, 6],
-    [16.33, 3.84, 8],
-    [18.0, 4.6, 10],
-    [18.98, 5.47, 12],
-    [20.02, 6.41, 14],
-    [20.45, 7.21, 16],
-    [21.0, 8.2, 18],
-    [21.64, 9.15, 21],
-    [21.84, 9.92, 24],
-    [21.96, 11.09, 27],
-    [22.05, 11.89, 30],
-    [22.13, 13.13, 33],
-    [22.23, 13.91, 37],
-    [22.35, 15.09, 40],
-    [22.39, 16.26, 44],
-    [22.39, 17.35, 47],
-    [22.29, 18.33, 51],
-    [22.19, 19.47, 55],
-    [21.97, 20.72, 59],
-    [22.11, 22.11, 63],
-    [22.04, 23.29, 66],
-    [21.83, 24.47, 70],
-    [21.64, 26.0, 74],
-    [21.74, 27.23, 79],
-    [21.49, 28.51, 83],
-    [21.1, 36.24, 79],
-    [20.57, 45.12, 98],
-    [20.32, 55.51, 116],
-    [19.99, null, 135],
-    [19.46, null, 178],
-    [18.48, null, 224],
-    [17.36, null, 272],
-    [15.78, null, 327],
-    [14.4, null, 385],
-    [11.75, null, 506],
-    [9.07, null, 642],
-    [7.07, null, 785],
-    [5.69, null, 921],
-    [4.57, null, 1062]
+    [5.26, 0.74, 1],
+    [7.51, 1.14, 2],
+    [9.39, 1.51, 3],
+    [11.05, 1.89, 4],
+    [12.46, 2.33, 4],
+    [14.77, 3.02, 6],
+    [16.45, 3.98, 8],
+    [17.75, 4.63, 10],
+    [19.02, 5.65, 12],
+    [19.97, 6.35, 14],
+    [20.4, 7.34, 16],
+    [21.02, 8.12, 18],
+    [21.38, 9.18, 21],
+    [21.54, 9.99, 24],
+    [21.81, 11.04, 27],
+    [22.1, 12.02, 30],
+    [22.29, 13.14, 33],
+    [22.42, 14.0, 37],
+    [22.34, 15.12, 40],
+    [22.32, 16.22, 43],
+    [22.39, 17.37, 47],
+    [22.35, 18.58, 51],
+    [22.17, 19.48, 55],
+    [22.19, 20.84, 59],
+    [21.82, 21.82, 62],
+    [21.94, 23.22, 66],
+    [21.82, 24.66, 70],
+    [21.8, 25.96, 74],
+    [21.74, 27.16, 78],
+    [21.76, 28.77, 82],
+    [21.0, 36.19, 79],
+    [20.62, 45.07, 98],
+    [20.39, 55.35, 116],
+    [19.87, null, 136],
+    [19.66, null, 178],
+    [18.47, null, 223],
+    [17.27, null, 273],
+    [15.81, null, 327],
+    [14.34, null, 386],
+    [11.77, null, 509],
+    [9.11, null, 647],
+    [7.05, null, 785],
+    [5.5, null, 930],
+    [4.49, null, 1067]
    ],
    "ewatch_250": [
     null,
@@ -3318,49 +3318,49 @@
    "ewinter_100": [
     null,
     null,
-    [5.03, 0.12, 1],
-    [6.22, 0.17, 2],
-    [6.48, 0.34, 4],
-    [7.85, 0.44, 6],
-    [9.07, 0.6, 8],
-    [10.08, 0.74, 10],
-    [11.13, 0.88, 12],
-    [11.87, 1.12, 15],
-    [12.61, 1.3, 17],
-    [13.85, 1.55, 22],
-    [14.82, 1.92, 27],
-    [15.35, 2.38, 32],
-    [15.79, 2.66, 37],
-    [15.76, 3.01, 43],
-    [15.47, 3.46, 48],
-    [15.49, 4.02, 54],
-    [15.14, 4.54, 60],
-    [15.04, 4.93, 66],
-    [14.99, 5.59, 72],
-    [14.77, 6.34, 79],
-    [14.82, 6.98, 86],
-    [14.85, 7.92, 92],
-    [14.85, 8.45, 99],
-    [14.9, 9.19, 106],
-    [14.39, 9.91, 114],
-    [14.03, 10.63, 121],
-    [13.77, 11.5, 128],
-    [13.31, 12.25, 135],
-    [13.04, 13.04, 143],
-    [12.77, 13.95, 151],
-    [12.34, 14.94, 158],
-    [12.02, 15.87, 166],
-    [11.48, 16.73, 174],
-    [11.12, 17.62, 181],
-    [8.71, 23.4, 203],
-    [6.88, 31.35, 247],
-    [5.45, 41.2, 290],
-    [4.3, null, 336],
-    [2.87, null, 424],
-    [1.66, null, 517],
-    [0.98, null, 608],
-    [0.58, null, 700],
-    [0.43, null, 789],
+    [4.99, 0.11, 1],
+    [6.05, 0.19, 2],
+    [6.55, 0.33, 4],
+    [7.77, 0.5, 6],
+    [9.12, 0.63, 8],
+    [10.23, 0.76, 10],
+    [11.13, 0.94, 12],
+    [11.84, 1.11, 15],
+    [12.59, 1.23, 17],
+    [13.79, 1.6, 22],
+    [14.79, 1.97, 27],
+    [15.52, 2.28, 32],
+    [15.75, 2.68, 37],
+    [15.61, 3.1, 43],
+    [15.5, 3.44, 48],
+    [15.48, 4.02, 54],
+    [15.17, 4.47, 60],
+    [15.03, 5.13, 66],
+    [14.9, 5.68, 72],
+    [14.81, 6.25, 79],
+    [14.95, 6.91, 85],
+    [14.85, 7.77, 92],
+    [14.8, 8.45, 99],
+    [14.62, 9.12, 106],
+    [14.34, 9.95, 113],
+    [14.08, 10.62, 121],
+    [13.96, 11.55, 128],
+    [13.48, 12.39, 136],
+    [13.03, 13.03, 143],
+    [12.62, 13.8, 150],
+    [12.28, 14.83, 158],
+    [11.96, 15.76, 166],
+    [11.47, 16.58, 173],
+    [11.13, 17.7, 182],
+    [8.81, 23.13, 204],
+    [6.9, 31.19, 245],
+    [5.42, 41.15, 290],
+    [4.35, null, 335],
+    [2.79, null, 424],
+    [1.65, null, 518],
+    [0.93, null, 610],
+    [0.57, null, 699],
+    [0.32, null, 791],
     null,
     null,
     null,
@@ -3370,44 +3370,44 @@
    "ewinter_50": [
     null,
     [4.51, 0.02, 1],
-    [5.05, 0.03, 4],
-    [7.67, 0.08, 7],
-    [9.82, 0.13, 11],
-    [11.65, 0.17, 16],
-    [13.16, 0.2, 20],
-    [14.2, 0.25, 24],
-    [15.05, 0.32, 29],
-    [15.82, 0.34, 33],
-    [16.34, 0.39, 37],
-    [17.33, 0.52, 47],
-    [18.26, 0.65, 57],
-    [18.44, 0.71, 67],
-    [18.19, 0.98, 78],
-    [17.7, 1.14, 90],
-    [16.98, 1.2, 102],
-    [16.05, 1.49, 116],
-    [15.11, 1.71, 129],
-    [14.23, 1.92, 144],
-    [13.21, 2.17, 158],
-    [12.29, 2.54, 173],
-    [11.49, 2.79, 189],
-    [10.57, 2.98, 205],
-    [9.94, 3.45, 221],
-    [9.17, 3.85, 238],
-    [8.7, 4.49, 253],
-    [8.06, 4.7, 269],
-    [7.36, 5.19, 286],
-    [6.83, 5.79, 303],
-    [6.41, 6.41, 318],
-    [6.01, 7.1, 335],
-    [5.39, 7.66, 349],
-    [5.0, 8.35, 367],
-    [4.59, 9.2, 383],
-    [4.35, 10.27, 398],
-    [2.72, 16.75, 471],
-    [1.9, 26.65, 554],
-    [1.16, 39.55, 644],
-    [0.75, null, 728],
+    [5.05, 0.06, 4],
+    [7.67, 0.11, 7],
+    [9.87, 0.18, 11],
+    [11.69, 0.21, 16],
+    [13.32, 0.27, 20],
+    [14.24, 0.32, 24],
+    [15.18, 0.4, 29],
+    [16.09, 0.44, 33],
+    [16.7, 0.51, 37],
+    [17.78, 0.65, 47],
+    [18.67, 0.81, 57],
+    [19.07, 1.0, 67],
+    [19.09, 1.18, 79],
+    [18.69, 1.28, 90],
+    [18.21, 1.53, 103],
+    [17.34, 1.76, 116],
+    [16.27, 2.0, 130],
+    [15.58, 2.32, 144],
+    [14.47, 2.62, 160],
+    [13.6, 3.02, 175],
+    [12.67, 3.44, 192],
+    [11.9, 3.86, 207],
+    [10.99, 4.09, 225],
+    [10.4, 4.52, 241],
+    [9.87, 5.22, 258],
+    [9.22, 5.73, 272],
+    [8.55, 6.16, 291],
+    [8.15, 6.84, 306],
+    [7.46, 7.46, 324],
+    [6.8, 8.06, 339],
+    [6.72, 9.17, 355],
+    [6.04, 9.77, 372],
+    [5.58, 10.67, 389],
+    [5.07, 11.66, 406],
+    [3.51, 18.72, 476],
+    [2.4, 28.77, 563],
+    [1.51, 41.55, 656],
+    [1.0, null, 746],
     null,
     null,
     null,
