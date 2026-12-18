@@ -8,6 +8,32 @@ from zoneinfo import ZoneInfo
 import db
 
 PT = ZoneInfo('America/Los_Angeles')
+
+# Which platform this build covers (set by the workflow): Collector Crypt's own site, or Coinbase Collect.
+SITE = os.environ.get('EPI_SITE', 'cc')
+SITE_PAGE = {'cc': '/', 'coinbase': '/coinbase'}
+SITE_DATA = {'cc': 'data/epicenter.json', 'coinbase': 'data/coinbase.json'}
+# Text that differs on the Coinbase page (old -> new; each must appear in the page exactly as written)
+COINBASE_TEXT = [
+    ('<title>Epicenter · Collector Crypt Gacha Cheatsheet</title>', '<title>Epicenter · Coinbase Collect Pack Cheatsheet</title>'),
+    ('content="Type your bankroll, get the Collector Crypt gacha machine most likely to grow it. Live inventory, every machine, updates every hour."',
+     'content="Type your bankroll, get the Coinbase Collect pack most likely to grow it. Live inventory, every pack, updates every hour."'),
+    ('<meta property="og:title" content="Epicenter · Collector Crypt Gacha Cheatsheet">', '<meta property="og:title" content="Epicenter · Coinbase Collect Pack Cheatsheet">'),
+    ('<meta property="og:url" content="https://epicenter.saprozoic.dev/">', '<meta property="og:url" content="https://epicenter.saprozoic.dev/coinbase">'),
+    ('<meta property="og:image:alt" content="Epicenter: Collector Crypt Gacha Cheatsheet">', '<meta property="og:image:alt" content="Epicenter: Coinbase Collect Pack Cheatsheet">'),
+    ('<div class="brand">Collector Crypt Gacha Cheatsheet</div>', '<div class="brand">Coinbase Collect Pack Cheatsheet</div>'),
+    ('Inventories, card values + odds originate on Collector Crypt. Not affiliated with Collector Crypt or Holoscope.',
+     'Coinbase Collect packs are supplied and run by Collector Crypt; inventories, card values + odds originate there. Not affiliated with Coinbase, Collector Crypt or Holoscope.'),
+    ('<a href="data/epicenter.json" target="_blank" rel="noopener">epicenter.json</a>', '<a href="data/coinbase.json" target="_blank" rel="noopener">coinbase.json</a>'),
+    ('<span><b>Epicenter</b> &middot; Collector Crypt Gacha Cheatsheet</span>', '<span><b>Epicenter</b> &middot; Coinbase Collect Pack Cheatsheet</span>'),
+]
+
+def switch_html():
+    def a(site, label):
+        cur = ' aria-current="page"' if site == SITE else ''
+        return '<a href="%s"%s>%s</a>' % (SITE_PAGE[site], cur, label)
+    return ('<nav class="sites" aria-label="Platform">%s%s</nav>'
+            % (a('cc', 'Collector Crypt'), a('coinbase', 'Coinbase<span class="new">NEW</span>')))
 TIERS = ['common', 'uncommon', 'rare', 'epic']
 BANDS = [('d', 25, 100), ('a', 150, 900), ('b', 1000, 4000), ('c', 4500, 10**9)]
 
@@ -104,10 +130,12 @@ def open_data(pull, stamp, rows, mach, X, cc, grid=None):
     return dict(
         schema='epicenter/1',
         generatedAt=pull['t'], generatedAtPT=stamp,
-        about='Which Collector Crypt gacha machine gives a bankroll the best chance to double before it runs out, '
+        platform=('Coinbase Collect' if SITE == 'coinbase' else 'Collector Crypt'),
+        about=('Which Coinbase Collect pack' if SITE == 'coinbase' else 'Which Collector Crypt gacha machine') +
+              ' gives a bankroll the best chance to double before it runs out, '
               'from 30,000 simulated sessions per bankroll, selling every card back instantly. Every machine loses '
               'money on average; this only ranks them against each other. Not financial advice.',
-        site='https://epicenter.saprozoic.dev',
+        site='https://epicenter.saprozoic.dev' + ('/coinbase' if SITE == 'coinbase' else ''),
         source=dict(name='Holoscope', url='https://holoscope.app', note='Pool inventories, odds and buybacks via the Holoscope API (Knut\u2019s Gap Tracker).'),
         license='Free to use with a link to https://epicenter.saprozoic.dev and to Holoscope (https://holoscope.app) as the data source.',
         updates='Every hour at about :13 UTC. Fetch at most a few times an hour.',
@@ -260,10 +288,17 @@ def main(pull_path, prev_path=None):
     cc = {name: code for code, name, *_ in site2db.parse(pull)[0]}   # sheet name -> Collector Crypt machine code
     R['__D__'] = json.dumps(dict(rows=rows, mach=mach, T=D['T'], epic=E, cc=cc, grid=D.get('grid')), separators=(',', ':'))
 
+    R['__SWITCH__'] = switch_html()
+    R['__SITE__'] = json.dumps(SITE)
+    R['__DATAFILE__'] = SITE_DATA[SITE]
     h = open('page_template.html').read()
     for k, v in R.items():
         assert h.count(k) == 1, k
         h = h.replace(k, v)
+    if SITE == 'coinbase':
+        for old, new in COINBASE_TEXT:
+            assert h.count(old) >= 1, old
+            h = h.replace(old, new)
     assert '__' not in h.replace('__proto__', '').replace('__gap', ''), [l for l in h.splitlines() if '__' in l][:3]
     open('bankroll-table.html', 'w').write(h)
     import re   # keep plain number lists on one line, so the per-machine grid stays small

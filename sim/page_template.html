@@ -70,6 +70,13 @@ footer{font-size:13.5px;color:var(--muted);line-height:1.7}
 .mast-mid .meta{margin-top:0}
 .mast-mid .disclaim{margin:0}
 .mast-copy{display:flex;flex-direction:column;gap:12px}
+.sites{display:inline-flex;align-self:flex-start;border:1px solid var(--line);border-radius:6px;padding:3px;gap:3px;background:var(--panel)}
+.sites a{font:700 14px/1 var(--sans);padding:9px 14px;border-radius:4px;color:var(--muted);text-decoration:none;white-space:nowrap}
+.sites a:hover{color:var(--ink);background:var(--sunk)}
+.sites a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+.sites a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sites .new{font-size:10.5px;font-weight:800;letter-spacing:.04em;color:var(--a);margin-left:6px;vertical-align:1px}
+.sites a[aria-current="page"] .new{color:inherit;opacity:.7}
 .brand{font-size:clamp(19px,2.2vw,26px);font-weight:700;letter-spacing:-.01em;line-height:1.2;color:var(--muted);margin-top:-6px}
 .mast-copy h1{font-size:clamp(46px,7.5vw,84px);color:var(--a)}
 .home{align-self:flex-start;margin-bottom:-6px;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none}
@@ -340,6 +347,7 @@ footer b{color:var(--ink)}
     <div class="mast-copy">
       <a class="home" href="https://saprozoic.dev">&larr; saprozoic.dev</a>
       <h1>Epicenter</h1>
+      __SWITCH__
       <div class="brand">Collector Crypt Gacha Cheatsheet</div>
       <p class="lede">Type your bankroll &rarr; get the machine most likely to grow it. Live inventory, every machine.</p>
       <p class="credit">All data pulled from <a href="https://holoscope.app" target="_blank" rel="noopener">Holoscope</a>, Knut&rsquo;s Gap Tracker</p>
@@ -522,12 +530,13 @@ __CALLOUTS__
 
 <script>
 const D=__D__;
+const SITE=__SITE__, SK=SITE==='cc'?'':'-'+SITE;   // which platform this page covers; filters are remembered per platform
 __ZONES__
 function ROWS(){ return D.rows; }
 function ZN(){ return ZN_LIST; }
 const nm=s=>s;
 const EXT='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>';
-const ccUrl=n=>(D.cc&&D.cc[n])?'https://collectorcrypt.com/r/1bg5sijn55vk/gacha/'+encodeURIComponent(D.cc[n]):null;   // new CC site: /r/{ref}/{path} saves the referral, then opens the path
+const ccUrl=n=>(SITE==='cc'&&D.cc&&D.cc[n])?'https://collectorcrypt.com/r/1bg5sijn55vk/gacha/'+encodeURIComponent(D.cc[n]):null;   // new CC site: /r/{ref}/{path} saves the referral, then opens the path
 const goBtn=n=>{const u=ccUrl(n);return u?`<a class="go-btn" href="${u}" target="_blank" rel="noopener" title="Opens Collector Crypt with my referral link">Open ${nm(n)} ${EXT}</a><div class="refnote">Machine links use my referral code</div>`:'';};
 const nmLink=n=>{const u=ccUrl(n);return u?`<a href="${u}" target="_blank" rel="noopener" title="Opens Collector Crypt with my referral link">${nm(n)}</a>`:nm(n);};
 const money=n=>'$'+n.toLocaleString();
@@ -561,13 +570,13 @@ const FRESH=__FRESH__;
 const mb=document.querySelector('#mtbl tbody');
 // All machines: category + pack filters and click-to-sort columns, remembered in this browser.
 const CATS=[['pokemon','Pok\u00e9mon'],['e10','Pok\u00e9mon'],['onepiece','One Piece'],['dragonball','Dragon Ball'],['riftbound','Riftbound'],['lorcana','Lorcana'],
-  ['anime','Anime'],['ewatch','Watches'],['sports','Sports (mixed)'],['basketball','Basketball'],['baseball','Baseball'],['football','Football'],['soccer','Soccer']];
+  ['anime','Anime'],['ewatch','Watches'],['sports','Sports (mixed)'],['basketball','Basketball'],['baseball','Baseball'],['football','Football'],['soccer','Soccer'],['eopoke','Pok\u00e9mon']];
 const catOf=m=>{const code=String((D.cc&&D.cc[m.n])||'').toLowerCase(),pre=code.split('_')[0];const hit=CATS.find(c=>c[0]===pre);
   return hit?hit[1]:(pre?pre.charAt(0).toUpperCase()+pre.slice(1):'Other');};
 const MSORT={n:['asc','Machine'],cost:['asc','pack price'],bb:['desc','buyback'],sus:['desc','sustain'],floor:['asc','floor loss'],step:['desc','step-up'],hit:['desc','hit size'],fresh:['desc','read time']};
 const MDEF={cats:[],packs:[],sort:null,dir:null};
-let MF;try{MF=Object.assign({},MDEF,JSON.parse(localStorage.getItem('epi-machines')||'{}'));}catch(e){MF={...MDEF};}
-const saveMF=()=>{try{localStorage.setItem('epi-machines',JSON.stringify(MF));}catch(e){}};
+let MF;try{MF=Object.assign({},MDEF,JSON.parse(localStorage.getItem('epi-machines'+SK)||'{}'));}catch(e){MF={...MDEF};}
+const saveMF=()=>{try{localStorage.setItem('epi-machines'+SK,JSON.stringify(MF));}catch(e){}};
 const mCats=[...new Set(D.mach.map(catOf))].sort((a,b)=>(CATS.findIndex(c=>c[1]===a)+99)%99-(CATS.findIndex(c=>c[1]===b)+99)%99||a.localeCompare(b));
 const mPacks=[...new Set(D.mach.map(m=>m.cost))].sort((a,b)=>a-b);
 function mChips(el,items,key,label){
@@ -585,7 +594,7 @@ document.querySelectorAll('#mtbl thead th').forEach(th=>{
     else{MF.sort=null;MF.dir=null;}           // third click: back to the default order
     saveMF();drawMachines();};
 });
-document.getElementById('mfReset').onclick=()=>{MF={...MDEF,cats:[],packs:[]};try{localStorage.removeItem('epi-machines');}catch(e){}drawMachines();};
+document.getElementById('mfReset').onclick=()=>{MF={...MDEF,cats:[],packs:[]};try{localStorage.removeItem('epi-machines'+SK);}catch(e){}drawMachines();};
 function machineRow(m){
   const stale=(!FRESH.includes(m.fresh) && m.fresh!=='recon');
   const tr=document.createElement('tr');
@@ -711,8 +720,8 @@ function drawEpic(v){
 const G=D.grid, ob=document.querySelector('#otbl tbody'), osum=document.getElementById('osum');
 const OSORT={n:['asc','machine'],cost:['asc','pack price'],p2:['desc','chance to double'],k1:['desc','chance of $5,000'],md:['desc','median packs'],gap:['desc','gap to the pick']};
 const ODEF={cats:[],packs:[],sort:null,dir:null};
-let OF;try{OF=Object.assign({},ODEF,JSON.parse(localStorage.getItem('epi-odds')||'{}'));}catch(e){OF={...ODEF};}
-const saveOF=()=>{try{localStorage.setItem('epi-odds',JSON.stringify(OF));}catch(e){}};
+let OF;try{OF=Object.assign({},ODEF,JSON.parse(localStorage.getItem('epi-odds'+SK)||'{}'));}catch(e){OF={...ODEF};}
+const saveOF=()=>{try{localStorage.setItem('epi-odds'+SK,JSON.stringify(OF));}catch(e){}};
 let oLast=NaN;
 function oChips(el,items,key,label){
   el.innerHTML='';
@@ -729,7 +738,7 @@ document.querySelectorAll('#otbl thead th').forEach(th=>{
     else{OF.sort=null;OF.dir=null;}
     saveOF();drawOdds(oLast);};
 });
-document.getElementById('ofReset').onclick=()=>{OF={...ODEF,cats:[],packs:[]};try{localStorage.removeItem('epi-odds');}catch(e){}drawOdds(oLast);};
+document.getElementById('ofReset').onclick=()=>{OF={...ODEF,cats:[],packs:[]};try{localStorage.removeItem('epi-odds'+SK);}catch(e){}drawOdds(oLast);};
 const p1=x=>x==null?'&mdash;':(x<0.05&&x>0?'&lt;0.1%':x.toFixed(1)+'%');
 function drawOdds(v){
   oLast=v;
@@ -898,12 +907,18 @@ redraw();
   async function check(){
     if(busy||document.hidden) return; busy=true;
     try{
-      const r=await fetch('data/epicenter.json?v='+Date.now(),{cache:'no-store'});
+      const r=await fetch('__DATAFILE__?v='+Date.now(),{cache:'no-store'});
       if(r.ok){const j=await r.json(), g=Date.parse(j.generatedAt);
         if(g>t+1000) {newer=j.generatedAt; apply();}}
     }catch(e){} finally{busy=false;}
   }
   window.epiCheck=check;
+  document.querySelectorAll('.sites a:not([aria-current])').forEach(a=>a.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.button) return;   // new tab: plain link
+    e.preventDefault();
+    try{sessionStorage.setItem(SS,JSON.stringify({y:scrollY,at:Date.now()}));}catch(x){}
+    location.href=a.getAttribute('href')+location.hash;
+  }));
   setTimeout(check,20000); setInterval(check,5*60000);
   document.addEventListener('visibilitychange',()=>{ if(!document.hidden){ if(newer) apply(); else check(); }});
   document.addEventListener('focusout',()=>setTimeout(apply,1500));

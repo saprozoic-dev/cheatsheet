@@ -23,6 +23,13 @@ KEY = os.environ.get("GAP_API_KEY", "").strip()
 UA = "Epicenter cheatsheet (epicenter.saprozoic.dev) - hourly read via the v1 API"
 ORDER = ["common", "uncommon", "rare", "epic"]
 SPACING = 2.2 if KEY else 31.0
+# Which machines to pull. Collector Crypt's own site (default) = every listed machine.
+# Coinbase Collect = the machines Holoscope files under "Omni Pokemon" (94% buyback, $25-$5,000).
+SITE = os.environ.get("EPI_SITE", "cc")
+SITES = {
+    "cc":       dict(path="/machines?listed=true", keep=lambda m: m.get("open") and m.get("listed"), min=30),
+    "coinbase": dict(path="/machines", keep=lambda m: m.get("open") and m.get("category") == "Omni Pokemon", min=5),
+}
 
 
 def get(path, tries=4):
@@ -90,8 +97,9 @@ def tier_entry(code, mach_tier, inv_tier, buckets):
 
 
 def main(dst):
-    print(f"Gap Tracker v1 at {BASE} ({'with' if KEY else 'without'} a key)", flush=True)
-    machines = [m for m in get("/machines?listed=true")["machines"] if m.get("open") and m.get("listed")]
+    cfg = SITES[SITE]
+    print(f"Gap Tracker v1 at {BASE} ({'with' if KEY else 'without'} a key), site {SITE}", flush=True)
+    machines = [m for m in get(cfg["path"])["machines"] if cfg["keep"](m)]
     out = {"t": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z"), "m": {}}
     for m in machines:
         time.sleep(SPACING)
@@ -106,7 +114,7 @@ def main(dst):
         tiers = [tier_entry(code, by_key_m.get(k), by_key_v.get(k), buckets) for k in ORDER]
         out["m"][code] = [m["priceCents"] / 100, m.get("buybackRate"), m.get("name") or code, tiers]
         print(f"  {code}", flush=True)
-    if len(out["m"]) < 30:
+    if len(out["m"]) < cfg["min"]:
         raise SystemExit(f"only {len(out['m'])} machines - tracker looks wrong, not publishing")
     json.dump(out, open(dst, "w"))
     print(f"pulled {len(out['m'])} machines at {out['t']}")

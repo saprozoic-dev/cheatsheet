@@ -8,7 +8,7 @@ Pull format (made by pull.py):
 counts = cards per histogram bar; bins (v1 API) = each bar's [lo, hi] value range.
 Older pulls without the name field ([price, buyback, all24, tiers]) are accepted too.
 """
-import json, sys, datetime
+import json, sys, os, datetime
 from zoneinfo import ZoneInfo
 
 CODES = {  # site code -> (sheet name, db variable); order = board order
@@ -30,6 +30,11 @@ CODES = {  # site code -> (sheet name, db variable); order = board order
  'riftbound_50':('Riftbound 50','RIFT50'), 'lorcana_50':('Lorcana $50','LOR50'),
  'lorcana_100':('Lorcana $100','LOR100'), 'anime_75':('Anime $75','ANIME75'),
 }
+# Coinbase Collect packs (Holoscope category "Omni Pokemon"), used when EPI_SITE=coinbase
+CODES_COINBASE = {c: ('Coinbase $%s' % p, 'CB%s' % p) for c, p in
+    [('eopoke_25', 25), ('eopoke_50', 50), ('eopoke_100', 100), ('eopoke_250', 250),
+     ('eopoke_500', 500), ('eopoke_1000', 1000), ('eopoke_2500', 2500), ('eopoke_5000', 5000)]}
+if os.environ.get('EPI_SITE', 'cc') == 'coinbase': CODES = CODES_COINBASE
 TIERS = ['common', 'uncommon', 'rare', 'epic']
 
 def label(iso):
