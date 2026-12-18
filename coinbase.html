@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Epicenter · Coinbase Collect Pack Cheatsheet</title>
+<meta name="description" content="Type your bankroll, get the Coinbase Collect pack most likely to grow it. Live inventory, every pack, updates every hour.">
+<meta name="theme-color" content="#dc9c45">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="saprozoic.dev">
+<meta property="og:title" content="Epicenter · Coinbase Collect Pack Cheatsheet">
+<meta property="og:description" content="Type your bankroll, get the Coinbase Collect pack most likely to grow it. Live inventory, every pack, updates every hour.">
+<meta property="og:url" content="https://epicenter.saprozoic.dev/coinbase">
+<meta property="og:image" content="https://epicenter.saprozoic.dev/sim/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Epicenter: Coinbase Collect Pack Cheatsheet">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23a6640c'/><text x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='white' text-anchor='middle'>E</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE work: a printed rate card for gacha players, dense and exact
+   IDEA the cheat sheet a planning office would pin up: ruled tables, a verdict in the margin
+   PICTURE the live pick panel for the typed bankroll, then the ruled bankroll table
+   COLOUR stone ground, black ink, white panels, brick for the verdict; four band colours
+   TYPE Schibsted Grotesk 800/700 display + Schibsted Grotesk text
+   LAYOUT title left with the freshness card right; tool panel full width; sections stack */
+:root{
+  --bg:#e7e4df; --panel:#ffffff; --sunk:#f4f2ee; --ink:#141210; --muted:#5b554f; --faint:#857e76; --line:#d5d0c8; --rule:#141210;
+  --acc:#c8371e; --acc-bg:#f7e1dc;
+  --d:#c8371e; --d-bg:#f7e1dc; --a:#a6640c; --a-bg:#f4e6cf; --b:#2b5c8a; --b-bg:#dee8f2; --c:#2f6b4c; --c-bg:#dcebe2;
+  --warn:#a6640c;
+  --sans:"Schibsted Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171513; --panel:#211e1b; --sunk:#1b1917; --ink:#f0ece6; --muted:#b3aba1; --faint:#8a8279; --line:#38332e; --rule:#f0ece6;
+  --acc:#ea6247; --acc-bg:#3b211b;
+  --d:#ea6247; --d-bg:#3b211b; --a:#dc9c45; --a-bg:#33291b; --b:#7aa7d4; --b-bg:#1c2834; --c:#76b791; --c-bg:#1b2c22;
+  --warn:#dc9c45; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#171513; --panel:#211e1b; --sunk:#1b1917; --ink:#f0ece6; --muted:#b3aba1; --faint:#8a8279; --line:#38332e; --rule:#f0ece6;
+  --acc:#ea6247; --acc-bg:#3b211b;
+  --d:#ea6247; --d-bg:#3b211b; --a:#dc9c45; --a-bg:#33291b; --b:#7aa7d4; --b-bg:#1c2834; --c:#76b791; --c-bg:#1b2c22;
+  --warn:#dc9c45; color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:1760px;margin:0 auto;padding-left:max(3vw,16px);padding-right:max(3vw,16px)}
+h1,h2,h3{margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800;line-height:1.04}
+h2{font-size:clamp(22px,2.6vw,28px);font-weight:700;line-height:1.15}
+h3{font-size:17px;font-weight:700;line-height:1.3}
+.lede{font-size:clamp(16px,1.5vw,18px);color:var(--muted);max-width:56ch;margin:0}
+.eyebrow{font-size:13px;font-weight:600;color:var(--muted)}
+.n{font-variant-numeric:tabular-nums}
+.dim{color:var(--muted)}
+
+/* masthead */
+.mast{padding-top:clamp(28px,4vw,52px);padding-bottom:22px;border-bottom:2px solid var(--rule)}
+footer{font-size:13.5px;color:var(--muted);line-height:1.7}
+.mast-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(330px,0.8fr);gap:28px 48px;align-items:end}
+.mast-mid{display:flex;flex-direction:column;gap:10px;padding-bottom:4px}
+.mast-mid .meta{margin-top:0}
+.mast-mid .disclaim{margin:0}
+.mast-copy{display:flex;flex-direction:column;gap:12px}
+.sites{display:inline-flex;align-self:flex-start;border:1px solid var(--line);border-radius:6px;padding:3px;gap:3px;background:var(--panel)}
+.sites a{font:700 14px/1 var(--sans);padding:9px 14px;border-radius:4px;color:var(--muted);text-decoration:none;white-space:nowrap}
+.sites a:hover{color:var(--ink);background:var(--sunk)}
+.sites a[aria-current="page"]{background:var(--ink);color:var(--bg)}
+.sites a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sites .new{font-size:10.5px;font-weight:800;letter-spacing:.04em;color:var(--a);margin-left:6px;vertical-align:1px}
+.sites a[aria-current="page"] .new{color:inherit;opacity:.7}
+.brand{font-size:clamp(19px,2.2vw,26px);font-weight:700;letter-spacing:-.01em;line-height:1.2;color:var(--muted);margin-top:-6px}
+.mast-copy h1{font-size:clamp(46px,7.5vw,84px);color:var(--a)}
+.home{align-self:flex-start;margin-bottom:-6px;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none}
+.home:hover{color:var(--a)}
+.refnote{margin-top:6px;font-size:12px;color:var(--faint)}
+.credit{font-size:14px;color:var(--muted);margin:0}
+.credit a{color:var(--ink);font-weight:600}
+.updated{--fc:var(--c);--fbg:var(--c-bg);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center}
+.updated.old{--fc:var(--a);--fbg:var(--a-bg)}
+.updated.stale{--fc:var(--d);--fbg:var(--d-bg)}
+.up-pulse{width:14px;height:14px;border-radius:50%;background:var(--fc);box-shadow:0 0 0 6px var(--fbg);grid-row:1}
+.up-main{font-size:clamp(24px,3vw,32px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.up-main b{color:var(--fc);font-weight:800}
+.up-sub{grid-column:2;font-size:14px;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13.5px;color:var(--muted)}
+.meta span{white-space:nowrap}
+
+.changes{margin-top:20px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.changes summary{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;padding:14px 52px 14px 20px;cursor:pointer;list-style:none;position:relative}
+.changes summary::-webkit-details-marker{display:none}
+.changes summary:hover{background:var(--sunk);border-radius:10px}
+.changes summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:10px}
+.ch-t{font-size:16px;font-weight:800}
+.ch-s{font-size:14px;color:var(--muted)}
+.ch-i{position:absolute;right:20px;top:50%;width:10px;height:10px;border-right:2.5px solid var(--muted);border-bottom:2.5px solid var(--muted);transform:translateY(-70%) rotate(45deg);transition:transform .15s}
+.changes[open] .ch-i{transform:translateY(-30%) rotate(-135deg)}
+.changes .callouts{padding:0 16px 16px}
+.changes .callout{background:var(--sunk);border-color:var(--line)}
+.changes .moves li{background:var(--panel)}
+.promo{position:relative;margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;
+  padding:9px 10px 9px 18px;border-radius:10px;background:color-mix(in srgb,var(--a) 11%,var(--panel));border:1px solid color-mix(in srgb,var(--a) 45%,transparent)}
+.promo-txt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+.promo-txt b{font-size:15px;font-weight:800;color:var(--a)}
+.promo-txt span{font-size:14px;color:var(--muted)}
+.promo-btn{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;text-decoration:none;color:#fff;background:var(--a);padding:7px 13px;border-radius:7px;white-space:nowrap}
+.promo-btn:hover{filter:brightness(1.07)}
+@media(max-width:520px){.promo{flex-wrap:nowrap}.promo-txt span{display:none}.promo-txt b{font-size:14.5px}}
+.promo-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.footbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;border-top:1px solid var(--line);margin-top:18px;padding-top:16px;font-size:14px}
+.footbar .play-link{display:inline-flex;align-items:center;gap:6px;color:var(--a);font-weight:700;text-decoration:none}
+.footbar .play-link:hover{text-decoration:underline}
+.disclaim{font-size:13px;color:var(--faint);margin:12px 0 0;max-width:80ch}
+
+/* top strip: changes + referral side by side on wide screens */
+.topstrip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start;margin-top:20px}
+.topstrip .changes,.topstrip .promo{margin-top:0}
+
+/* two-panel layout: What to play (left, always visible) | tabs + tables (right) */
+.layout{display:grid;grid-template-columns:minmax(400px,0.82fr) minmax(0,1.6fr);gap:28px;align-items:start;margin-top:22px;padding-bottom:48px}
+.pickpane{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;display:flex;flex-direction:column;gap:14px;
+  background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:18px;scrollbar-width:thin}
+.pane-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.pane-h h2{font-size:22px}
+.pickpane .lk-in{border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:14px 16px}
+.pickpane .answer{grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 18px}
+.pickpane .ans-stats{grid-template-columns:repeat(4,minmax(0,auto));justify-content:start;gap:12px 24px}
+@media(max-width:520px){.pickpane{padding:12px}.pickpane .ans-stats{grid-template-columns:repeat(2,minmax(0,auto))}.pickpane .zones{grid-template-columns:minmax(0,1fr)}}
+.pickpane .play{grid-template-columns:minmax(0,1fr);padding:0 18px 18px}
+.pickpane .subsec{margin-top:6px}
+.pickpane .zones{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pickpane .why{grid-template-columns:minmax(0,1fr)}
+.mainpane{min-width:0}
+.mainpane .defs,.mainpane .defs-3{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.updated .up-main{font-size:clamp(22px,1.8vw,32px)}
+.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.toc .tabrow{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.toc .tabrow::-webkit-scrollbar{display:none}
+.tab{flex:none;font:600 14.5px/1 var(--sans);color:var(--muted);background:none;border:0;padding:15px 12px 13px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--ink);font-weight:800;border-bottom-color:var(--acc)}
+.tab:focus-visible{outline:2px solid var(--acc);outline-offset:-4px;border-radius:4px}
+
+main{padding-top:22px;min-height:60vh}
+section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:64px}
+.subsec{display:flex;flex-direction:column;gap:16px;margin-top:22px}
+.shead{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+.shead .eyebrow{font-weight:500}
+.note{font-size:14px;color:var(--muted);max-width:80ch;margin:0}
+.note b{color:var(--ink)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+
+/* tool */
+.lookup{overflow:hidden}
+.lk-in{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:16px 20px;background:var(--sunk)}
+.lk-in label{font-size:15px;font-weight:700}
+.field{display:flex;align-items:center;gap:4px;background:var(--panel);border:1.5px solid var(--ink);border-radius:5px;padding:7px 12px}
+.field span{color:var(--faint);font-size:20px;font-weight:600}
+input{border:0;background:transparent;color:var(--ink);font:700 24px/1.1 var(--sans);width:6.5ch;padding:0;font-variant-numeric:tabular-nums}
+input:focus{outline:none}
+input::placeholder{color:var(--faint);font-weight:500}
+.field:focus-within{box-shadow:0 0 0 3px var(--acc-bg)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:600 13.5px/1 var(--sans);padding:9px 11px;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--muted);cursor:pointer;font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.chip:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.answer{padding:24px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:start}
+.ans-main{display:flex;flex-direction:column;gap:6px}
+.ans-pick{font-size:clamp(30px,4.6vw,46px);font-weight:800;line-height:1.04;letter-spacing:-.025em;color:var(--zc,var(--ink))}
+.ans-why{color:var(--muted);max-width:60ch;margin:4px 0 0;font-size:15px}
+.ans-why b{color:var(--ink)}
+.ans-alt{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:4px;padding-top:10px;border-top:1px solid var(--line)}
+.alt-lab{font-size:13px;font-weight:600;color:var(--faint)}
+.alt-lab.is-tie{color:var(--zc,var(--muted))}
+.alt-nm{font-size:19px;font-weight:700}
+.alt-nm a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.alt-nm a:hover{text-decoration-color:currentColor}
+.go-btn{display:inline-flex;width:fit-content;align-self:flex-start;align-items:center;gap:7px;margin-top:10px;font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:var(--zc,var(--ink));padding:7px 13px;border-radius:7px}
+.go-btn:hover{filter:brightness(1.08)} .go-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.alt-p{font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ans-stats{display:grid;grid-template-columns:repeat(2,minmax(0,auto));gap:14px 28px;align-items:start}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-size:26px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--muted)}
+.zbadge{font-size:13px;font-weight:700;padding:6px 10px;border-radius:4px;white-space:nowrap;background:var(--zbg);color:var(--zc)}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:0 22px 22px}
+.phead{grid-column:1/-1;font-size:14px;font-weight:700;color:var(--muted)}
+.pcard{border:1px solid var(--line);border-radius:5px;padding:14px 16px;background:var(--sunk);display:flex;flex-direction:column;gap:6px}
+.pcard .plab{font-size:13px;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:8px}
+.pcard .plab::before{content:"";width:10px;height:10px;background:var(--pc,var(--line));border-radius:2px}
+.pcard .pnm{font-size:18px;font-weight:700;line-height:1.2}
+.pcard p{margin:0;font-size:14px;color:var(--muted);line-height:1.55}
+.pcard p b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* definitions */
+.defs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px}
+.term dt{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:800;letter-spacing:-.01em}
+.term dt::before{content:"";flex:none;width:12px;height:12px;border:2.5px solid var(--acc)}
+.term.sim dt::before{border-color:var(--b);border-radius:0}
+.term.money dt::before{border-radius:50%}
+.term dd{margin:0;font-size:14.5px;color:var(--muted);line-height:1.5}
+.keyhead{font-size:14px;font-weight:700;color:var(--muted);margin-top:4px}
+.keybox>summary{display:flex;align-items:center;gap:10px;width:fit-content;font-size:14px;font-weight:700;color:var(--muted);cursor:pointer;list-style:none;padding:4px 30px 4px 0;position:relative;border-radius:4px}
+.keybox>summary::-webkit-details-marker{display:none}
+.keybox>summary:hover{color:var(--ink)}
+.keybox>summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.keybox>summary .ch-i{right:6px;width:8px;height:8px;border-width:0 2px 2px 0}
+.keybox[open]>summary .ch-i{transform:translateY(-30%) rotate(-135deg)}
+.keybox[open]>summary{margin-bottom:10px}
+/* hover a definition -> light up its column (and the reverse) */
+.term{cursor:default;transition:border-color .12s,box-shadow .12s}
+.term.on{border-color:var(--b);box-shadow:0 0 0 1px var(--b)}
+.term.on dt{color:var(--b)}
+table .colhl{box-shadow:inset 0 0 0 999px color-mix(in srgb,var(--b) 13%,transparent)}
+thead th.colhl{color:var(--b)}
+.tiemark.pop,.thinpill.pop{outline:2px solid var(--b);outline-offset:1px}
+@media(prefers-reduced-motion:reduce){.term{transition:none}}
+
+.defs-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13.5px;color:var(--muted);margin:0}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:11px;height:11px;border:2.5px solid var(--acc);border-radius:50%}
+.legend i.sq{border-color:var(--b);border-radius:0}
+
+/* bands */
+.zones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.zone{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.zone .rng{align-self:flex-start;font-size:14px;font-weight:700;color:var(--zc);background:var(--zbg);padding:4px 9px;border-radius:4px;font-variant-numeric:tabular-nums}
+.zone .pick{font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.zone p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
+.zone p b{color:var(--ink)}
+.z-a{--zc:var(--a);--zbg:var(--a-bg)} .z-b{--zc:var(--b);--zbg:var(--b-bg)}
+.z-c{--zc:var(--c);--zbg:var(--c-bg)} .z-d{--zc:var(--d);--zbg:var(--d-bg)}
+.why{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;padding:20px 22px}
+.why p{margin:0 0 10px;font-size:15px;color:var(--muted)}
+.why p:last-child{margin:0}
+.why b{color:var(--ink)}
+.steps{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.steps li{background:var(--sunk);border:1px solid var(--line);border-radius:5px;padding:12px 14px;font-size:14.5px}
+.steps li b{display:block;font-size:15px}
+
+/* callouts from the automatic update */
+.callouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
+.callout{padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.callout p{margin:0;font-size:14.5px;color:var(--muted)}
+.callout p b{color:var(--ink)}
+.callout h3 small{display:block;font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:2px}
+.moves{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14.5px}
+.moves li{padding:7px 10px;background:var(--sunk);border-radius:4px}
+.moves li span{display:block;font-size:13px;color:var(--muted)}
+
+/* tables */
+/* All machines: filters + sortable columns */
+.mfilters{display:flex;flex-direction:column;gap:10px;margin:14px 0 12px}
+.mf-row{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap}
+.mf-lab{font-size:13px;font-weight:700;color:var(--muted);min-width:68px}
+.mfilters .chip{padding:7px 10px;font-size:13px}
+.mfilters .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.mf-foot{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.mf-count{font-size:13.5px;color:var(--muted)}
+.mf-reset{border:0;background:none;padding:2px 0;font:600 13.5px var(--sans);color:var(--muted);text-decoration:underline;cursor:pointer}
+.mf-reset:hover{color:var(--ink)}.mf-reset:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.mf-reset[disabled]{opacity:.45;cursor:default;text-decoration:none}
+#mtbl thead th{padding:0}
+#mtbl .sortbtn{all:unset;box-sizing:border-box;display:flex;justify-content:flex-end;align-items:center;gap:6px;width:100%;padding:10px 14px;cursor:pointer;font:inherit;color:inherit}
+#mtbl th:first-child .sortbtn{justify-content:flex-start}
+#mtbl .sortbtn:hover{background:var(--sunk)}
+#mtbl .sortbtn:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+#mtbl .sortbtn::after{content:"\2195";font-size:11px;color:var(--faint);opacity:.6}
+#mtbl th[aria-sort="ascending"] .sortbtn::after{content:"\25B2";color:var(--acc);opacity:1}
+#mtbl th[aria-sort="descending"] .sortbtn::after{content:"\25BC";color:var(--acc);opacity:1}
+#mtbl td.mf-empty{text-align:center;color:var(--muted);padding:28px 14px;white-space:normal}
+.tblbox{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:660px;font-size:14.5px}
+th,td{text-align:right;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+#tbl th:nth-child(2),#tbl td:nth-child(2),#tbl th:nth-child(3),#tbl td:nth-child(3){text-align:left}
+thead th{font-size:13px;font-weight:700;color:var(--ink);background:var(--panel);border-bottom:2px solid var(--rule);position:sticky;top:0}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:var(--sunk)}
+tbody tr.hi td{background:var(--zbg)}
+td.bank{font-weight:700;font-variant-numeric:tabular-nums}
+td.n,td .n{font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px;vertical-align:1px;background:var(--zc)}
+tr.za{--zc:var(--a);--zbg:var(--a-bg)} tr.zb{--zc:var(--b);--zbg:var(--b-bg)}
+tr.zc{--zc:var(--c);--zbg:var(--c-bg)} tr.zd{--zc:var(--d);--zbg:var(--d-bg)}
+td.pick{font-weight:700;color:var(--zc)}
+.stale{color:var(--warn);font-weight:600}
+.tiemark{font-size:11.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 5px;margin-left:8px;vertical-align:1px}
+.reconpill,.thinpill{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 6px;border-radius:3px;background:var(--a-bg);color:var(--a);margin-left:8px;vertical-align:1px}
+#otbl tr.top td{background:var(--c-bg)}
+#otbl tr.top td:first-child{color:var(--c)}
+#otbl tr.off td{color:var(--faint)}
+#otbl td.gap{color:var(--muted)}
+#otbl .pickpill{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 6px;border-radius:3px;background:var(--c-bg);color:var(--c);border:1px solid var(--c);vertical-align:1px}
+#otbl thead th{padding:0}
+#otbl .sortbtn{all:unset;box-sizing:border-box;display:flex;justify-content:flex-end;align-items:center;gap:6px;width:100%;padding:10px 14px;cursor:pointer;font:inherit;color:inherit}
+#otbl th:first-child .sortbtn{justify-content:flex-start}
+#otbl .sortbtn:hover{background:var(--sunk)}
+#otbl .sortbtn:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+#otbl .sortbtn::after{content:"\2195";font-size:11px;color:var(--faint);opacity:.6}
+#otbl th[aria-sort="ascending"] .sortbtn::after{content:"\25B2";color:var(--acc);opacity:1}
+#otbl th[aria-sort="descending"] .sortbtn::after{content:"\25BC";color:var(--acc);opacity:1}
+#otbl td.mf-empty{text-align:center;color:var(--muted);padding:28px 14px;white-space:normal}
+#etbl tr.top td{background:var(--c-bg)}
+#etbl tr.top td:first-child{color:var(--c)}
+#etbl tr.off td{color:var(--muted)}
+#etbl tr.divrow td{background:var(--sunk);font-size:13px;font-weight:600;color:var(--muted);text-align:left;white-space:normal}
+#etbl .typ{color:var(--faint);font-size:12.5px;margin-left:7px}
+.esum{padding:18px 22px;margin:0;color:var(--muted);font-size:15px}
+.esum b{color:var(--ink)}
+.esum .enm{display:inline-block;font-size:24px;font-weight:800;color:var(--c);letter-spacing:-.02em;margin:4px 0 2px}
+
+ol.proto{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--muted);max-width:80ch}
+ol.proto b{color:var(--ink)}
+.foot{border-top:2px solid var(--rule);padding-top:18px;padding-bottom:40px;font-size:13.5px;color:var(--muted);line-height:1.7}
+footer b{color:var(--ink)}
+
+@media(max-width:1280px){.mast-grid{grid-template-columns:minmax(0,1.3fr) minmax(280px,0.9fr)}.mast-mid{grid-column:1;grid-row:2}}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr)}.pickpane{position:static;max-height:none;overflow:visible}.topstrip{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.zones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.mast-grid{grid-template-columns:minmax(0,1fr);align-items:start}.mast-mid{grid-row:auto;order:3}.why{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.defs,.defs-3{grid-template-columns:repeat(2,minmax(0,1fr))}.answer{grid-template-columns:minmax(0,1fr);gap:18px}.play{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.defs,.defs-3,.zones{grid-template-columns:minmax(0,1fr)}.lk-in{padding:14px}.tab{padding:14px 9px 12px;font-size:14px}.answer{padding:20px 16px}.play{padding:0 16px 18px}table{font-size:13.5px}th,td{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* auto-refresh: the old and new versions of the page cross-fade instead of blinking (Chrome, Edge, Safari) */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.4s}
+</style>
+<!-- auto-refresh: draw the page only once it is fully read, so the cross-fade lands on the finished page at your scroll spot -->
+<link rel="expect" href="#epi-end" blocking="render">
+</head>
+<body>
+
+
+<header class="wrap"><div class="mast">
+  <div class="mast-grid">
+    <div class="mast-copy">
+      <a class="home" href="https://saprozoic.dev">&larr; saprozoic.dev</a>
+      <h1>Epicenter</h1>
+      <nav class="sites" aria-label="Platform"><a href="/">Collector Crypt</a><a href="/coinbase" aria-current="page">Coinbase<span class="new">NEW</span></a></nav>
+      <div class="brand">Coinbase Collect Pack Cheatsheet</div>
+      <p class="lede">Type your bankroll &rarr; get the machine most likely to grow it. Live inventory, every machine.</p>
+      <p class="credit">All data pulled from <a href="https://holoscope.app" target="_blank" rel="noopener">Holoscope</a>, Knut&rsquo;s Gap Tracker</p>
+    </div>
+    <div class="mast-mid">
+      <div class="meta"><span>8 machines</span><span>30k sims per bankroll</span><span>Instant-buyback prices</span></div>
+      <p class="disclaim">For comparison only. Every machine loses money on average. Not financial advice &mdash; only play what you can afford to lose.</p>
+    </div>
+    <div class="updated" id="updated" data-t="2026-12-18T11:09:53.292Z">
+      <span class="up-pulse" aria-hidden="true"></span>
+      <div class="up-main">Updated <b id="upAgo">Dec 18, 3:09 am PT</b></div>
+      <div class="up-sub" id="upSub">Updates every hour</div>
+    </div>
+  </div>
+</div></header>
+
+<div class="wrap topstrip"><details class="changes" id="changes">
+  <summary><span class="ch-t">What changed</span><span class="ch-s">First auto-update</span><span class="ch-i" aria-hidden="true"></span></summary>
+  <div class="callouts">
+<div class="panel callout">
+  <h3>Sustain &amp; picks<small>Auto-update, Dec 18, 3:09 am PT</small></h3>
+  <p><b>First auto-update.</b> All machines now share one read time.</p>
+</div>
+  </div>
+</details>
+<aside class="promo" id="refBox" aria-label="Referral link">
+  <div class="promo-txt"><b>Found this useful?</b><span>Use my referral link &mdash; it keeps the cheatsheet going. Thank you!</span></div>
+  <a class="promo-btn" id="refLink" href="https://collectorcrypt.com/r/1bg5sijn55vk/gacha" target="_blank" rel="noopener">Play with my link <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+</aside></div>
+
+<div class="wrap layout">
+
+<aside class="pickpane" id="pickpane" aria-label="What to play">
+  <div class="pane-h"><h2 id="pickTitle">What to play</h2><span class="eyebrow">Updates as you type</span></div>
+  <div class="lk-in">
+    <label for="bank">Your bankroll</label>
+    <div class="field"><span>$</span><input id="bank" type="text" inputmode="numeric" value="" placeholder="&mdash;&mdash;" autocomplete="off" aria-label="Your bankroll in dollars"></div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+<section id="pick" aria-labelledby="pickTitle">
+  <div class="panel lookup">
+    <div class="answer" id="ans"></div>
+    <div class="play" id="play"></div>
+  </div>
+<div class="subsec" id="bands">
+  <div class="shead"><h2>Bankroll bands</h2><span class="eyebrow">Who leads as bankroll grows</span></div>
+  <div class="zones" id="zones"></div>
+  
+  <div class="panel why">
+    <div>
+      <h3 style="margin-bottom:10px">Why the pick changes with bankroll</h3>
+      <p><b>Sustain</b> keeps you alive. <b>Hit size</b> moves you up. Strong on one usually = weak on the other.</p>
+      <p>Ranking = 30,000 sims per bankroll, counting how often each <b>hits 2&times; before going broke</b>. Weighs both automatically &rarr; best sustain &ne; best pick.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Small bankroll</b>Few packs, epics rarely land. Sustain wins.</li>
+      <li><b>Large bankroll</b>Enough packs for big tiers to hit. Hit size wins.</li>
+    </ol>
+  </div>
+</div>
+</section>
+</aside>
+
+<div class="mainpane">
+<nav class="toc"><div class="tabrow" role="tablist" aria-label="Sections">
+  <button class="tab" role="tab" id="tab-table" aria-controls="table" data-tab="table">Full table</button><button class="tab" role="tab" id="tab-epics" aria-controls="epics" data-tab="epics">Epics</button><button class="tab" role="tab" id="tab-odds" aria-controls="odds" data-tab="odds">Odds by machine</button><button class="tab" role="tab" id="tab-machines" aria-controls="machines" data-tab="machines">All machines</button><button class="tab" role="tab" id="tab-about" aria-controls="about" data-tab="about">About the data</button>
+</div></nav>
+
+<main>
+
+<section id="epics" role="tabpanel" aria-labelledby="tab-epics" tabindex="0">
+  <div class="shead"><h2>What an epic costs, and what it pays</h2><span class="eyebrow">Uses your bankroll (left)</span></div>
+  <p class="panel esum" id="esum"></p>
+  <details class="keybox" open><summary><span>Column key</span><span class="ch-i" aria-hidden="true"></span></summary>
+  <dl class="defs">
+    <div class="term money"><dt>Costs to wait</dt><dd>Avg cost of the 99 non-epic pulls before your 1-in-100 epic.</dd></div>
+    <div class="term money"><dt>Epic pays</dt><dd>Avg epic sell-back. &ldquo;Typ&rdquo; = middle epic, usually lower (a few big cards lift the avg).</dd></div>
+    <div class="term money"><dt>Back per $1</dt><dd>Epic pays &divide; costs to wait. 74&cent; = each $1 lost waiting returns 74&cent; in epic.</dd></div>
+    <div class="term money"><dt>Thin tier</dt><dd>So few cards that a few pulls can change the machine. Picks on one move fast.</dd></div>
+  </dl>
+  </details>
+  <div class="tblbox"><table id="etbl">
+    <thead><tr><th>Machine</th><th>Pulls it buys</th><th>Chance of an epic</th><th>Costs to wait</th><th>Epic pays</th><th>Back per $1</th><th>One epic adds</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note">Sorted by <b>back per $1</b> (machines where an epic is likelier than not); the rest below, by chance. <b>One epic adds</b> = avg epic &divide; your bankroll. No machine pays back the full $1 &mdash; you profit when an epic lands early or big. <span class="thinpill" style="margin-left:0">thin</span> = under 50 epics or 100 commons. 4,000 sims per machine, interpolated between bankrolls. Top pick ranks by doubling, so it can differ.</p>
+</section>
+
+<section id="table" role="tabpanel" aria-labelledby="tab-table" tabindex="0">
+  <div class="shead"><h2>Full table</h2><span class="eyebrow">$50 steps to $500, $100 to $3k, wider to $20k</span></div>
+  <details class="keybox" open><summary><span>Column key</span><span class="ch-i" aria-hidden="true"></span></summary>
+  <dl class="defs">
+    <div class="term sim"><dt>Chance to double</dt><dd>How often a session hits 2&times; your bankroll before you can&rsquo;t buy a pack. Picks ranked by this.</dd></div>
+    <div class="term sim"><dt>Median packs</dt><dd>Packs a typical session lasts. Half run shorter, half longer.</dd></div>
+    <div class="term sim"><dt>Chance of $5,000</dt><dd>How often a session ever reaches $5,000. Shown for bankrolls under $5k.</dd></div>
+    <div class="term sim"><dt>Tie</dt><dd>Top two within sim noise. Treat as equal &mdash; play either.</dd></div>
+  </dl>
+  </details>
+  <div class="tblbox"><table id="tbl">
+    <thead><tr><th>Bankroll</th><th>Best machine</th><th>Runner-up</th><th>Chance to double</th><th>Runner-up&rsquo;s chance</th><th>Median packs</th><th>Chance of $5,000</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note"><span class="tiemark" style="margin-left:0">TIE</span> = within sim noise (2 std errors) &rarr; interchangeable. Median packs = typical session; the avg runs 3&ndash;7&times; higher (early epics). <b>Above $3k:</b> sessions stop at 2&times; or bust; machines only simmed up to 100 packs of bankroll.</p>
+</section>
+
+<section id="odds" role="tabpanel" aria-labelledby="tab-odds" tabindex="0">
+  <div class="shead"><h2>Every machine at your bankroll</h2><span class="eyebrow" id="osortnote">Uses your bankroll (left) &middot; click a column to sort</span></div>
+  <p class="panel esum" id="osum"></p>
+  <details class="keybox" open><summary><span>Column key</span><span class="ch-i" aria-hidden="true"></span></summary>
+  <dl class="defs">
+    <div class="term sim"><dt>Reach 2&times;</dt><dd>How often a session doubles your bankroll before you can&rsquo;t buy a pack. The column shows the target, e.g. Reach $1,000 at $500.</dd></div>
+    <div class="term sim"><dt>Reach $5,000</dt><dd>How often a session ever reaches $5,000. Shown for bankrolls under $5k.</dd></div>
+    <div class="term sim"><dt>Median packs</dt><dd>Packs a typical session lasts. Half run shorter, half longer.</dd></div>
+    <div class="term sim"><dt>Vs the pick</dt><dd>Points behind the best machine on Reach 2&times;. <span class="tiemark" style="margin-left:0">TIE</span> = within sim noise, play either.</dd></div>
+  </dl>
+  </details>
+  <div class="mfilters">
+    <div class="mf-row"><span class="mf-lab" id="ofCatLab">Category</span><div class="chips" id="ofCat" role="group" aria-labelledby="ofCatLab"></div></div>
+    <div class="mf-row"><span class="mf-lab" id="ofPackLab">Pack</span><div class="chips" id="ofPack" role="group" aria-labelledby="ofPackLab"></div></div>
+    <div class="mf-foot"><span class="mf-count" id="ofCount" aria-live="polite"></span><button type="button" class="mf-reset" id="ofReset">Reset filters &amp; sort</button></div>
+  </div>
+  <div class="tblbox"><table id="otbl">
+    <thead><tr><th data-k="n">Machine</th><th data-k="cost">Pack</th><th data-k="p2" data-term="reach 2&times;" id="oHead2">Reach 2&times;</th><th data-k="k1" data-term="reach $5,000">Reach $5,000</th><th data-k="md">Median packs</th><th data-k="gap" data-term="vs the pick">Vs the pick</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note">Same 30,000 simulated sessions per machine and bankroll as the Full table, selling every card back instantly. Bankrolls between rows use the nearest simulated one. Greyed rows weren&rsquo;t simulated: the pack costs more than your bankroll, or (above $3k) your bankroll is over 100 packs. Every machine loses on average; this only compares them.</p>
+</section>
+
+<section id="machines" role="tabpanel" aria-labelledby="tab-machines" tabindex="0">
+  <div class="shead"><h2>All machines</h2><span class="eyebrow" id="msortnote">Sorted by sustain (&ne; pick order) &middot; click a column to sort</span></div>
+  <details class="keybox" open><summary><span>Column key</span><span class="ch-i" aria-hidden="true"></span></summary>
+  <dl class="defs defs-3">
+    <div class="term money"><dt>Sustain</dt><dd>How long you survive on a machine. % of pack price you get back on avg, all tiers.</dd></div>
+    <div class="term money"><dt>Buyback</dt><dd>% of a card&rsquo;s insured value you get selling it back instantly (85&ndash;93&#37;).</dd></div>
+    <div class="term money"><dt>Floor loss</dt><dd>Cost of a plain common pull. 3&ndash;4 of every 5 pulls &rarr; the steady drain.</dd></div>
+    <div class="term money"><dt>Step-up</dt><dd>What an uncommon gains over pack price. Negative = even uncommons lose.</dd></div>
+    <div class="term money"><dt>Hit size</dt><dd>Avg rare/epic payout after buyback. The pulls that move you up.</dd></div>
+    <div class="term money"><dt>Read</dt><dd>When the machine&rsquo;s inventory was last pulled. <span class="stale">Amber</span> = older than the newest pull.</dd></div>
+  </dl>
+  </details>
+  <div class="mfilters" id="mfilters">
+    <div class="mf-row"><span class="mf-lab" id="mfCatLab">Category</span><div class="chips" id="mfCat" role="group" aria-labelledby="mfCatLab"></div></div>
+    <div class="mf-row"><span class="mf-lab" id="mfPackLab">Pack</span><div class="chips" id="mfPack" role="group" aria-labelledby="mfPackLab"></div></div>
+    <div class="mf-foot"><span class="mf-count" id="mfCount" aria-live="polite"></span><button type="button" class="mf-reset" id="mfReset">Reset filters &amp; sort</button></div>
+  </div>
+  <div class="tblbox"><table id="mtbl">
+    <thead><tr><th data-k="n">Machine</th><th data-k="cost">Pack</th><th data-k="bb">Buyback</th><th data-k="sus">Sustain</th><th data-k="floor">Floor loss</th><th data-k="step">Step-up</th><th data-k="hit">Hit size</th><th data-k="fresh">Read</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="note">Read floor loss + step-up together: you want a floor that keeps you alive and a step-up that climbs.</p>
+</section>
+
+<section id="about" role="tabpanel" aria-labelledby="tab-about" tabindex="0">
+  <div class="shead"><h2>About the data</h2><span class="eyebrow">How it stays current</span></div>
+  <ol class="proto">
+    <li><b>Updates every hour.</b> Pulls the tracker &rarr; re-sims &rarr; republishes. &ldquo;Updated&rdquo; card amber/red = runs skipped.</li>
+    <li><b>Source:</b> Holoscope, Knut&rsquo;s tracker (holoscope.app). Last pull Dec 18, 3:09 am PT.</li>
+    <li><b>Restock tell:</b> common count &uarr; + common avg &darr;. Check uncommons too &mdash; a refill can drop commons but lift uncommons &rarr; better machine.</li>
+    <li><b>Thin epic tiers swing hardest.</b> Coinbase&nbsp;$5000: 37 epics, Coinbase&nbsp;$2500: 107, Coinbase&nbsp;$1000: 295, Coinbase&nbsp;$500: 834. Watch the avg, not the count.</li>
+    <li>Read time per machine in <b>All machines</b>. Older than the newest pull = <span class="stale">amber</span>.</li>
+  </ol>
+</section>
+
+</main>
+</div>
+</div>
+
+<footer class="wrap"><div class="foot">
+  Sims reinvest winnings; a session ends when the balance drops below one pack.<br>
+  <b>Odds</b> 75/20/4/1.<br><b>94&#37; buyback:</b> Coinbase&nbsp;$100, Coinbase&nbsp;$1000, Coinbase&nbsp;$25, Coinbase&nbsp;$250, Coinbase&nbsp;$2500, Coinbase&nbsp;$50, Coinbase&nbsp;$500, Coinbase&nbsp;$5000<br>
+  <b>Odds + buybacks pulled every update</b>, matching hand-checked values. <br>
+  Every machine is &minus;EV. This ranks them against each other, nothing more.<br>
+  All data pulled from <a href="https://holoscope.app" target="_blank" rel="noopener">Holoscope</a> (Knut&rsquo;s Gap Tracker) every hour &mdash; thanks, Knut. Coinbase Collect packs are supplied and run by Collector Crypt; inventories, card values + odds originate there. Not affiliated with Coinbase, Collector Crypt or Holoscope. Not financial advice.<br>
+  Open data: every result on this page as <a href="data/coinbase.json" target="_blank" rel="noopener">coinbase.json</a>, refreshed each update. Free to build on with a link back.<br>
+  Questions or ideas? DM <b>l3althazar</b> on Discord.
+  <div class="footbar">
+    <span><b>Epicenter</b> &middot; Coinbase Collect Pack Cheatsheet</span>
+    <a class="play-link" href="https://collectorcrypt.com/r/1bg5sijn55vk/gacha" target="_blank" rel="noopener">Play with my referral link <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a>
+    <span>Data: <a href="https://holoscope.app" target="_blank" rel="noopener">Holoscope</a></span>
+  </div>
+</div></footer>
+
+<script>
+const D={"rows":[{"bank":25,"best":"Coinbase $25","p2":7.1,"md":1,"second":"\u2014","p2b":0.0,"tie":false,"lng":"Coinbase $25","lngmd":1,"k1":0.0,"z":"b"},{"bank":50,"best":"Coinbase $25","p2":15.82,"md":5,"second":"Coinbase $50","p2b":8.38,"tie":false,"lng":"Coinbase $25","lngmd":5,"k1":0.0,"z":"b"},{"bank":100,"best":"Coinbase $25","p2":19.63,"md":18,"second":"Coinbase $50","p2b":14.25,"tie":false,"lng":"Coinbase $25","lngmd":18,"k1":0.0,"z":"b"},{"bank":150,"best":"Coinbase $25","p2":21.37,"md":35,"second":"Coinbase $50","p2b":17.19,"tie":false,"lng":"Coinbase $25","lngmd":35,"k1":0.0,"z":"b"},{"bank":200,"best":"Coinbase $25","p2":21.89,"md":54,"second":"Coinbase $50","p2b":19.09,"tie":false,"lng":"Coinbase $25","lngmd":54,"k1":0.0,"z":"b"},{"bank":250,"best":"Coinbase $25","p2":20.98,"md":77,"second":"Coinbase $50","p2b":20.85,"tie":true,"lng":"Coinbase $25","lngmd":77,"k1":0.0,"z":"b"},{"bank":300,"best":"Coinbase $50","p2":21.77,"md":36,"second":"Coinbase $25","p2b":19.62,"tie":false,"lng":"Coinbase $25","lngmd":101,"k1":0.1,"z":"b"},{"bank":350,"best":"Coinbase $50","p2":22.36,"md":45,"second":"Coinbase $25","p2b":17.99,"tie":false,"lng":"Coinbase $25","lngmd":127,"k1":0.13,"z":"b"},{"bank":400,"best":"Coinbase $50","p2":22.33,"md":56,"second":"Coinbase $100","p2b":18.29,"tie":false,"lng":"Coinbase $25","lngmd":155,"k1":0.13,"z":"b"},{"bank":450,"best":"Coinbase $50","p2":21.74,"md":67,"second":"Coinbase $100","p2b":19.26,"tie":false,"lng":"Coinbase $25","lngmd":181,"k1":0.16,"z":"b"},{"bank":500,"best":"Coinbase $50","p2":20.4,"md":79,"second":"Coinbase $100","p2b":19.9,"tie":true,"lng":"Coinbase $25","lngmd":209,"k1":0.19,"z":"b"},{"bank":600,"best":"Coinbase $100","p2":20.78,"md":34,"second":"Coinbase $50","p2b":18.68,"tie":false,"lng":"Coinbase $25","lngmd":270,"k1":0.74,"z":"b"},{"bank":700,"best":"Coinbase $100","p2":21.08,"md":44,"second":"Coinbase $250","p2b":17.68,"tie":false,"lng":"Coinbase $25","lngmd":329,"k1":0.95,"z":"b"},{"bank":800,"best":"Coinbase $100","p2":21.23,"md":54,"second":"Coinbase $250","p2b":18.48,"tie":false,"lng":"Coinbase $25","lngmd":389,"k1":1.05,"z":"b"},{"bank":900,"best":"Coinbase $100","p2":20.56,"md":65,"second":"Coinbase $250","p2b":19.2,"tie":false,"lng":"Coinbase $25","lngmd":454,"k1":1.26,"z":"b"},{"bank":1000,"best":"Coinbase $100","p2":19.65,"md":76,"second":"Coinbase $250","p2b":19.61,"tie":true,"lng":"Coinbase $25","lngmd":519,"k1":1.5,"z":"b"},{"bank":1100,"best":"Coinbase $250","p2":20.27,"md":22,"second":"Coinbase $100","p2b":18.8,"tie":false,"lng":"Coinbase $25","lngmd":582,"k1":6.34,"z":"b"},{"bank":1200,"best":"Coinbase $250","p2":20.65,"md":25,"second":"Coinbase $100","p2b":17.84,"tie":false,"lng":"Coinbase $25","lngmd":651,"k1":7.15,"z":"b"},{"bank":1300,"best":"Coinbase $250","p2":21.06,"md":29,"second":"Coinbase $100","p2b":16.85,"tie":false,"lng":"Coinbase $25","lngmd":712,"k1":7.83,"z":"b"},{"bank":1400,"best":"Coinbase $250","p2":21.54,"md":32,"second":"Coinbase $500","p2b":17.2,"tie":false,"lng":"Coinbase $25","lngmd":781,"k1":8.74,"z":"b"},{"bank":1500,"best":"Coinbase $250","p2":21.56,"md":36,"second":"Coinbase $500","p2b":17.43,"tie":false,"lng":"Coinbase $25","lngmd":847,"k1":9.76,"z":"b"},{"bank":1600,"best":"Coinbase $250","p2":21.93,"md":40,"second":"Coinbase $500","p2b":17.94,"tie":false,"lng":"Coinbase $25","lngmd":912,"k1":10.67,"z":"b"},{"bank":1700,"best":"Coinbase $250","p2":22.18,"md":44,"second":"Coinbase $500","p2b":18.15,"tie":false,"lng":"Coinbase $25","lngmd":976,"k1":11.78,"z":"b"},{"bank":1800,"best":"Coinbase $250","p2":22.41,"md":48,"second":"Coinbase $500","p2b":18.46,"tie":false,"lng":"Coinbase $25","lngmd":1046,"k1":13.03,"z":"b"},{"bank":1900,"best":"Coinbase $250","p2":22.23,"md":52,"second":"Coinbase $500","p2b":18.82,"tie":false,"lng":"Coinbase $25","lngmd":1112,"k1":13.93,"z":"b"},{"bank":2000,"best":"Coinbase $250","p2":22.41,"md":56,"second":"Coinbase $500","p2b":19.13,"tie":false,"lng":"Coinbase $25","lngmd":1180,"k1":15.07,"z":"b"},{"bank":2100,"best":"Coinbase $250","p2":22.19,"md":61,"second":"Coinbase $500","p2b":19.11,"tie":false,"lng":"Coinbase $25","lngmd":1247,"k1":16.34,"z":"b"},{"bank":2200,"best":"Coinbase $250","p2":22.27,"md":66,"second":"Coinbase $500","p2b":19.51,"tie":false,"lng":"Coinbase $25","lngmd":1307,"k1":17.67,"z":"b"},{"bank":2300,"best":"Coinbase $250","p2":21.56,"md":70,"second":"Coinbase $500","p2b":19.57,"tie":false,"lng":"Coinbase $25","lngmd":1379,"k1":18.47,"z":"b"},{"bank":2400,"best":"Coinbase $250","p2":21.22,"md":76,"second":"Coinbase $500","p2b":19.97,"tie":false,"lng":"Coinbase $25","lngmd":1444,"k1":19.71,"z":"b"},{"bank":2500,"best":"Coinbase $250","p2":20.94,"md":80,"second":"Coinbase $500","p2b":19.83,"tie":false,"lng":"Coinbase $25","lngmd":1516,"k1":20.94,"z":"b"},{"bank":2600,"best":"Coinbase $250","p2":20.62,"md":85,"second":"Coinbase $500","p2b":19.96,"tie":false,"lng":"Coinbase $25","lngmd":1583,"k1":22.22,"z":"b"},{"bank":2700,"best":"Coinbase $250","p2":20.21,"md":90,"second":"Coinbase $500","p2b":19.66,"tie":true,"lng":"Coinbase $25","lngmd":1656,"k1":23.61,"z":"b"},{"bank":2800,"best":"Coinbase $250","p2":19.91,"md":96,"second":"Coinbase $500","p2b":19.86,"tie":true,"lng":"Coinbase $25","lngmd":1719,"k1":24.91,"z":"b"},{"bank":2900,"best":"Coinbase $500","p2":19.94,"md":34,"second":"Coinbase $250","p2b":19.45,"tie":true,"lng":"Coinbase $25","lngmd":1786,"k1":24.49,"z":"b"},{"bank":3000,"best":"Coinbase $500","p2":20.07,"md":36,"second":"Coinbase $250","p2b":19.03,"tie":false,"lng":"Coinbase $25","lngmd":1858,"k1":25.84,"z":"b"},{"bank":3500,"best":"Coinbase $500","p2":19.83,"md":36,"second":"Coinbase $1000","p2b":18.35,"tie":false,"lng":"Coinbase $50","lngmd":996,"k1":32.85,"z":"b"},{"bank":4000,"best":"Coinbase $500","p2":19.82,"md":44,"second":"Coinbase $1000","p2b":18.89,"tie":false,"lng":"Coinbase $50","lngmd":1171,"k1":41.38,"z":"b"},{"bank":4500,"best":"Coinbase $500","p2":19.61,"md":53,"second":"Coinbase $1000","p2b":19.36,"tie":true,"lng":"Coinbase $50","lngmd":1326,"k1":51.95,"z":"b"},{"bank":5000,"best":"Coinbase $1000","p2":19.4,"md":20,"second":"Coinbase $500","p2b":19.14,"tie":true,"lng":"Coinbase $50","lngmd":1498,"k1":100.0,"z":"b"},{"bank":6000,"best":"Coinbase $1000","p2":19.8,"md":27,"second":"Coinbase $500","p2b":18.07,"tie":false,"lng":"Coinbase $100","lngmd":787,"k1":100.0,"z":"b"},{"bank":7000,"best":"Coinbase $1000","p2":19.85,"md":34,"second":"Coinbase $500","p2b":16.7,"tie":false,"lng":"Coinbase $100","lngmd":944,"k1":100.0,"z":"b"},{"bank":8000,"best":"Coinbase $1000","p2":19.39,"md":42,"second":"Coinbase $500","p2b":15.35,"tie":false,"lng":"Coinbase $100","lngmd":1108,"k1":100.0,"z":"b"},{"bank":9000,"best":"Coinbase $1000","p2":19.28,"md":51,"second":"Coinbase $2500","p2b":14.93,"tie":false,"lng":"Coinbase $100","lngmd":1267,"k1":100.0,"z":"b"},{"bank":10000,"best":"Coinbase $1000","p2":18.76,"md":59,"second":"Coinbase $2500","p2b":15.41,"tie":false,"lng":"Coinbase $100","lngmd":1426,"k1":100.0,"z":"b"},{"bank":12000,"best":"Coinbase $1000","p2":17.5,"md":79,"second":"Coinbase $2500","p2b":16.05,"tie":false,"lng":"Coinbase $250","lngmd":640,"k1":100.0,"z":"b"},{"bank":14000,"best":"Coinbase $2500","p2":16.44,"md":23,"second":"Coinbase $1000","p2b":16.02,"tie":true,"lng":"Coinbase $250","lngmd":779,"k1":100.0,"z":"b"},{"bank":16000,"best":"Coinbase $2500","p2":16.77,"md":28,"second":"Coinbase $1000","p2b":14.59,"tie":false,"lng":"Coinbase $250","lngmd":917,"k1":100.0,"z":"b"},{"bank":18000,"best":"Coinbase $2500","p2":16.85,"md":33,"second":"Coinbase $5000","p2b":14.59,"tie":false,"lng":"Coinbase $250","lngmd":1056,"k1":100.0,"z":"b"},{"bank":20000,"best":"Coinbase $2500","p2":16.75,"md":38,"second":"Coinbase $5000","p2b":14.8,"tie":false,"lng":"Coinbase $250","lngmd":1200,"k1":100.0,"z":"b"}],"mach":[{"n":"Coinbase $250","cost":250,"bb":94.0,"sus":94.39,"hit":1053,"floor":92.75,"step":76.94,"fresh":"Dec 18","recon":false,"hitmed":546,"hitodds":5,"clr":{"25":100.0,"50":100.0,"100":100.0,"150":100.0,"200":100.0,"250":91.9,"300":79.6,"350":72.7,"400":65.7,"450":59.8,"500":54.7,"600":44.6,"700":35.4,"800":26.7,"900":20.4,"1000":18.5,"1100":17.0,"1200":15.7,"1300":14.4,"1400":13.3,"1500":12.3,"1600":11.4,"1700":10.4,"1800":9.7,"1900":9.2,"2000":8.7,"2100":8.2,"2200":7.7,"2300":7.1,"2400":6.6,"2500":6.1,"2600":5.6,"2700":5.1,"2800":4.6,"2900":4.0,"3000":3.5,"3500":1.0,"4000":0.4,"4500":0.1,"5000":0.1,"6000":0.1,"7000":0.1,"8000":0.1,"9000":0.1,"10000":0.1,"12000":0.1,"14000":0.1,"16000":0.1,"18000":0.1,"20000":0.0},"dry":{"25":0,"50":0,"100":0,"150":0,"200":0,"250":1,"300":1,"350":2,"400":2,"450":3,"500":3,"600":4,"700":5,"800":6,"900":8,"1000":9,"1100":10,"1200":11,"1300":12,"1400":13,"1500":14,"1600":15,"1700":16,"1800":17,"1900":18,"2000":19,"2100":20,"2200":22,"2300":23,"2400":24,"2500":25,"2600":26,"2700":27,"2800":28,"2900":29,"3000":30,"3500":36,"4000":41,"4500":46,"5000":52,"6000":62,"7000":73,"8000":84,"9000":95,"10000":106,"12000":127,"14000":149,"16000":170,"18000":192,"20000":213}},{"n":"Coinbase $500","cost":500,"bb":94.0,"sus":94.25,"hit":2100,"floor":179.84,"step":130.53,"fresh":"Dec 18","recon":false,"hitmed":1052,"hitodds":5,"clr":{"25":100.0,"50":100.0,"100":100.0,"150":100.0,"200":100.0,"250":100.0,"300":100.0,"350":100.0,"400":100.0,"450":99.0,"500":93.8,"600":83.9,"700":75.1,"800":66.4,"900":59.5,"1000":53.3,"1100":47.0,"1200":41.8,"1300":37.3,"1400":32.8,"1500":28.3,"1600":25.0,"1700":22.0,"1800":20.0,"1900":19.6,"2000":18.8,"2100":18.1,"2200":17.4,"2300":16.7,"2400":16.0,"2500":15.3,"2600":14.6,"2700":13.9,"2800":13.2,"2900":12.5,"3000":11.7,"3500":8.5,"4000":6.7,"4500":5.1,"5000":4.4,"6000":3.2,"7000":2.3,"8000":1.6,"9000":1.1,"10000":0.7,"12000":0.2,"14000":0.1,"16000":0.1,"18000":0.1,"20000":0.1},"dry":{"25":0,"50":0,"100":0,"150":0,"200":0,"250":0,"300":0,"350":0,"400":0,"450":0,"500":1,"600":1,"700":2,"800":2,"900":3,"1000":3,"1100":4,"1200":4,"1300":5,"1400":6,"1500":6,"1600":7,"1700":7,"1800":8,"1900":8,"2000":9,"2100":9,"2200":10,"2300":11,"2400":11,"2500":12,"2600":12,"2700":13,"2800":13,"2900":14,"3000":14,"3500":17,"4000":20,"4500":23,"5000":26,"6000":31,"7000":37,"8000":42,"9000":48,"10000":53,"12000":64,"14000":76,"16000":87,"18000":98,"20000":109}},{"n":"Coinbase $25","cost":25,"bb":94.0,"sus":94.22,"hit":110,"floor":9.2,"step":5.97,"fresh":"Dec 18","recon":false,"hitmed":61,"hitodds":5,"clr":{"25":96.8,"50":63.5,"100":18.6,"150":12.1,"200":8.4,"250":5.7,"300":3.8,"350":1.8,"400":0.7,"450":0.5,"500":0.4,"600":0.3,"700":0.2,"800":0.1,"900":0.1,"1000":0.0,"1100":0.0,"1200":0.0,"1300":0.0,"1400":0.0,"1500":0.0,"1600":0.0,"1700":0.0,"1800":0.0,"1900":0.0,"2000":0.0,"2100":0.0,"2200":0.0,"2300":0.0,"2400":0.0,"2500":0.0,"2600":0.0,"2700":0.0,"2800":0.0,"2900":0.0,"3000":0.0,"3500":0.0,"4000":0.0,"4500":0.0,"5000":0.0,"6000":0.0,"7000":0.0,"8000":0.0,"9000":0.0,"10000":0.0,"12000":0.0,"14000":0.0,"16000":0.0,"18000":0.0,"20000":0.0},"dry":{"25":1,"50":3,"100":9,"150":14,"200":20,"250":25,"300":30,"350":36,"400":41,"450":47,"500":52,"600":63,"700":74,"800":85,"900":96,"1000":106,"1100":117,"1200":128,"1300":139,"1400":150,"1500":161,"1600":172,"1700":183,"1800":193,"1900":204,"2000":215,"2100":226,"2200":237,"2300":248,"2400":259,"2500":269,"2600":280,"2700":291,"2800":302,"2900":313,"3000":324,"3500":378,"4000":432,"4500":487,"5000":541,"6000":650,"7000":758,"8000":867,"9000":976,"10000":1085,"12000":1302,"14000":1519,"16000":1737,"18000":1954,"20000":2171}},{"n":"Coinbase $50","cost":50,"bb":94.0,"sus":94.16,"hit":203,"floor":19.03,"step":18.5,"fresh":"Dec 18","recon":false,"hitmed":84,"hitodds":5,"clr":{"25":100.0,"50":88.0,"100":43.8,"150":27.9,"200":19.3,"250":16.6,"300":14.0,"350":11.8,"400":9.7,"450":7.5,"500":6.0,"600":3.3,"700":1.0,"800":0.1,"900":0.1,"1000":0.1,"1100":0.1,"1200":0.1,"1300":0.1,"1400":0.1,"1500":0.1,"1600":0.1,"1700":0.1,"1800":0.1,"1900":0.1,"2000":0.1,"2100":0.1,"2200":0.1,"2300":0.1,"2400":0.1,"2500":0.1,"2600":0.1,"2700":0.1,"2800":0.1,"2900":0.0,"3000":0.0,"3500":0.0,"4000":0.0,"4500":0.0,"5000":0.0,"6000":0.0,"7000":0.0,"8000":0.0,"9000":0.0,"10000":0.0,"12000":0.0,"14000":0.0,"16000":0.0,"18000":0.0,"20000":0.0},"dry":{"25":0,"50":1,"100":3,"150":6,"200":8,"250":11,"300":14,"350":16,"400":19,"450":22,"500":24,"600":29,"700":35,"800":40,"900":45,"1000":50,"1100":56,"1200":61,"1300":66,"1400":71,"1500":77,"1600":82,"1700":87,"1800":92,"1900":98,"2000":103,"2100":108,"2200":113,"2300":119,"2400":124,"2500":129,"2600":135,"2700":140,"2800":145,"2900":150,"3000":156,"3500":182,"4000":208,"4500":234,"5000":261,"6000":313,"7000":366,"8000":418,"9000":471,"10000":523,"12000":629,"14000":734,"16000":839,"18000":944,"20000":1049}},{"n":"Coinbase $2500","cost":2500,"bb":94.0,"sus":94.04,"hit":11405,"floor":886.41,"step":352.3,"fresh":"Dec 18","recon":false,"hitmed":4716,"hitodds":5,"clr":{"25":100.0,"50":100.0,"100":100.0,"150":100.0,"200":100.0,"250":100.0,"300":100.0,"350":100.0,"400":100.0,"450":100.0,"500":100.0,"600":100.0,"700":100.0,"800":100.0,"900":100.0,"1000":100.0,"1100":100.0,"1200":100.0,"1300":100.0,"1400":100.0,"1500":100.0,"1600":100.0,"1700":100.0,"1800":100.0,"1900":100.0,"2000":100.0,"2100":100.0,"2200":100.0,"2300":97.4,"2400":94.8,"2500":92.1,"2600":89.5,"2700":86.9,"2800":84.2,"2900":81.7,"3000":79.6,"3500":69.3,"4000":58.9,"4500":52.2,"5000":47.1,"6000":37.5,"7000":29.7,"8000":23.0,"9000":20.0,"10000":18.3,"12000":15.2,"14000":12.7,"16000":11.0,"18000":9.4,"20000":7.9},"dry":{"25":0,"50":0,"100":0,"150":0,"200":0,"250":0,"300":0,"350":0,"400":0,"450":0,"500":0,"600":0,"700":0,"800":0,"900":0,"1000":0,"1100":0,"1200":0,"1300":0,"1400":0,"1500":0,"1600":0,"1700":0,"1800":0,"1900":0,"2000":0,"2100":0,"2200":0,"2300":0,"2400":0,"2500":1,"2600":1,"2700":1,"2800":1,"2900":1,"3000":1,"3500":2,"4000":2,"4500":3,"5000":3,"6000":4,"7000":6,"8000":7,"9000":8,"10000":9,"12000":11,"14000":13,"16000":16,"18000":18,"20000":20}},{"n":"Coinbase $5000","cost":5000,"bb":94.0,"sus":94.04,"hit":24292,"floor":2078.28,"step":1481.41,"fresh":"Dec 18","recon":false,"hitmed":9999,"hitodds":5,"clr":{"25":100.0,"50":100.0,"100":100.0,"150":100.0,"200":100.0,"250":100.0,"300":100.0,"350":100.0,"400":100.0,"450":100.0,"500":100.0,"600":100.0,"700":100.0,"800":100.0,"900":100.0,"1000":100.0,"1100":100.0,"1200":100.0,"1300":100.0,"1400":100.0,"1500":100.0,"1600":100.0,"1700":100.0,"1800":100.0,"1900":100.0,"2000":100.0,"2100":100.0,"2200":100.0,"2300":100.0,"2400":100.0,"2500":100.0,"2600":100.0,"2700":100.0,"2800":100.0,"2900":100.0,"3000":100.0,"3500":100.0,"4000":100.0,"4500":94.6,"5000":89.2,"6000":78.5,"7000":69.4,"8000":62.1,"9000":54.9,"10000":50.0,"12000":40.6,"14000":32.8,"16000":25.1,"18000":20.0,"20000":17.7},"dry":{"25":0,"50":0,"100":0,"150":0,"200":0,"250":0,"300":0,"350":0,"400":0,"450":0,"500":0,"600":0,"700":0,"800":0,"900":0,"1000":0,"1100":0,"1200":0,"1300":0,"1400":0,"1500":0,"1600":0,"1700":0,"1800":0,"1900":0,"2000":0,"2100":0,"2200":0,"2300":0,"2400":0,"2500":0,"2600":0,"2700":0,"2800":0,"2900":0,"3000":0,"3500":0,"4000":0,"4500":0,"5000":1,"6000":1,"7000":1,"8000":2,"9000":2,"10000":3,"12000":4,"14000":5,"16000":6,"18000":7,"20000":8}},{"n":"Coinbase $1000","cost":1000,"bb":94.0,"sus":93.96,"hit":4313,"floor":374.58,"step":274.41,"fresh":"Dec 18","recon":false,"hitmed":2264,"hitodds":5,"clr":{"25":100.0,"50":100.0,"100":100.0,"150":100.0,"200":100.0,"250":100.0,"300":100.0,"350":100.0,"400":100.0,"450":100.0,"500":100.0,"600":100.0,"700":100.0,"800":100.0,"900":98.9,"1000":93.4,"1100":88.0,"1200":84.1,"1300":81.1,"1400":78.2,"1500":75.2,"1600":72.2,"1700":69.1,"1800":65.7,"1900":62.2,"2000":58.9,"2100":55.5,"2200":52.1,"2300":48.8,"2400":46.4,"2500":44.0,"2600":41.5,"2700":39.1,"2800":36.7,"2900":34.2,"3000":31.8,"3500":22.8,"4000":18.4,"4500":16.1,"5000":14.0,"6000":11.3,"7000":9.1,"8000":7.1,"9000":5.6,"10000":4.7,"12000":3.2,"14000":2.2,"16000":1.4,"18000":0.8,"20000":0.5},"dry":{"25":0,"50":0,"100":0,"150":0,"200":0,"250":0,"300":0,"350":0,"400":0,"450":0,"500":0,"600":0,"700":0,"800":0,"900":0,"1000":1,"1100":1,"1200":1,"1300":1,"1400":2,"1500":2,"1600":2,"1700":2,"1800":3,"1900":3,"2000":3,"2100":3,"2200":4,"2300":4,"2400":4,"2500":5,"2600":5,"2700":5,"2800":5,"2900":6,"3000":6,"3500":7,"4000":9,"4500":10,"5000":11,"6000":14,"7000":17,"8000":19,"9000":22,"10000":25,"12000":30,"14000":35,"16000":41,"18000":46,"20000":51}},{"n":"Coinbase $100","cost":100,"bb":94.0,"sus":93.82,"hit":422,"floor":34.95,"step":19.63,"fresh":"Dec 18","recon":false,"hitmed":217,"hitodds":5,"clr":{"25":100.0,"50":100.0,"100":92.0,"150":69.8,"200":55.0,"250":40.9,"300":30.0,"350":21.6,"400":18.3,"450":16.2,"500":15.0,"600":12.8,"700":10.8,"800":9.2,"900":7.9,"1000":6.3,"1100":4.7,"1200":3.4,"1300":2.3,"1400":1.3,"1500":0.6,"1600":0.4,"1700":0.3,"1800":0.2,"1900":0.1,"2000":0.1,"2100":0.1,"2200":0.1,"2300":0.1,"2400":0.1,"2500":0.1,"2600":0.1,"2700":0.1,"2800":0.1,"2900":0.1,"3000":0.1,"3500":0.1,"4000":0.1,"4500":0.1,"5000":0.1,"6000":0.1,"7000":0.0,"8000":0.0,"9000":0.0,"10000":0.0,"12000":0.0,"14000":0.0,"16000":0.0,"18000":0.0,"20000":0.0},"dry":{"25":0,"50":0,"100":1,"150":2,"200":3,"250":5,"300":6,"350":8,"400":9,"450":11,"500":12,"600":15,"700":18,"800":21,"900":23,"1000":26,"1100":29,"1200":32,"1300":35,"1400":38,"1500":41,"1600":43,"1700":46,"1800":49,"1900":52,"2000":55,"2100":58,"2200":61,"2300":63,"2400":66,"2500":69,"2600":72,"2700":75,"2800":78,"2900":81,"3000":83,"3500":98,"4000":112,"4500":126,"5000":141,"6000":169,"7000":198,"8000":227,"9000":255,"10000":284,"12000":341,"14000":398,"16000":455,"18000":513,"20000":570}}],"T":30000,"epic":{"grid":[25,50,75,100,150,200,250,300,350,400,450,500,600,700,800,900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000,2100,2200,2300,2400,2500,2600,2700,2800,2900,3000,3500,4000,4500,5000,6000,7000,8000,9000,10000,12000,14000,16000,18000,20000],"m":{"Coinbase $25":{"cost":25,"wait":378.85,"eavg":234.38,"emed":200.45,"ne":1840,"nc":3615,"pulls":[1,5,10,15,29,42,55,69,83,97,111,125,153,180,208,235,265,291,319,348,376,405,433,462,488,516,544,572,601,627,656,685,712,741,770,797,827,966,1111,1249,1387,1664,1944,2227,2506,2784,3339,3904,4463,5018,5577],"ch":[2.11,7.59,13.32,18.9,28.94,37.58,45.21,51.88,57.86,63.12,67.59,71.6,78.1,83.23,87.08,90.04,92.35,94.12,95.48,96.53,97.35,97.97,98.44,98.8,99.07,99.29,99.45,99.58,99.67,99.75,99.81,99.85,99.89,99.91,99.93,99.95,99.96,99.99,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0]},"Coinbase $50":{"cost":50,"wait":766.96,"eavg":474.97,"emed":441.48,"ne":1411,"nc":6204,"pulls":[null,1,2,5,11,17,23,30,36,43,50,57,70,84,97,110,125,139,152,165,179,193,207,220,235,250,263,276,290,304,318,333,347,360,374,387,402,470,538,608,676,815,952,1091,1228,1367,1645,1920,2196,2470,2749],"ch":[null,2.26,4.76,7.68,13.63,19.08,24.21,28.85,33.4,37.68,41.53,45.2,51.7,57.58,62.8,67.37,71.42,74.9,77.96,80.75,83.07,85.11,86.98,88.59,89.98,91.25,92.34,93.3,94.13,94.84,95.47,96.03,96.53,96.95,97.33,97.66,97.95,98.93,99.44,99.71,99.85,99.96,99.99,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0]},"Coinbase $100":{"cost":100,"wait":1557.18,"eavg":939.24,"emed":844.97,"ne":1473,"nc":1839,"pulls":[null,null,null,1,2,5,7,10,13,16,19,22,29,35,42,49,55,62,68,75,81,89,95,102,109,116,123,130,137,143,150,157,163,170,177,184,190,224,260,293,327,395,463,530,599,667,803,938,1077,1212,1346],"ch":[null,null,null,1.94,4.38,7.35,10.27,13.1,15.71,18.37,21.0,23.5,28.24,32.76,37.14,41.07,44.69,48.08,51.16,54.13,57.16,59.86,62.34,64.69,66.97,69.06,71.02,72.81,74.47,76.06,77.55,79.02,80.35,81.6,82.73,83.79,84.81,89.0,92.06,94.24,95.85,97.83,98.86,99.4,99.69,99.84,99.96,99.99,100.0,100.0,100.0]},"Coinbase $250":{"cost":250,"wait":3727.66,"eavg":2324.7,"emed":2005.25,"ne":1157,"nc":936,"pulls":[null,null,null,null,null,null,1,1,2,3,4,5,7,9,11,14,16,19,22,24,27,30,33,36,38,41,44,47,50,52,55,58,61,63,66,69,71,86,100,114,129,156,185,214,240,269,327,383,441,496,554],"ch":[null,null,null,null,null,null,2.26,2.83,3.85,5.39,6.54,7.87,10.3,12.63,14.92,17.18,19.27,21.43,23.63,25.71,27.67,29.5,31.48,33.4,35.19,36.93,38.62,40.22,41.76,43.33,44.81,46.27,47.7,49.01,50.32,51.63,52.93,58.96,64.09,68.59,72.53,78.85,83.86,87.63,90.51,92.74,95.75,97.52,98.54,99.14,99.5]},"Coinbase $500":{"cost":500,"wait":7545.87,"eavg":4670.83,"emed":3742.07,"ne":834,"nc":547,"pulls":[null,null,null,null,null,null,null,null,null,null,null,1,1,2,3,4,5,6,7,8,9,10,11,13,14,15,16,18,19,20,22,23,25,26,27,28,30,37,44,51,58,71,86,99,112,128,154,183,210,238,266],"ch":[null,null,null,null,null,null,null,null,null,null,null,2.17,2.72,3.9,5.26,6.39,7.79,8.98,10.21,11.34,12.48,13.62,14.77,15.88,17.0,18.11,19.16,20.24,21.36,22.47,23.48,24.46,25.42,26.4,27.4,28.37,29.35,34.02,38.27,42.23,45.98,52.58,58.69,63.8,68.27,72.24,78.62,83.61,87.4,90.35,92.59]},"Coinbase $1000":{"cost":1000,"wait":15461.56,"eavg":9420.83,"emed":7549.63,"ne":295,"nc":727,"pulls":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1,1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,13,16,19,22,29,36,42,49,56,69,83,96,109,123],"ch":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,2.21,2.36,2.76,3.18,3.76,4.66,5.19,5.73,6.3,6.98,7.66,8.16,8.74,9.34,9.95,10.5,11.06,11.66,12.24,12.79,13.31,16.1,18.71,21.24,23.88,28.64,33.25,37.5,41.35,45.05,51.64,57.59,62.8,67.25,71.27]},"Coinbase $2500":{"cost":2500,"wait":44141.87,"eavg":29233.08,"emed":19591.33,"ne":107,"nc":673,"pulls":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1,1,1,1,1,1,2,3,4,5,7,9,11,13,15,19,24,29,33,38],"ch":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.82,1.9,1.97,2.06,2.2,2.36,3.31,4.61,5.58,6.72,8.86,10.9,12.92,14.9,16.82,20.57,24.23,27.72,30.94,34.08]},"Coinbase $5000":{"cost":5000,"wait":94424.38,"eavg":64638.97,"emed":37114.57,"ne":37,"nc":345,"pulls":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1,1,2,2,3,4,6,8,10,12,14],"ch":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.99,2.28,3.13,4.49,5.25,6.48,8.41,10.28,12.19,13.98,15.78]}}},"cc":{"Coinbase $25":"eopoke_25","Coinbase $50":"eopoke_50","Coinbase $100":"eopoke_100","Coinbase $250":"eopoke_250","Coinbase $500":"eopoke_500","Coinbase $1000":"eopoke_1000","Coinbase $2500":"eopoke_2500","Coinbase $5000":"eopoke_5000"},"grid":{"banks":[25,50,100,150,200,250,300,350,400,450,500,600,700,800,900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000,2100,2200,2300,2400,2500,2600,2700,2800,2900,3000,3500,4000,4500,5000,6000,7000,8000,9000,10000,12000,14000,16000,18000,20000],"m":{"Coinbase $25":[[7.1,0.0,1],[15.82,0.0,5],[19.63,0.0,18],[21.37,0.0,35],[21.89,0.0,54],[20.98,0.0,77],[19.62,0.0,101],[17.99,0.0,127],[16.26,0.0,155],[14.95,0.0,181],[13.59,0.0,209],[11.48,0.0,270],[9.36,0.0,329],[7.35,0.0,389],[5.86,0.01,454],[4.7,0.0,519],[3.72,0.0,582],[2.96,0.02,651],[2.48,0.02,712],[1.91,0.01,781],[1.55,0.01,847],[1.29,0.04,912],[1.04,0.05,976],[0.84,0.05,1046],[0.71,0.06,1112],[0.6,0.09,1180],[0.39,0.08,1247],[0.39,0.12,1307],[0.3,0.13,1379],[0.25,0.17,1444],[0.21,0.21,1516],[0.15,0.21,1583],[0.12,0.27,1656],[0.12,0.36,1719],[0.09,0.48,1786],[0.05,0.61,1858],null,null,null,null,null,null,null,null,null,null,null,null,null,null],"Coinbase $50":[null,[8.38,0.01,1],[14.25,0.02,5],[17.19,0.05,11],[19.09,0.04,18],[20.85,0.1,26],[21.77,0.1,36],[22.36,0.13,45],[22.33,0.13,56],[21.74,0.16,67],[20.4,0.19,79],[18.68,0.24,103],[16.44,0.34,130],[14.74,0.4,157],[13.3,0.42,185],[11.51,0.5,215],[10.12,0.62,243],[9.11,0.74,271],[8.0,0.71,303],[7.01,0.86,333],[6.34,0.95,363],[5.74,1.06,393],[5.03,1.15,428],[4.54,1.37,456],[4.26,1.46,487],[3.85,1.68,520],[3.61,1.91,552],[3.28,1.92,584],[3.07,2.17,618],[2.85,2.4,647],[2.58,2.58,682],[2.51,2.99,710],[2.32,3.24,746],[2.1,3.72,781],[1.93,4.09,811],[1.86,4.58,843],[1.33,8.04,996],[0.83,15.61,1171],[0.53,33.94,1326],[0.33,null,1498],null,null,null,null,null,null,null,null,null,null],"Coinbase $100":[null,null,[6.65,0.06,1],[10.95,0.09,2],[14.48,0.17,5],[15.88,0.21,8],[16.83,0.28,11],[17.58,0.39,14],[18.29,0.47,18],[19.26,0.53,22],[19.9,0.55,26],[20.78,0.74,34],[21.08,0.95,44],[21.23,1.05,54],[20.56,1.26,65],[19.65,1.5,76],[18.8,1.76,88],[17.84,2.02,99],[16.85,2.24,112],[15.76,2.72,123],[14.89,3.14,137],[13.81,3.27,151],[12.89,3.65,162],[12.48,4.07,177],[11.59,4.49,190],[10.89,4.97,205],[10.14,5.39,219],[9.73,6.06,232],[9.0,6.57,244],[8.52,7.27,260],[7.81,7.81,275],[7.5,8.75,288],[7.12,9.44,303],[6.63,10.47,317],[6.37,11.17,333],[6.07,12.63,346],[4.67,19.49,400],[3.73,30.59,477],[3.04,46.46,554],[2.58,null,630],[1.8,null,787],[1.21,null,944],[0.79,null,1108],[0.45,null,1267],[0.25,null,1426],null,null,null,null,null],"Coinbase $250":[null,null,null,null,null,[7.71,0.55,1],[8.15,0.62,1],[9.83,0.9,2],[12.44,1.22,3],[13.95,1.59,4],[15.17,1.92,5],[16.64,2.55,7],[17.68,3.28,10],[18.48,4.03,12],[19.2,4.76,15],[19.61,5.66,18],[20.27,6.34,22],[20.65,7.15,25],[21.06,7.83,29],[21.54,8.74,32],[21.56,9.76,36],[21.93,10.67,40],[22.18,11.78,44],[22.41,13.03,48],[22.23,13.93,52],[22.41,15.07,56],[22.19,16.34,61],[22.27,17.67,66],[21.56,18.47,70],[21.22,19.71,76],[20.94,20.94,80],[20.62,22.22,85],[20.21,23.61,90],[19.91,24.91,96],[19.45,26.19,100],[19.03,27.79,105],[17.06,35.08,107],[15.48,43.77,132],[13.97,55.84,159],[12.25,null,190],[9.48,null,251],[7.9,null,314],[6.31,null,380],[5.38,null,443],[4.68,null,508],[3.55,null,640],[2.8,null,779],[2.07,null,917],[1.48,null,1056],[1.02,null,1200]],"Coinbase $500":[null,null,null,null,null,null,null,null,null,null,[7.3,1.31,1],[7.99,1.66,1],[9.93,2.43,2],[12.24,3.3,3],[13.67,4.05,4],[14.69,4.97,5],[15.45,5.84,6],[16.24,6.83,7],[16.61,7.64,8],[17.2,8.54,10],[17.43,9.44,11],[17.94,10.36,12],[18.15,11.14,14],[18.46,12.25,15],[18.82,13.39,17],[19.13,14.51,18],[19.11,15.31,20],[19.51,16.45,22],[19.57,17.49,23],[19.97,18.9,25],[19.83,19.83,27],[19.96,20.93,28],[19.66,21.87,30],[19.86,23.19,32],[19.94,24.49,34],[20.07,25.84,36],[19.83,32.85,36],[19.82,41.38,44],[19.61,51.95,53],[19.14,null,62],[18.07,null,82],[16.7,null,104],[15.35,null,128],[14.07,null,153],[12.68,null,181],[10.64,null,238],[8.86,null,298],[7.65,null,358],[6.59,null,421],[5.85,null,481]],"Coinbase $1000":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[7.41,2.89,1],[7.29,3.07,1],[7.9,3.66,1],[8.78,4.23,1],[9.83,5.03,2],[11.66,6.35,2],[12.58,7.35,3],[13.32,8.03,3],[14.03,9.18,4],[14.58,10.17,4],[15.33,11.22,5],[15.84,12.5,5],[16.05,13.41,6],[16.24,14.35,6],[16.45,15.52,7],[16.87,16.87,7],[17.1,18.02,8],[17.45,19.37,9],[17.42,20.4,9],[17.43,21.8,10],[17.49,22.84,10],[18.35,29.71,11],[18.89,36.68,14],[19.36,46.13,17],[19.4,null,20],[19.8,null,27],[19.85,null,34],[19.39,null,42],[19.28,null,51],[18.76,null,59],[17.5,null,79],[16.02,null,100],[14.59,null,124],[13.32,null,148],[12.24,null,174]],"Coinbase $2500":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[6.05,6.05,1],[6.15,6.39,1],[6.35,6.76,1],[6.37,7.05,1],[6.73,7.6,1],[6.82,7.89,1],[8.31,11.08,2],[10.2,16.2,3],[11.28,25.42,3],[12.1,null,4],[12.96,null,6],[13.8,null,8],[14.39,null,10],[14.93,null,12],[15.41,null,14],[16.05,null,18],[16.44,null,23],[16.77,null,28],[16.85,null,33],[16.75,null,38]],"Coinbase $5000":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[7.29,null,1],[7.32,null,1],[8.44,null,1],[10.72,null,2],[11.33,null,3],[12.71,null,4],[13.52,null,5],[13.96,null,7],[14.35,null,9],[14.59,null,11],[14.8,null,13]]}}};
+const SITE="coinbase", SK=SITE==='cc'?'':'-'+SITE;   // which platform this page covers; filters are remembered per platform
+const ZN_LIST={"d": "$25 - $100", "a": "$150 - $900", "b": "$1,000 - $4,000", "c": "$4,500+"};
+const ZCUT=[100, 900, 4000];
+const ZONES=[{"z": "d", "rng": "$25 &ndash; $100", "pick": "Coinbase&nbsp;$25", "body": "<b>Coinbase&nbsp;$25</b> $25&ndash;$100 (7&ndash;20&#37;)"}, {"z": "a", "rng": "$150 &ndash; $900", "pick": "Coinbase&nbsp;$25 &rarr; Coinbase&nbsp;$50 &rarr; Coinbase&nbsp;$100", "body": "<b>Coinbase&nbsp;$25</b> $150&ndash;$250 (21&ndash;22&#37;, some ties)<br><b>Coinbase&nbsp;$50</b> $300&ndash;$500 (20&ndash;22&#37;, some ties)<br><b>Coinbase&nbsp;$100</b> $600&ndash;$900 (21&#37;)"}, {"z": "b", "rng": "$1,000 &ndash; $4,000", "pick": "Coinbase&nbsp;$100 &rarr; Coinbase&nbsp;$250 &rarr; Coinbase&nbsp;$500", "body": "<b>Coinbase&nbsp;$100</b> $1,000 (20&#37;, tie)<br><b>Coinbase&nbsp;$250</b> $1,100&ndash;$2,800 (20&ndash;22&#37;, some ties)<br><b>Coinbase&nbsp;$500</b> $2,900&ndash;$4,000 (20&#37;, some ties)"}, {"z": "c", "rng": "$4,500 and up", "pick": "Coinbase&nbsp;$500 &rarr; Coinbase&nbsp;$1000 &rarr; Coinbase&nbsp;$2500", "body": "<b>Coinbase&nbsp;$500</b> $4,500 (20&#37;, tie)<br><b>Coinbase&nbsp;$1000</b> $5,000&ndash;$12,000 (18&ndash;20&#37;, some ties)<br><b>Coinbase&nbsp;$2500</b> $14,000&ndash;$20,000 (16&ndash;17&#37;, some ties)"}];
+function ROWS(){ return D.rows; }
+function ZN(){ return ZN_LIST; }
+const nm=s=>s;
+const EXT='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>';
+const ccUrl=n=>(SITE==='cc'&&D.cc&&D.cc[n])?'https://collectorcrypt.com/r/1bg5sijn55vk/gacha/'+encodeURIComponent(D.cc[n]):null;   // new CC site: /r/{ref}/{path} saves the referral, then opens the path
+const goBtn=n=>{const u=ccUrl(n);return u?`<a class="go-btn" href="${u}" target="_blank" rel="noopener" title="Opens Collector Crypt with my referral link">Open ${nm(n)} ${EXT}</a><div class="refnote">Machine links use my referral code</div>`:'';};
+const nmLink=n=>{const u=ccUrl(n);return u?`<a href="${u}" target="_blank" rel="noopener" title="Opens Collector Crypt with my referral link">${nm(n)}</a>`:nm(n);};
+const money=n=>'$'+n.toLocaleString();
+const tb=document.querySelector('#tbl tbody');
+function zoneOf(r){
+  const z = ZCUT;
+  return r.bank<=z[0]?'d':(r.bank<=z[1]?'a':(r.bank<=z[2]?'b':'c'));
+}
+function drawTable(){
+ tb.innerHTML='';
+ ROWS().forEach(r=>{
+  const tr=document.createElement('tr');
+  tr.className='z'+zoneOf(r); tr.dataset.bank=r.bank;
+  tr.innerHTML=`<td class="bank">${money(r.bank)}</td>`+
+    `<td class="pick"><span class="dot"></span>${nm(r.best)}${r.tie?'<span class="tiemark">TIE</span>':''}</td>`+
+    `<td class="dim">${nm(r.second)}</td>`+
+    `<td class="n">${r.p2.toFixed(2)}%</td>`+
+    `<td class="n dim">${r.p2b.toFixed(2)}%</td>`+
+    `<td class="n">${r.md}</td>`+
+    `<td class="n dim">${r.bank>=5000?"&mdash;":r.k1.toFixed(2)+"%"}</td>`;
+  tb.appendChild(tr);
+ });
+}
+function drawZones(){
+  const zc=document.getElementById('zones');
+  zc.innerHTML=ZONES.map(z=>
+    `<div class="zone z-${z.z}"><div class="rng">${z.rng}</div>`+
+    `<div class="pick">${z.pick}</div><p>${z.body}</p></div>`).join('');
+}
+const FRESH=["Dec 18"];
+const mb=document.querySelector('#mtbl tbody');
+// All machines: category + pack filters and click-to-sort columns, remembered in this browser.
+const CATS=[['pokemon','Pok\u00e9mon'],['e10','Pok\u00e9mon'],['onepiece','One Piece'],['dragonball','Dragon Ball'],['riftbound','Riftbound'],['lorcana','Lorcana'],
+  ['anime','Anime'],['ewatch','Watches'],['sports','Sports (mixed)'],['basketball','Basketball'],['baseball','Baseball'],['football','Football'],['soccer','Soccer'],['eopoke','Pok\u00e9mon']];
+const catOf=m=>{const code=String((D.cc&&D.cc[m.n])||'').toLowerCase(),pre=code.split('_')[0];const hit=CATS.find(c=>c[0]===pre);
+  return hit?hit[1]:(pre?pre.charAt(0).toUpperCase()+pre.slice(1):'Other');};
+const MSORT={n:['asc','Machine'],cost:['asc','pack price'],bb:['desc','buyback'],sus:['desc','sustain'],floor:['asc','floor loss'],step:['desc','step-up'],hit:['desc','hit size'],fresh:['desc','read time']};
+const MDEF={cats:[],packs:[],sort:null,dir:null};
+let MF;try{MF=Object.assign({},MDEF,JSON.parse(localStorage.getItem('epi-machines'+SK)||'{}'));}catch(e){MF={...MDEF};}
+const saveMF=()=>{try{localStorage.setItem('epi-machines'+SK,JSON.stringify(MF));}catch(e){}};
+const mCats=[...new Set(D.mach.map(catOf))].sort((a,b)=>(CATS.findIndex(c=>c[1]===a)+99)%99-(CATS.findIndex(c=>c[1]===b)+99)%99||a.localeCompare(b));
+const mPacks=[...new Set(D.mach.map(m=>m.cost))].sort((a,b)=>a-b);
+function mChips(el,items,key,label){
+  el.innerHTML='';
+  items.forEach(v=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.v=String(v);b.textContent=label(v);
+    b.onclick=()=>{const a=MF[key],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);saveMF();drawMachines();};el.appendChild(b);});
+}
+mChips(document.getElementById('mfCat'),mCats,'cats',v=>v);
+mChips(document.getElementById('mfPack'),mPacks,'packs',v=>money(v));
+document.querySelectorAll('#mtbl thead th').forEach(th=>{
+  const b=document.createElement('button');b.type='button';b.className='sortbtn';b.textContent=th.textContent;th.textContent='';th.appendChild(b);
+  b.onclick=()=>{const k=th.dataset.k;
+    if(MF.sort!==k){MF.sort=k;MF.dir=MSORT[k][0];}
+    else if(MF.dir===MSORT[k][0]){MF.dir=MF.dir==='asc'?'desc':'asc';}
+    else{MF.sort=null;MF.dir=null;}           // third click: back to the default order
+    saveMF();drawMachines();};
+});
+document.getElementById('mfReset').onclick=()=>{MF={...MDEF,cats:[],packs:[]};try{localStorage.removeItem('epi-machines'+SK);}catch(e){}drawMachines();};
+function machineRow(m){
+  const stale=(!FRESH.includes(m.fresh) && m.fresh!=='recon');
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td style="font-weight:600">${nm(m.n)}${m.recon?'<span class="reconpill">recon</span>':''}</td>`+
+    `<td class="n">$${m.cost.toLocaleString()}</td>`+
+    `<td class="n dim">${m.bb.toFixed(1)}%</td>`+
+    `<td class="n">${m.sus.toFixed(2)}%</td>`+
+    `<td class="n">-$${m.floor.toFixed(2)}</td>`+
+    `<td class="n">+$${m.step.toFixed(2)}</td>`+
+    `<td class="n dim">$${m.hit.toLocaleString()}</td>`+
+    `<td class="n ${m.fresh==='recon'?'dim':(stale?'stale':'dim')}">${m.fresh}</td>`;
+  return tr;
+}
+function drawMachines(){
+  MF.cats=MF.cats.filter(c=>mCats.includes(c));MF.packs=MF.packs.filter(p=>mPacks.includes(p));   // drop saved choices that no longer exist
+  let list=D.mach.filter(m=>(!MF.cats.length||MF.cats.includes(catOf(m)))&&(!MF.packs.length||MF.packs.includes(m.cost)));
+  if(MF.sort&&MSORT[MF.sort]){const k=MF.sort,s=MF.dir==='asc'?1:-1;
+    const val=m=>k==='fresh'?(m.fresh==='recon'?'':String(m.fresh)):m[k];
+    list=[...list].sort((a,b)=>{const x=val(a),y=val(b);return (typeof x==='string'?x.localeCompare(y,undefined,{numeric:true}):x-y)*s||b.sus-a.sus;});}
+  mb.replaceChildren(...list.map(machineRow));
+  if(!list.length){const tr=document.createElement('tr');tr.innerHTML='<td class="mf-empty" colspan="8">No machines match these filters.</td>';mb.appendChild(tr);}
+  document.querySelectorAll('#mfCat .chip').forEach(b=>b.setAttribute('aria-pressed',MF.cats.includes(b.dataset.v)));
+  document.querySelectorAll('#mfPack .chip').forEach(b=>b.setAttribute('aria-pressed',MF.packs.includes(+b.dataset.v)));
+  document.querySelectorAll('#mtbl thead th').forEach(th=>{if(th.dataset.k===MF.sort)th.setAttribute('aria-sort',MF.dir==='asc'?'ascending':'descending');else th.removeAttribute('aria-sort');});
+  const on=MF.cats.length||MF.packs.length||MF.sort;
+  document.getElementById('mfCount').textContent=on?`Showing ${list.length} of ${D.mach.length} machines`:`${D.mach.length} machines`;
+  document.getElementById('mfReset').disabled=!on;
+  document.getElementById('msortnote').innerHTML=MF.sort?`Sorted by ${MSORT[MF.sort][1]}${MF.dir==='asc'?' (low to high)':' (high to low)'} &middot; click again to flip`
+    :'Sorted by sustain (&ne; pick order) &middot; click a column to sort';
+}
+drawMachines();
+const chips=document.getElementById('chips');
+const inp=document.getElementById('bank'), ans=document.getElementById('ans');
+[100,250,500,1000,2000,3000,5000,10000,20000].forEach(v=>{
+  const b=document.createElement('button');
+  b.className='chip'; b.type='button'; b.textContent=money(v);
+  b.onclick=()=>{inp.value=String(v);render();};
+  chips.appendChild(b);
+});
+function nearest(v){
+  const rs=ROWS(); let best=rs[0];
+  for(const r of rs) if(Math.abs(r.bank-v)<Math.abs(best.bank-v)) best=r;
+  return best;
+}
+const MBY={}; D.mach.forEach(m=>MBY[m.n]=m);
+const play=document.getElementById('play');
+function pcard(lab, name, r, accent){
+  const m=MBY[name]; if(!m) return '';
+  const k=String(r.bank), dry=m.dry[k], clr=m.clr[k], every=Math.round(100/m.hitodds);
+  const floor=m.floor.toFixed(2);
+  return `<div class="pcard" style="--pc:${accent}">`+
+    `<span class="plab">${lab}</span>`+
+    `<span class="pnm">${nm(name)}</span>`+
+    `<p>Common pull: <b>&minus;$${floor}</b>. ~<b>${dry}</b> in a row from ${money(r.bank)} &rarr; under one pack.</p>`+
+    `<p>Rare+ every <b>1 in ${every}</b> pulls, typically <b>+$${m.hitmed.toLocaleString()}</b>. <b>${clr.toFixed(1)}%</b> of them cover your whole ${money(r.bank)} alone.</p>`+
+  `</div>`;
+}
+function drawPlay(r, zk){
+  if(!r){ play.innerHTML=''; return; }
+  const hasAlt = r.second && r.second !== '—';
+  play.innerHTML='<div class="phead">How they play at this bankroll</div>'+
+    pcard('The pick', r.best, r, `var(--${zk})`)+
+    (hasAlt ? pcard(r.tie?'Tied with':'Runner-up', r.second, r, 'var(--line)') : '');
+}
+const E=D.epic, EG=E.grid;
+const eb=document.querySelector('#etbl tbody'), esum=document.getElementById('esum');
+function eAt(m,v){
+  if(v<m.cost) return null;
+  const L=EG.length-1;
+  if(v>EG[L]){ const k=v/EG[L];   // past the last simulated bankroll: pulls scale with money, no-epic chance compounds
+    return {pulls:m.pulls[L]*k, ch:100*(1-Math.pow(1-m.ch[L]/100,k))}; }
+  const x=v;
+  let i=0; while(i<EG.length-1 && EG[i+1]<=x) i++;
+  if(i===EG.length-1 || EG[i]===x) return {pulls:m.pulls[i], ch:m.ch[i]};
+  const t=(x-EG[i])/(EG[i+1]-EG[i]);
+  return {pulls:m.pulls[i]+t*(m.pulls[i+1]-m.pulls[i]), ch:m.ch[i]+t*(m.ch[i+1]-m.ch[i])};
+}
+const pct=c=>c<1?'&lt;1%':(c>99.4?'&gt;99%':Math.round(c)+'%');
+const cents=m=>Math.round(m.eavg/m.wait*100)+'&cent;';
+function drawEpic(v){
+  if(isNaN(v)||v<25){
+    esum.innerHTML = isNaN(v) ? 'Enter a bankroll above to fill this table.'
+                              : 'Below one pack &mdash; cheapest is $25 (Starter).';
+    eb.innerHTML=''; return;
+  }
+  const rows=[];
+  for(const n in E.m){
+    const m=E.m[n], a=eAt(m,v); if(!a) continue;
+    rows.push({n,m,pulls:a.pulls,ch:a.ch,r:m.eavg/m.wait});
+  }
+  const ok=rows.filter(r=>r.ch>=50).sort((a,b)=>(Math.round(b.r*100)-Math.round(a.r*100))||(b.ch-a.ch));
+  const off=rows.filter(r=>r.ch<50).sort((a,b)=>b.ch-a.ch);
+  const tr=(r,cls)=>{
+    const m=r.m, thin=(m.ne<50||m.nc<100);
+    const add=m.eavg/v*100;
+    return `<tr class="${cls}"><td style="font-weight:600">${nm(r.n)}${thin?'<span class="thinpill">thin</span>':''}</td>`+
+      `<td class="n">${Math.round(r.pulls).toLocaleString()}</td>`+
+      `<td class="n">${pct(r.ch)}</td>`+
+      `<td class="n">$${Math.round(m.wait).toLocaleString()}</td>`+
+      `<td class="n sub2">$${Math.round(m.eavg).toLocaleString()}<span class="typ">typ $${Math.round(m.emed).toLocaleString()}</span></td>`+
+      `<td class="n" style="font-weight:600">${cents(m)}</td>`+
+      `<td class="n">+${Math.round(add).toLocaleString()}%</td></tr>`;
+  };
+  let h=ok.map((r,i)=>tr(r,i===0?'top':'')).join('');
+  if(off.length) h+=`<tr class="divrow"><td colspan="7">${ok.length?'Epic less likely than not at '+money(v)+' &mdash; by chance':'No machine gives even epic odds at '+money(v)+' &mdash; by chance'}</td></tr>`+
+    off.map(r=>tr(r,'off')).join('');
+  eb.innerHTML=h;
+  if(ok.length){
+    const r=ok[0], m=r.m;
+    esum.innerHTML=`<span class="eyebrow">Best epic return you can afford at ${money(v)}</span><br>`+
+      `<span class="enm">${nm(r.n)}</span><br>`+
+      `~<b>${Math.round(r.pulls).toLocaleString()} pulls</b> if no epic. <b>${pct(r.ch)}</b> chance one lands. `+
+      `Wait &asymp; <b>$${Math.round(m.wait).toLocaleString()}</b>, epic pays <b>$${Math.round(m.eavg).toLocaleString()}</b> avg (<b>${cents(m)} per $1</b>). `+
+      `One epic = +${Math.round(m.eavg/v*100).toLocaleString()}% bankroll.`;
+  } else if(off.length){
+    const r=off[0];
+    esum.innerHTML=`<span class="eyebrow">At ${money(v)}</span><br>`+
+      `No machine gives better-than-even epic odds. Closest: <b>${nm(r.n)}</b> &mdash; `+
+      `~<b>${Math.round(r.pulls).toLocaleString()} pulls</b>, <b>${pct(r.ch)}</b> chance, $${Math.round(r.m.eavg).toLocaleString()} avg epic.`;
+  } else { esum.innerHTML=''; }
+}
+// ---- Odds by machine: every machine at the typed bankroll, with filters + sorting ----
+const G=D.grid, ob=document.querySelector('#otbl tbody'), osum=document.getElementById('osum');
+const OSORT={n:['asc','machine'],cost:['asc','pack price'],p2:['desc','chance to double'],k1:['desc','chance of $5,000'],md:['desc','median packs'],gap:['desc','gap to the pick']};
+const ODEF={cats:[],packs:[],sort:null,dir:null};
+let OF;try{OF=Object.assign({},ODEF,JSON.parse(localStorage.getItem('epi-odds'+SK)||'{}'));}catch(e){OF={...ODEF};}
+const saveOF=()=>{try{localStorage.setItem('epi-odds'+SK,JSON.stringify(OF));}catch(e){}};
+let oLast=NaN;
+function oChips(el,items,key,label){
+  el.innerHTML='';
+  items.forEach(v=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.v=String(v);b.textContent=label(v);
+    b.onclick=()=>{const a=OF[key],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);saveOF();drawOdds(oLast);};el.appendChild(b);});
+}
+oChips(document.getElementById('ofCat'),mCats,'cats',v=>v);
+oChips(document.getElementById('ofPack'),mPacks,'packs',v=>money(v));
+document.querySelectorAll('#otbl thead th').forEach(th=>{
+  const b=document.createElement('button');b.type='button';b.className='sortbtn';b.innerHTML=th.innerHTML;th.textContent='';th.appendChild(b);
+  b.onclick=()=>{const k=th.dataset.k;
+    if(OF.sort!==k){OF.sort=k;OF.dir=OSORT[k][0];}
+    else if(OF.dir===OSORT[k][0]){OF.dir=OF.dir==='asc'?'desc':'asc';}
+    else{OF.sort=null;OF.dir=null;}
+    saveOF();drawOdds(oLast);};
+});
+document.getElementById('ofReset').onclick=()=>{OF={...ODEF,cats:[],packs:[]};try{localStorage.removeItem('epi-odds'+SK);}catch(e){}drawOdds(oLast);};
+const p1=x=>x==null?'&mdash;':(x<0.05&&x>0?'&lt;0.1%':x.toFixed(1)+'%');
+function drawOdds(v){
+  oLast=v;
+  const h2=document.querySelector('#oHead2 .sortbtn');
+  document.querySelectorAll('#ofCat .chip').forEach(b=>b.setAttribute('aria-pressed',OF.cats.includes(b.dataset.v)));
+  document.querySelectorAll('#ofPack .chip').forEach(b=>b.setAttribute('aria-pressed',OF.packs.includes(+b.dataset.v)));
+  document.querySelectorAll('#otbl thead th').forEach(th=>{if(th.dataset.k===OF.sort)th.setAttribute('aria-sort',OF.dir==='asc'?'ascending':'descending');else th.removeAttribute('aria-sort');});
+  const fon=OF.cats.length||OF.packs.length||OF.sort;
+  document.getElementById('ofReset').disabled=!fon;
+  document.getElementById('osortnote').innerHTML=OF.sort?`Sorted by ${OSORT[OF.sort][1]}${OF.dir==='asc'?' (low to high)':' (high to low)'} &middot; click again to flip`
+    :'Uses your bankroll (left) &middot; click a column to sort';
+  if(!G){ osum.innerHTML='This table appears after the next hourly update.'; ob.innerHTML=''; return; }
+  if(isNaN(v)||v<25){
+    osum.innerHTML = isNaN(v) ? 'Enter a bankroll on the left to fill this table.' : 'Below one pack &mdash; cheapest is $25 (Starter).';
+    if(h2) h2.innerHTML='Reach 2&times;'; ob.innerHTML=''; document.getElementById('ofCount').textContent=''; return;
+  }
+  const r=nearest(v), i=G.banks.indexOf(r.bank), T=D.T||30000;
+  if(h2) h2.innerHTML='Reach '+money(r.bank*2);
+  let all=D.mach.map(m=>{const c=G.m[m.n]?G.m[m.n][i]:null;
+    return {m, n:m.n, cost:m.cost, p2:c?c[0]:null, k1:c?c[1]:null, md:c?c[2]:null};});
+  const sim=all.filter(x=>x.p2!=null);
+  const top=sim.reduce((a,b)=>(!a||b.p2>a.p2)?b:a,null);
+  sim.forEach(x=>{x.gap=x.p2-top.p2;
+    const p=top.p2/100,q=x.p2/100,se=Math.sqrt(p*(1-p)/T+q*(1-q)/T);
+    x.tie=x!==top&&Math.abs(p-q)<2*se;});
+  const near = r.bank===v ? '' : ` <span class="dim n" style="font-size:13px">(nearest simulated bankroll ${money(r.bank)})</span>`;
+  osum.innerHTML=`<span class="eyebrow">At ${money(v)}${near}</span><br>`+
+    `Best: <b>${nm(top.n)}</b>, <b>${top.p2.toFixed(1)}%</b> to reach ${money(r.bank*2)}`+
+    (r.bank<5000?`, ${p1(top.k1)} to reach $5,000`:'')+`. `+
+    `${sim.length} of ${all.length} machines simulated at this bankroll.`;
+  let list=all.filter(x=>(!OF.cats.length||OF.cats.includes(catOf(x.m)))&&(!OF.packs.length||OF.packs.includes(x.cost)));
+  const k=OF.sort&&OSORT[OF.sort]?OF.sort:'p2', s=OF.sort?(OF.dir==='asc'?1:-1):-1;
+  list=[...list].sort((a,b)=>{
+    const na=a.p2==null, nb=b.p2==null; if(na!==nb) return na?1:-1;      // not simulated: always last
+    if(na) return a.cost-b.cost;
+    const x=a[k], y=b[k];
+    if(x==null||y==null) return (x==null)-(y==null)||b.p2-a.p2;
+    return (typeof x==='string'?x.localeCompare(y,undefined,{numeric:true}):x-y)*s||b.p2-a.p2;});
+  const why=x=>x.cost>r.bank?'can&rsquo;t afford':'not simmed';
+  ob.replaceChildren(...list.map(x=>{
+    const tr=document.createElement('tr');
+    if(x.p2==null){ tr.className='off';
+      tr.innerHTML=`<td style="font-weight:600">${nm(x.n)}</td><td class="n">$${x.cost.toLocaleString()}</td>`+
+        `<td class="n">&mdash;</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td class="n gap">${why(x)}</td>`;
+      return tr; }
+    if(x===top) tr.className='top';
+    tr.innerHTML=`<td style="font-weight:600">${nm(x.n)}</td>`+
+      `<td class="n">$${x.cost.toLocaleString()}</td>`+
+      `<td class="n" style="font-weight:600">${x.p2.toFixed(1)}%</td>`+
+      `<td class="n">${r.bank>=5000?'&mdash;':p1(x.k1)}</td>`+
+      `<td class="n dim">${x.md.toLocaleString()}</td>`+
+      `<td class="n gap">${x===top?'<span class="pickpill">PICK</span>':(x.tie?'<span class="tiemark" style="margin-left:0">TIE</span>':'&minus;'+Math.abs(x.gap).toFixed(1)+' pts')}</td>`;
+    return tr;}));
+  if(!list.length){const tr=document.createElement('tr');tr.innerHTML='<td class="mf-empty" colspan="6">No machines match these filters.</td>';ob.appendChild(tr);}
+  document.getElementById('ofCount').textContent=(OF.cats.length||OF.packs.length)?`Showing ${list.length} of ${all.length} machines`:`${all.length} machines`;
+}
+function render(){
+  const raw=parseInt(String(inp.value).replace(/[^0-9]/g,''),10);
+  drawEpic(raw); drawOdds(raw);
+  if(isNaN(raw)){
+    try{localStorage.removeItem('cc-bank');}catch(e){}
+    ans.style.setProperty('--zc','var(--muted)'); ans.style.setProperty('--zbg','var(--sunk)');
+    ans.innerHTML=`<div class="ans-main"><div class="eyebrow">Start here</div>`+
+      `<div class="ans-pick" style="color:var(--muted)">Enter a bankroll</div>`+
+      `<p class="ans-why">Type it above or tap a preset. The best machine changes a lot with bankroll.</p></div><div></div>`;
+    drawPlay(null); hl(null); return;
+  }
+  const v=raw;
+  try{localStorage.setItem('cc-bank',String(v));}catch(e){}
+  if(v<25){
+    ans.style.setProperty('--zc','var(--muted)'); ans.style.setProperty('--zbg','var(--sunk)');
+    ans.innerHTML=`<div class="ans-main"><div class="ans-pick" style="color:var(--muted)">Below one pack</div>`+
+      `<p class="ans-why">Cheapest pack: $25 (Starter).</p></div><div></div>`;
+    drawPlay(null); hl(null); return;
+  }
+  const r=nearest(v);
+  const zk=zoneOf(r);
+  ans.style.setProperty('--zc',`var(--${zk})`); ans.style.setProperty('--zbg',`var(--${zk}-bg)`);
+  const near = r.bank===v ? '' : ` &nbsp;<span class="dim n" style="font-size:13px">nearest row ${money(r.bank)}</span>`;
+  const hasAlt = r.second && r.second !== '—';
+  const alt = hasAlt
+    ? `<div class="ans-alt">`+
+        `<span class="alt-lab${r.tie?' is-tie':''}">${r.tie?'Tied with':'Runner-up'}</span>`+
+        `<span class="alt-nm">${nmLink(r.second)}</span>`+
+        `<span class="alt-p">${r.p2b.toFixed(2)}%</span>`+
+      `</div>`
+    : '';
+  const why = r.tie
+    ? `Within sim noise &rarr; interchangeable. Take whichever has stock.`
+    : `Ahead by ${(r.p2-r.p2b).toFixed(2)} pts (outside noise).`;
+  ans.innerHTML=
+    `<div class="ans-main">`+
+      `<div class="eyebrow">At ${money(v)}, play${near}</div>`+
+      `<div class="ans-pick">${nm(r.best)}</div>`+
+      goBtn(r.best)+
+      alt+
+      `<p class="ans-why">${why}${r.bank<=3000?` Longest session: <b>${nm(r.lng)}</b> (${r.lngmd} packs median) &mdash; to sit, not climb.`:''}</p>`+
+    `</div>`+
+    `<div class="ans-stats">`+
+      `<div class="stat"><b>${r.p2.toFixed(1)}%</b><span>reach ${money(r.bank*2)}</span></div>`+
+      (r.bank<5000?`<div class="stat"><b>${r.k1.toFixed(1)}%</b><span>reach $5,000</span></div>`:"")+
+      `<div class="stat"><b>${r.md}</b><span>median packs</span></div>`+
+      `<div class="stat"><span class="zbadge">${ZN()[zk]}</span></div>`+
+    `</div>`;
+  drawPlay(r, zk);
+  hl(r.bank);
+}
+function hl(bank){
+  document.querySelectorAll('#tbl tbody tr').forEach(tr=>{
+    tr.classList.toggle('hi', bank!==null && +tr.dataset.bank===bank);
+  });
+}
+function redraw(){
+  drawZones(); drawTable(); render();
+}
+inp.addEventListener('input',render);
+try{const s=localStorage.getItem('cc-bank'); if(s) inp.value=s;}catch(e){}
+redraw();
+
+(function(){
+  const box=document.getElementById('updated'); if(!box) return;
+  const t=Date.parse(box.dataset.t), ago=document.getElementById('upAgo'), sub=document.getElementById('upSub');
+  if(isNaN(t)) return;
+  const when=new Date(t).toLocaleString('en-US',{timeZone:'America/Los_Angeles',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PT';
+  function tick(){
+    const h=(Date.now()-t)/3.6e6; let s;
+    if(h<1) s=Math.max(1,Math.round(h*60))+' min ago';
+    else if(h<48){ const r=Math.round(h); s=r+(r===1?' hour ago':' hours ago'); }
+    else s=Math.round(h/24)+' days ago';
+    ago.textContent=s;
+    box.classList.toggle('old',h>=3&&h<12); box.classList.toggle('stale',h>=12);
+    sub.textContent = 'Pulled '+when+'. '+(h>=12
+      ? 'Out of date \u2014 pools change by the hour, use with care.'
+      : h>=3 ? 'Missed a few updates; the next one should come within the hour.'
+      : 'Updates every hour.');
+  }
+  tick(); setInterval(tick,60000);
+  try{ localStorage.removeItem('cc-ref-hidden'); }catch(e){}   // clear the old 'hide' flag; the card is always shown
+
+  // ---- auto-refresh: when a newer update is published, load it by itself ----
+  // Every few minutes (and when you come back to the tab) it peeks at the small open-data file
+  // the same update publishes. If that's newer than this page, the page reloads in place: your
+  // bankroll, tab and filters are already remembered, and the scroll position is kept too.
+  // It waits while you're typing, and while the tab is in the background.
+  const SS='epi-autorefresh';
+  try{ // just reloaded by this: tidy the address bar and go back to where you were
+    const st=JSON.parse(sessionStorage.getItem(SS)||'null');
+    if(/[?&]r=\d/.test(location.search)) history.replaceState(null,'',location.pathname+location.hash);
+    if(st&&Date.now()-st.at<15000){ sessionStorage.removeItem(SS);
+      const go=()=>scrollTo(0,st.y||0);
+      addEventListener('pagereveal',go,{once:true}); // before the first frame, so the fade lands on the same spot
+      addEventListener('load',()=>setTimeout(go,60)); setTimeout(go,400); }
+  }catch(e){}
+  let newer=null, busy=false;
+  const typing=()=>{const a=document.activeElement;return a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);};
+  function apply(){
+    if(!newer||document.hidden||typing()) return;
+    // the same version already tried once and still not served (GitHub's cache lagging): wait 10 min
+    try{const st=JSON.parse(localStorage.getItem(SS+'-tried')||'null');
+      if(st&&st.v===newer&&Date.now()-st.at<600000) return;
+      localStorage.setItem(SS+'-tried',JSON.stringify({v:newer,at:Date.now()}));}catch(e){}
+    sub.textContent='New data published \u2014 updating\u2026';
+    try{sessionStorage.setItem(SS,JSON.stringify({y:scrollY,at:Date.now()}));}catch(e){}
+    location.replace(location.pathname+'?r='+Date.now()+location.hash);
+  }
+  async function check(){
+    if(busy||document.hidden) return; busy=true;
+    try{
+      const r=await fetch('data/coinbase.json?v='+Date.now(),{cache:'no-store'});
+      if(r.ok){const j=await r.json(), g=Date.parse(j.generatedAt);
+        if(g>t+1000) {newer=j.generatedAt; apply();}}
+    }catch(e){} finally{busy=false;}
+  }
+  window.epiCheck=check;
+  document.querySelectorAll('.sites a:not([aria-current])').forEach(a=>a.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.button) return;   // new tab: plain link
+    e.preventDefault();
+    try{sessionStorage.setItem(SS,JSON.stringify({y:scrollY,at:Date.now()}));}catch(x){}
+    location.href=a.getAttribute('href')+location.hash;
+  }));
+  setTimeout(check,20000); setInterval(check,5*60000);
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden){ if(newer) apply(); else check(); }});
+  document.addEventListener('focusout',()=>setTimeout(apply,1500));
+})();
+
+(function(){
+  const tabs=[...document.querySelectorAll('.tab')], ids=tabs.map(t=>t.dataset.tab);
+  const bar=document.querySelector('.toc');
+  const DEFAULT='table';
+  let current=DEFAULT;
+  const narrow=()=>window.matchMedia('(max-width:1100px)').matches;
+  function show(id, focus){
+    // What to play / bands / changes live outside the tabs now (left panel and top strip)
+    if(id==='changes'){ const d=document.getElementById('changes'); d.open=true; d.scrollIntoView({block:'start'}); id=current; }
+    else if(id==='pick'||id==='bands'){ if(narrow()) document.getElementById(id==='bands'?'bands':'pickpane').scrollIntoView({block:'start'}); id=current; }
+    if(id==='defs') id='machines';   // old link: definitions now sit with each table
+    if(!ids.includes(id)) id=DEFAULT;
+    current=id;
+    tabs.forEach(t=>{const on=t.dataset.tab===id; t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1; if(on&&focus) t.focus();});
+    ids.forEach(i=>{document.getElementById(i).hidden=(i!==id);});
+    const active=tabs[ids.indexOf(id)], strip=active.parentElement;   // scroll the tab strip sideways only, never the page
+    strip.scrollLeft += active.getBoundingClientRect().left - strip.getBoundingClientRect().left - (strip.clientWidth - active.offsetWidth)/2;
+    if(bar.getBoundingClientRect().top<0) window.scrollTo({top:bar.getBoundingClientRect().top+window.scrollY});
+    try{history.replaceState(null,'',id===DEFAULT?location.pathname+location.search:'#'+id);}catch(e){}
+  }
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>show(t.dataset.tab));
+    t.addEventListener('keydown',e=>{
+      let j=null;
+      if(e.key==='ArrowRight') j=(i+1)%tabs.length; else if(e.key==='ArrowLeft') j=(i-1+tabs.length)%tabs.length;
+      else if(e.key==='Home') j=0; else if(e.key==='End') j=tabs.length-1;
+      if(j!==null){e.preventDefault(); show(ids[j],true);}
+    });
+  });
+  window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+  show(location.hash.slice(1)||DEFAULT);
+})();
+
+(function(){   // column key <-> table column highlight
+  [['#epics','etbl'],['#odds','otbl'],['#table','tbl'],['#machines','mtbl']].forEach(([sec,tid])=>{
+    const s=document.querySelector(sec), t=document.getElementById(tid); if(!s||!t) return;
+    const norm=x=>x.textContent.replace(/\s+/g,' ').trim().toLowerCase();
+    const heads=[...t.querySelectorAll('thead th')].map(th=>th.dataset.term?th.dataset.term.replace(/&times;/g,'\u00d7').toLowerCase():norm(th));
+    const terms=[...s.querySelectorAll('.term')];
+    const pill={'tie':'.tiemark','thin tier':'.thinpill'};
+    function on(term, yes){
+      const k=norm(term.querySelector('dt')), i=heads.indexOf(k);
+      term.classList.toggle('on',yes);
+      if(i>=0) t.querySelectorAll('tr').forEach(r=>{const c=r.children[i]; if(c&&r.children.length===heads.length) c.classList.toggle('colhl',yes);});
+      else if(pill[k]) t.querySelectorAll(pill[k]).forEach(p=>p.classList.toggle('pop',yes));
+    }
+    let pinned=null;
+    terms.forEach(term=>{
+      term.tabIndex=0;
+      term.addEventListener('mouseenter',()=>{ if(pinned&&pinned!==term) on(pinned,false); on(term,true); });
+      term.addEventListener('mouseleave',()=>{ if(pinned!==term) on(term,false); });
+      term.addEventListener('focus',()=>on(term,true));
+      term.addEventListener('blur',()=>{ if(pinned!==term) on(term,false); });
+      term.addEventListener('click',()=>{   // tap to pin on phones; tap again to clear
+        if(pinned===term){ on(term,false); pinned=null; return; }
+        if(pinned) on(pinned,false); pinned=term; on(term,true);
+      });
+    });
+    t.querySelectorAll('thead th').forEach((th,i)=>{
+      const term=terms.find(x=>norm(x.querySelector('dt'))===heads[i]); if(!term) return;
+      th.addEventListener('mouseenter',()=>on(term,true));
+      th.addEventListener('mouseleave',()=>{ if(pinned!==term) on(term,false); });
+    });
+  });
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "864249d2378c47bcb02c3be50dc1a919"}'></script><!-- End Cloudflare Web Analytics -->
+<div id="epi-end" hidden></div>
+</body></html>
