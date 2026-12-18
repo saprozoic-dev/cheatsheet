@@ -1,6 +1,7 @@
 name: Update Epicenter
 
-# Every hour: pull Holoscope (Knut's Gap Tracker, v1 API), re-run the sims, rebuild the page.
+# Every hour: pull Holoscope (Knut's Gap Tracker, v1 API), re-run the sims, rebuild the pages:
+# index.html (Collector Crypt's own machines) and coinbase.html (Coinbase Collect packs).
 # Runs at 13 minutes past each hour (GitHub's busiest moment is :00). GitHub may
 # start scheduled runs a few minutes late; that's normal.
 on:
@@ -46,6 +47,20 @@ jobs:
           cd build && sh run_all.sh pull.json ../state/prev_state.json
           cat merge.log | tail -n 3 || true
 
+      # Coinbase Collect packs (Holoscope "Omni Pokemon"). If this part fails, the main
+      # page still publishes; the Coinbase page just keeps its last version.
+      - name: Coinbase page
+        id: coinbase
+        continue-on-error: true
+        env:
+          GAP_API_KEY: ${{ secrets.GAP_API_KEY }}
+          EPI_SITE: coinbase
+        run: |
+          mkdir -p build_cb && cp sim/* build_cb/
+          cd build_cb && python3 pull.py pull.json
+          sh run_all.sh pull.json ../state/prev_state_coinbase.json
+          tail -n 3 merge.log || true
+
       - name: Publish
         run: |
           mkdir -p state
@@ -54,9 +69,17 @@ jobs:
           cp build/pull.json state/last_pull.json
           mkdir -p data
           cp build/epicenter.json data/epicenter.json
+          if [ "${{ steps.coinbase.outcome }}" = "success" ]; then
+            cp build_cb/bankroll-table.html coinbase.html
+            cp build_cb/new_state.json state/prev_state_coinbase.json
+            cp build_cb/pull.json state/last_pull_coinbase.json
+            cp build_cb/epicenter.json data/coinbase.json
+          fi
           git config user.name "epicenter-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html state/ data/
+          if [ -f coinbase.html ]; then git add coinbase.html; fi
           git diff --cached --quiet && echo "nothing changed" && exit 0
           git commit -m "Auto update $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase origin main   # in case files were uploaded while this ran
           git push
