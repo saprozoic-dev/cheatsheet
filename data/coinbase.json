@@ -1,7 +1,7 @@
 {
  "schema": "epicenter/1",
- "generatedAt": "2026-12-19T13:56:59.526Z",
- "generatedAtPT": "Dec 19, 5:56 am PT",
+ "generatedAt": "2026-12-19T14:50:25.872Z",
+ "generatedAtPT": "Dec 19, 6:50 am PT",
  "platform": "Coinbase Collect",
  "about": "Which Coinbase Collect pack gives a bankroll the best chance to double before it runs out, from 30,000 simulated sessions per bankroll, selling every card back instantly. Every machine loses money on average; this only ranks them against each other. Not financial advice.",
  "site": "https://epicenter.saprozoic.dev/coinbase",
@@ -26,6 +26,16 @@
  },
  "machines": [
   {
+   "code": "eopoke_500",
+   "name": "Coinbase $500",
+   "packPriceUsd": 500,
+   "buybackPct": 94.0,
+   "sustainPct": 94.17,
+   "floorLossUsd": 165.12,
+   "stepUpUsd": 75.18,
+   "hitSizeUsd": 2093
+  },
+  {
    "code": "eopoke_1000",
    "name": "Coinbase $1000",
    "packPriceUsd": 1000,
@@ -36,44 +46,44 @@
    "hitSizeUsd": 4301
   },
   {
-   "code": "eopoke_500",
-   "name": "Coinbase $500",
-   "packPriceUsd": 500,
-   "buybackPct": 94.0,
-   "sustainPct": 94.12,
-   "floorLossUsd": 165.16,
-   "stepUpUsd": 73.97,
-   "hitSizeUsd": 2093
-  },
-  {
-   "code": "eopoke_100",
-   "name": "Coinbase $100",
-   "packPriceUsd": 100,
+   "code": "eopoke_25",
+   "name": "Coinbase $25",
+   "packPriceUsd": 25,
    "buybackPct": 94.0,
    "sustainPct": 94.09,
-   "floorLossUsd": 34.47,
-   "stepUpUsd": 19.03,
-   "hitSizeUsd": 423
+   "floorLossUsd": 9.34,
+   "stepUpUsd": 6.61,
+   "hitSizeUsd": 109
+  },
+  {
+   "code": "eopoke_250",
+   "name": "Coinbase $250",
+   "packPriceUsd": 250,
+   "buybackPct": 94.0,
+   "sustainPct": 94.05,
+   "floorLossUsd": 93.39,
+   "stepUpUsd": 86.68,
+   "hitSizeUsd": 1007
   },
   {
    "code": "eopoke_50",
    "name": "Coinbase $50",
    "packPriceUsd": 50,
    "buybackPct": 94.0,
-   "sustainPct": 94.03,
-   "floorLossUsd": 18.66,
-   "stepUpUsd": 17.19,
-   "hitSizeUsd": 201
+   "sustainPct": 94.04,
+   "floorLossUsd": 18.65,
+   "stepUpUsd": 17.15,
+   "hitSizeUsd": 202
   },
   {
-   "code": "eopoke_25",
-   "name": "Coinbase $25",
-   "packPriceUsd": 25,
+   "code": "eopoke_100",
+   "name": "Coinbase $100",
+   "packPriceUsd": 100,
    "buybackPct": 94.0,
-   "sustainPct": 94.01,
-   "floorLossUsd": 9.36,
-   "stepUpUsd": 6.6,
-   "hitSizeUsd": 109
+   "sustainPct": 94.04,
+   "floorLossUsd": 34.5,
+   "stepUpUsd": 18.92,
+   "hitSizeUsd": 423
   },
   {
    "code": "eopoke_5000",
@@ -84,16 +94,6 @@
    "floorLossUsd": 2067.78,
    "stepUpUsd": 1461.29,
    "hitSizeUsd": 24168
-  },
-  {
-   "code": "eopoke_250",
-   "name": "Coinbase $250",
-   "packPriceUsd": 250,
-   "buybackPct": 94.0,
-   "sustainPct": 93.99,
-   "floorLossUsd": 93.45,
-   "stepUpUsd": 86.25,
-   "hitSizeUsd": 1006
   },
   {
    "code": "eopoke_2500",
@@ -112,7 +112,7 @@
    "best": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 7.34,
+    "chanceToDoublePct": 7.31,
     "medianPacks": 1
    },
    "runnerUp": null,
@@ -129,13 +129,13 @@
    "best": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 16.02,
+    "chanceToDoublePct": 16.16,
     "medianPacks": 5
    },
    "runnerUp": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 8.22
+    "chanceToDoublePct": 8.06
    },
    "tie": false,
    "chanceToReach5000Pct": 0.0,
@@ -150,7 +150,7 @@
    "best": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 19.72,
+    "chanceToDoublePct": 19.73,
     "medianPacks": 18
    },
    "runnerUp": {
@@ -171,13 +171,13 @@
    "best": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 21.15,
+    "chanceToDoublePct": 21.18,
     "medianPacks": 35
    },
    "runnerUp": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 16.96
+    "chanceToDoublePct": 16.87
    },
    "tie": false,
    "chanceToReach5000Pct": 0.0,
@@ -192,13 +192,13 @@
    "best": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 20.75,
+    "chanceToDoublePct": 21.27,
     "medianPacks": 55
    },
    "runnerUp": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 18.91
+    "chanceToDoublePct": 18.76
    },
    "tie": false,
    "chanceToReach5000Pct": 0.0,
@@ -213,20 +213,20 @@
    "best": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 20.89,
+    "chanceToDoublePct": 20.57,
     "medianPacks": 27
    },
    "runnerUp": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 19.57
+    "chanceToDoublePct": 19.73
    },
    "tie": false,
    "chanceToReach5000Pct": 0.09,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 77
+    "medianPacks": 78
    }
   },
   {
@@ -234,20 +234,20 @@
    "best": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 21.61,
-    "medianPacks": 36
+    "chanceToDoublePct": 21.6,
+    "medianPacks": 35
    },
    "runnerUp": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "chanceToDoublePct": 17.84
+    "chanceToDoublePct": 18.3
    },
    "tie": false,
-   "chanceToReach5000Pct": 0.1,
+   "chanceToReach5000Pct": 0.09,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 101
+    "medianPacks": 102
    }
   },
   {
@@ -255,20 +255,20 @@
    "best": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 21.91,
-    "medianPacks": 45
+    "chanceToDoublePct": 21.99,
+    "medianPacks": 46
    },
    "runnerUp": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 17.94
+    "chanceToDoublePct": 18.0
    },
    "tie": false,
    "chanceToReach5000Pct": 0.12,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 126
+    "medianPacks": 128
    }
   },
   {
@@ -276,16 +276,16 @@
    "best": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 21.67,
-    "medianPacks": 56
+    "chanceToDoublePct": 21.86,
+    "medianPacks": 55
    },
    "runnerUp": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 18.66
+    "chanceToDoublePct": 18.73
    },
    "tie": false,
-   "chanceToReach5000Pct": 0.12,
+   "chanceToReach5000Pct": 0.15,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
@@ -297,20 +297,20 @@
    "best": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 20.98,
+    "chanceToDoublePct": 20.86,
     "medianPacks": 67
    },
    "runnerUp": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 19.69
+    "chanceToDoublePct": 19.4
    },
    "tie": false,
-   "chanceToReach5000Pct": 0.16,
+   "chanceToReach5000Pct": 0.13,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 180
+    "medianPacks": 181
    }
   },
   {
@@ -318,20 +318,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 20.3,
+    "chanceToDoublePct": 20.29,
     "medianPacks": 26
    },
    "runnerUp": {
     "code": "eopoke_50",
     "name": "Coinbase $50",
-    "chanceToDoublePct": 20.02
+    "chanceToDoublePct": 20.12
    },
    "tie": true,
-   "chanceToReach5000Pct": 0.62,
+   "chanceToReach5000Pct": 0.63,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 207
+    "medianPacks": 209
    }
   },
   {
@@ -339,20 +339,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 21.35,
+    "chanceToDoublePct": 21.23,
     "medianPacks": 35
    },
    "runnerUp": {
-    "code": "eopoke_250",
-    "name": "Coinbase $250",
-    "chanceToDoublePct": 17.8
+    "code": "eopoke_50",
+    "name": "Coinbase $50",
+    "chanceToDoublePct": 18.09
    },
    "tie": false,
-   "chanceToReach5000Pct": 0.79,
+   "chanceToReach5000Pct": 0.78,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 263
+    "medianPacks": 266
    }
   },
   {
@@ -360,20 +360,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 21.79,
+    "chanceToDoublePct": 21.75,
     "medianPacks": 45
    },
    "runnerUp": {
     "code": "eopoke_250",
     "name": "Coinbase $250",
-    "chanceToDoublePct": 17.96
+    "chanceToDoublePct": 18.24
    },
    "tie": false,
-   "chanceToReach5000Pct": 1.06,
+   "chanceToReach5000Pct": 0.96,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 324
+    "medianPacks": 326
    }
   },
   {
@@ -381,20 +381,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 21.75,
+    "chanceToDoublePct": 21.64,
     "medianPacks": 55
    },
    "runnerUp": {
     "code": "eopoke_250",
     "name": "Coinbase $250",
-    "chanceToDoublePct": 17.31
+    "chanceToDoublePct": 17.72
    },
    "tie": false,
-   "chanceToReach5000Pct": 1.25,
+   "chanceToReach5000Pct": 1.14,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 381
+    "medianPacks": 386
    }
   },
   {
@@ -402,20 +402,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 21.21,
-    "medianPacks": 66
+    "chanceToDoublePct": 20.87,
+    "medianPacks": 65
    },
    "runnerUp": {
     "code": "eopoke_250",
     "name": "Coinbase $250",
-    "chanceToDoublePct": 16.45
+    "chanceToDoublePct": 16.83
    },
    "tie": false,
-   "chanceToReach5000Pct": 1.45,
+   "chanceToReach5000Pct": 1.39,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 445
+    "medianPacks": 446
    }
   },
   {
@@ -423,20 +423,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 20.46,
-    "medianPacks": 78
+    "chanceToDoublePct": 20.19,
+    "medianPacks": 77
    },
    "runnerUp": {
     "code": "eopoke_250",
     "name": "Coinbase $250",
-    "chanceToDoublePct": 15.56
+    "chanceToDoublePct": 15.79
    },
    "tie": false,
-   "chanceToReach5000Pct": 1.68,
+   "chanceToReach5000Pct": 1.61,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 506
+    "medianPacks": 509
    }
   },
   {
@@ -444,20 +444,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 19.37,
-    "medianPacks": 90
+    "chanceToDoublePct": 19.42,
+    "medianPacks": 89
    },
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 15.03
+    "chanceToDoublePct": 14.9
    },
    "tie": false,
-   "chanceToReach5000Pct": 1.91,
+   "chanceToReach5000Pct": 1.8,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 568
+    "medianPacks": 571
    }
   },
   {
@@ -465,20 +465,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 18.32,
+    "chanceToDoublePct": 18.29,
     "medianPacks": 102
    },
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 15.58
+    "chanceToDoublePct": 15.32
    },
    "tie": false,
-   "chanceToReach5000Pct": 2.23,
+   "chanceToReach5000Pct": 2.25,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 630
+    "medianPacks": 638
    }
   },
   {
@@ -486,20 +486,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 17.36,
+    "chanceToDoublePct": 17.33,
     "medianPacks": 115
    },
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 15.9
+    "chanceToDoublePct": 16.05
    },
    "tie": false,
-   "chanceToReach5000Pct": 2.57,
+   "chanceToReach5000Pct": 2.5,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 690
+    "medianPacks": 700
    }
   },
   {
@@ -507,20 +507,20 @@
    "best": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 16.37,
-    "medianPacks": 128
+    "chanceToDoublePct": 16.19,
+    "medianPacks": 127
    },
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 16.3
+    "chanceToDoublePct": 16.16
    },
    "tie": true,
-   "chanceToReach5000Pct": 2.8,
+   "chanceToReach5000Pct": 2.87,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 758
+    "medianPacks": 768
    }
   },
   {
@@ -528,7 +528,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 16.75,
+    "chanceToDoublePct": 16.86,
     "medianPacks": 11
    },
    "runnerUp": {
@@ -537,11 +537,11 @@
     "chanceToDoublePct": 15.19
    },
    "tie": false,
-   "chanceToReach5000Pct": 9.14,
+   "chanceToReach5000Pct": 9.22,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 822
+    "medianPacks": 831
    }
   },
   {
@@ -549,20 +549,20 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 17.08,
+    "chanceToDoublePct": 17.27,
     "medianPacks": 12
    },
    "runnerUp": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 14.56
+    "chanceToDoublePct": 14.45
    },
    "tie": false,
-   "chanceToReach5000Pct": 9.85,
+   "chanceToReach5000Pct": 10.08,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 883
+    "medianPacks": 894
    }
   },
   {
@@ -570,20 +570,20 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 17.43,
+    "chanceToDoublePct": 17.78,
     "medianPacks": 14
    },
    "runnerUp": {
     "code": "eopoke_100",
     "name": "Coinbase $100",
-    "chanceToDoublePct": 13.73
+    "chanceToDoublePct": 13.57
    },
    "tie": false,
-   "chanceToReach5000Pct": 10.77,
+   "chanceToReach5000Pct": 11.1,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 947
+    "medianPacks": 956
    }
   },
   {
@@ -591,7 +591,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 17.73,
+    "chanceToDoublePct": 18.06,
     "medianPacks": 15
    },
    "runnerUp": {
@@ -600,11 +600,11 @@
     "chanceToDoublePct": 14.09
    },
    "tie": false,
-   "chanceToReach5000Pct": 11.92,
+   "chanceToReach5000Pct": 12.1,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1015
+    "medianPacks": 1022
    }
   },
   {
@@ -612,7 +612,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 17.99,
+    "chanceToDoublePct": 18.19,
     "medianPacks": 17
    },
    "runnerUp": {
@@ -621,11 +621,11 @@
     "chanceToDoublePct": 14.78
    },
    "tie": false,
-   "chanceToReach5000Pct": 12.95,
+   "chanceToReach5000Pct": 13.05,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1080
+    "medianPacks": 1090
    }
   },
   {
@@ -633,7 +633,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 18.25,
+    "chanceToDoublePct": 18.34,
     "medianPacks": 18
    },
    "runnerUp": {
@@ -642,11 +642,11 @@
     "chanceToDoublePct": 15.19
    },
    "tie": false,
-   "chanceToReach5000Pct": 13.99,
+   "chanceToReach5000Pct": 14.12,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1144
+    "medianPacks": 1158
    }
   },
   {
@@ -654,7 +654,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 18.67,
+    "chanceToDoublePct": 18.76,
     "medianPacks": 20
    },
    "runnerUp": {
@@ -663,11 +663,11 @@
     "chanceToDoublePct": 15.72
    },
    "tie": false,
-   "chanceToReach5000Pct": 14.97,
+   "chanceToReach5000Pct": 14.91,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1206
+    "medianPacks": 1228
    }
   },
   {
@@ -675,7 +675,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 18.83,
+    "chanceToDoublePct": 18.73,
     "medianPacks": 22
    },
    "runnerUp": {
@@ -684,11 +684,11 @@
     "chanceToDoublePct": 16.29
    },
    "tie": false,
-   "chanceToReach5000Pct": 15.95,
+   "chanceToReach5000Pct": 15.88,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1272
+    "medianPacks": 1285
    }
   },
   {
@@ -696,7 +696,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 18.87,
+    "chanceToDoublePct": 19.0,
     "medianPacks": 23
    },
    "runnerUp": {
@@ -705,11 +705,11 @@
     "chanceToDoublePct": 16.48
    },
    "tie": false,
-   "chanceToReach5000Pct": 16.96,
+   "chanceToReach5000Pct": 17.01,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1337
+    "medianPacks": 1352
    }
   },
   {
@@ -717,7 +717,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 18.92,
+    "chanceToDoublePct": 19.23,
     "medianPacks": 25
    },
    "runnerUp": {
@@ -726,11 +726,11 @@
     "chanceToDoublePct": 16.92
    },
    "tie": false,
-   "chanceToReach5000Pct": 17.88,
+   "chanceToReach5000Pct": 18.27,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1401
+    "medianPacks": 1420
    }
   },
   {
@@ -738,7 +738,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.25,
+    "chanceToDoublePct": 19.24,
     "medianPacks": 27
    },
    "runnerUp": {
@@ -747,11 +747,11 @@
     "chanceToDoublePct": 16.82
    },
    "tie": false,
-   "chanceToReach5000Pct": 19.25,
+   "chanceToReach5000Pct": 19.24,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1465
+    "medianPacks": 1485
    }
   },
   {
@@ -759,8 +759,8 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.3,
-    "medianPacks": 28
+    "chanceToDoublePct": 19.15,
+    "medianPacks": 29
    },
    "runnerUp": {
     "code": "eopoke_1000",
@@ -768,11 +768,11 @@
     "chanceToDoublePct": 17.05
    },
    "tie": false,
-   "chanceToReach5000Pct": 20.31,
+   "chanceToReach5000Pct": 20.23,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1534
+    "medianPacks": 1557
    }
   },
   {
@@ -780,7 +780,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.29,
+    "chanceToDoublePct": 19.61,
     "medianPacks": 30
    },
    "runnerUp": {
@@ -789,11 +789,11 @@
     "chanceToDoublePct": 17.32
    },
    "tie": false,
-   "chanceToReach5000Pct": 21.41,
+   "chanceToReach5000Pct": 21.62,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1600
+    "medianPacks": 1617
    }
   },
   {
@@ -801,7 +801,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.35,
+    "chanceToDoublePct": 19.5,
     "medianPacks": 32
    },
    "runnerUp": {
@@ -810,11 +810,11 @@
     "chanceToDoublePct": 17.57
    },
    "tie": false,
-   "chanceToReach5000Pct": 22.74,
+   "chanceToReach5000Pct": 22.66,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1668
+    "medianPacks": 1687
    }
   },
   {
@@ -822,7 +822,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.46,
+    "chanceToDoublePct": 19.49,
     "medianPacks": 34
    },
    "runnerUp": {
@@ -831,11 +831,11 @@
     "chanceToDoublePct": 17.9
    },
    "tie": false,
-   "chanceToReach5000Pct": 23.94,
+   "chanceToReach5000Pct": 23.95,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1730
+    "medianPacks": 1752
    }
   },
   {
@@ -843,7 +843,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.36,
+    "chanceToDoublePct": 19.41,
     "medianPacks": 36
    },
    "runnerUp": {
@@ -852,11 +852,11 @@
     "chanceToDoublePct": 17.9
    },
    "tie": false,
-   "chanceToReach5000Pct": 24.77,
+   "chanceToReach5000Pct": 25.04,
    "longestSession": {
     "code": "eopoke_25",
     "name": "Coinbase $25",
-    "medianPacks": 1795
+    "medianPacks": 1817
    }
   },
   {
@@ -864,7 +864,7 @@
    "best": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 19.45,
+    "chanceToDoublePct": 19.41,
     "medianPacks": 36
    },
    "runnerUp": {
@@ -873,23 +873,23 @@
     "chanceToDoublePct": 18.58
    },
    "tie": false,
-   "chanceToReach5000Pct": 31.58
+   "chanceToReach5000Pct": 31.89
   },
   {
    "bankrollUsd": 4000,
    "best": {
-    "code": "eopoke_500",
-    "name": "Coinbase $500",
-    "chanceToDoublePct": 19.09,
-    "medianPacks": 44
-   },
-   "runnerUp": {
     "code": "eopoke_1000",
     "name": "Coinbase $1000",
-    "chanceToDoublePct": 19.09
+    "chanceToDoublePct": 19.09,
+    "medianPacks": 14
+   },
+   "runnerUp": {
+    "code": "eopoke_500",
+    "name": "Coinbase $500",
+    "chanceToDoublePct": 19.03
    },
    "tie": true,
-   "chanceToReach5000Pct": 40.47
+   "chanceToReach5000Pct": 36.93
   },
   {
    "bankrollUsd": 4500,
@@ -918,7 +918,7 @@
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 18.41
+    "chanceToDoublePct": 18.65
    },
    "tie": false
   },
@@ -948,7 +948,7 @@
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 15.99
+    "chanceToDoublePct": 16.14
    },
    "tie": false
   },
@@ -963,7 +963,7 @@
    "runnerUp": {
     "code": "eopoke_500",
     "name": "Coinbase $500",
-    "chanceToDoublePct": 14.77
+    "chanceToDoublePct": 14.7
    },
    "tie": false
   },
@@ -1083,42 +1083,42 @@
   "note": "One entry per bankroll in bankrollsUsd; null = not simulated (pack costs more than the bankroll, or above $3,000 the bankroll is over 100 packs). chanceToReach5000Pct is null from $5,000 up.",
   "machines": {
    "eopoke_25": [
-    [7.34, 0.0, 1],
-    [16.02, 0.0, 5],
-    [19.72, 0.0, 18],
-    [21.15, 0.0, 35],
-    [20.75, 0.0, 55],
-    [19.57, 0.0, 77],
-    [17.84, 0.0, 101],
-    [16.67, 0.0, 126],
-    [15.19, 0.0, 153],
-    [13.81, 0.0, 180],
-    [12.59, 0.0, 207],
-    [10.61, 0.0, 263],
-    [8.62, 0.0, 324],
-    [7.01, 0.0, 381],
-    [5.41, 0.0, 445],
-    [4.42, 0.01, 506],
-    [3.49, 0.01, 568],
-    [2.84, 0.01, 630],
-    [2.22, 0.02, 690],
-    [1.83, 0.01, 758],
-    [1.42, 0.02, 822],
-    [1.21, 0.04, 883],
-    [0.92, 0.04, 947],
-    [0.76, 0.03, 1015],
-    [0.6, 0.04, 1080],
-    [0.55, 0.07, 1144],
-    [0.44, 0.08, 1206],
-    [0.34, 0.1, 1272],
-    [0.3, 0.12, 1337],
-    [0.26, 0.18, 1401],
-    [0.16, 0.16, 1465],
-    [0.13, 0.22, 1534],
-    [0.09, 0.29, 1600],
-    [0.09, 0.33, 1668],
-    [0.08, 0.44, 1730],
-    [0.08, 0.54, 1795],
+    [7.31, 0.0, 1],
+    [16.16, 0.0, 5],
+    [19.73, 0.0, 18],
+    [21.18, 0.0, 35],
+    [21.27, 0.0, 55],
+    [19.73, 0.0, 78],
+    [18.3, 0.0, 102],
+    [16.56, 0.0, 128],
+    [15.32, 0.0, 153],
+    [14.1, 0.0, 181],
+    [13.08, 0.01, 209],
+    [10.73, 0.0, 266],
+    [8.89, 0.01, 326],
+    [7.14, 0.0, 386],
+    [5.65, 0.01, 446],
+    [4.5, 0.02, 509],
+    [3.64, 0.0, 571],
+    [2.87, 0.01, 638],
+    [2.3, 0.03, 700],
+    [1.82, 0.02, 768],
+    [1.59, 0.03, 831],
+    [1.27, 0.04, 894],
+    [1.04, 0.04, 956],
+    [0.87, 0.04, 1022],
+    [0.71, 0.06, 1090],
+    [0.55, 0.09, 1158],
+    [0.45, 0.07, 1228],
+    [0.41, 0.12, 1285],
+    [0.27, 0.12, 1352],
+    [0.23, 0.14, 1420],
+    [0.2, 0.2, 1485],
+    [0.16, 0.25, 1557],
+    [0.11, 0.27, 1617],
+    [0.11, 0.37, 1687],
+    [0.07, 0.49, 1752],
+    [0.07, 0.57, 1817],
     null,
     null,
     null,
@@ -1136,45 +1136,45 @@
    ],
    "eopoke_50": [
     null,
-    [8.22, 0.0, 1],
-    [13.98, 0.01, 5],
-    [16.96, 0.05, 11],
-    [18.91, 0.05, 19],
-    [20.89, 0.09, 27],
-    [21.61, 0.1, 36],
-    [21.91, 0.12, 45],
-    [21.67, 0.12, 56],
-    [20.98, 0.16, 67],
-    [20.02, 0.17, 78],
-    [17.78, 0.24, 103],
-    [15.82, 0.29, 129],
-    [14.07, 0.43, 156],
-    [12.2, 0.46, 185],
-    [10.56, 0.51, 213],
-    [9.28, 0.58, 241],
-    [8.16, 0.78, 270],
-    [7.31, 0.85, 300],
-    [6.52, 0.91, 329],
-    [5.9, 1.01, 360],
-    [5.25, 1.13, 389],
-    [4.68, 1.26, 423],
-    [4.17, 1.35, 450],
-    [3.96, 1.56, 484],
-    [3.69, 1.66, 513],
-    [3.51, 1.93, 544],
-    [3.23, 2.02, 577],
-    [3.16, 2.28, 607],
-    [2.85, 2.5, 637],
-    [2.72, 2.72, 667],
-    [2.43, 2.88, 702],
-    [2.34, 3.21, 734],
-    [2.19, 3.49, 765],
-    [2.06, 3.98, 796],
-    [1.83, 4.36, 828],
-    [1.29, 7.54, 978],
-    [0.81, 14.94, 1145],
-    [0.52, 32.63, 1307],
-    [0.32, null, 1470],
+    [8.06, 0.01, 1],
+    [13.98, 0.02, 5],
+    [16.87, 0.03, 11],
+    [18.76, 0.05, 18],
+    [20.57, 0.09, 27],
+    [21.6, 0.09, 35],
+    [21.99, 0.12, 46],
+    [21.86, 0.15, 55],
+    [20.86, 0.13, 67],
+    [20.12, 0.21, 79],
+    [18.09, 0.24, 103],
+    [15.74, 0.35, 129],
+    [13.78, 0.4, 156],
+    [12.29, 0.46, 184],
+    [10.71, 0.51, 213],
+    [9.3, 0.68, 240],
+    [8.23, 0.73, 269],
+    [7.27, 0.83, 299],
+    [6.6, 0.94, 330],
+    [5.82, 0.98, 359],
+    [5.19, 1.14, 388],
+    [4.7, 1.24, 418],
+    [4.35, 1.35, 451],
+    [4.03, 1.53, 482],
+    [3.71, 1.75, 510],
+    [3.51, 1.81, 545],
+    [3.41, 2.07, 577],
+    [3.14, 2.34, 605],
+    [2.88, 2.45, 638],
+    [2.78, 2.78, 669],
+    [2.56, 3.04, 703],
+    [2.4, 3.29, 734],
+    [2.27, 3.57, 765],
+    [2.07, 3.98, 799],
+    [1.9, 4.44, 829],
+    [1.34, 7.79, 974],
+    [0.87, 14.86, 1146],
+    [0.56, 32.49, 1305],
+    [0.32, null, 1473],
     null,
     null,
     null,
@@ -1190,48 +1190,48 @@
     null,
     null,
     [6.63, 0.08, 1],
-    [10.98, 0.13, 2],
-    [14.58, 0.17, 5],
-    [16.23, 0.26, 8],
-    [17.3, 0.37, 11],
-    [17.94, 0.42, 14],
-    [18.66, 0.47, 18],
-    [19.69, 0.54, 22],
-    [20.3, 0.62, 26],
-    [21.35, 0.79, 35],
-    [21.79, 1.06, 45],
-    [21.75, 1.25, 55],
-    [21.21, 1.45, 66],
-    [20.46, 1.68, 78],
-    [19.37, 1.91, 90],
-    [18.32, 2.23, 102],
-    [17.36, 2.57, 115],
-    [16.37, 2.8, 128],
-    [15.19, 3.14, 142],
-    [14.56, 3.58, 155],
-    [13.73, 3.9, 170],
-    [12.89, 4.39, 183],
-    [12.35, 4.78, 196],
-    [11.27, 5.23, 211],
-    [10.66, 5.73, 226],
-    [9.83, 6.28, 240],
-    [9.45, 6.92, 254],
-    [8.82, 7.66, 270],
-    [8.42, 8.42, 284],
-    [7.81, 9.11, 300],
-    [7.58, 10.06, 314],
-    [7.0, 11.02, 331],
-    [6.86, 12.21, 345],
-    [6.49, 13.09, 359],
-    [4.98, 20.19, 412],
-    [3.89, 31.3, 497],
-    [3.41, 47.51, 573],
-    [2.87, null, 651],
-    [1.99, null, 818],
-    [1.38, null, 976],
-    [0.92, null, 1152],
-    [0.51, null, 1315],
-    [0.33, null, 1480],
+    [11.16, 0.11, 2],
+    [14.67, 0.17, 5],
+    [16.24, 0.25, 8],
+    [17.27, 0.31, 11],
+    [18.0, 0.36, 14],
+    [18.73, 0.45, 18],
+    [19.4, 0.56, 22],
+    [20.29, 0.63, 26],
+    [21.23, 0.78, 35],
+    [21.75, 0.96, 45],
+    [21.64, 1.14, 55],
+    [20.87, 1.39, 65],
+    [20.19, 1.61, 77],
+    [19.42, 1.8, 89],
+    [18.29, 2.25, 102],
+    [17.33, 2.5, 115],
+    [16.19, 2.87, 127],
+    [15.19, 3.12, 141],
+    [14.45, 3.45, 154],
+    [13.57, 3.85, 167],
+    [12.86, 4.19, 181],
+    [11.94, 4.6, 196],
+    [11.33, 5.2, 210],
+    [10.64, 5.62, 223],
+    [9.94, 6.31, 238],
+    [9.4, 6.86, 252],
+    [8.89, 7.64, 268],
+    [8.31, 8.31, 283],
+    [7.91, 9.26, 297],
+    [7.38, 9.84, 312],
+    [6.88, 10.68, 327],
+    [6.79, 11.88, 341],
+    [6.33, 13.04, 357],
+    [5.05, 20.09, 410],
+    [4.02, 31.25, 489],
+    [3.35, 46.83, 569],
+    [2.78, null, 649],
+    [1.95, null, 811],
+    [1.28, null, 979],
+    [0.88, null, 1144],
+    [0.51, null, 1305],
+    [0.35, null, 1473],
     null,
     null,
     null,
@@ -1244,51 +1244,51 @@
     null,
     null,
     null,
-    [8.32, 0.21, 1],
-    [8.62, 0.28, 1],
-    [10.31, 0.37, 2],
-    [13.25, 0.52, 3],
-    [14.63, 0.63, 4],
-    [16.03, 0.74, 5],
-    [17.8, 0.92, 7],
-    [17.96, 1.16, 10],
-    [17.31, 1.44, 13],
-    [16.45, 1.67, 16],
-    [15.56, 2.01, 19],
-    [14.62, 2.29, 23],
-    [13.98, 2.6, 26],
-    [12.98, 2.92, 30],
-    [12.27, 3.32, 33],
-    [11.58, 3.68, 37],
-    [10.81, 3.97, 41],
-    [10.34, 4.27, 45],
-    [9.89, 4.59, 49],
-    [9.6, 5.03, 52],
-    [9.12, 5.45, 56],
-    [8.83, 5.87, 61],
-    [8.3, 6.17, 64],
-    [8.26, 6.81, 68],
-    [7.96, 7.22, 72],
-    [7.91, 7.91, 77],
-    [7.83, 8.56, 81],
-    [7.77, 9.17, 85],
-    [7.7, 9.96, 89],
-    [7.58, 10.64, 94],
-    [7.69, 11.49, 98],
-    [7.64, 17.38, 110],
-    [8.31, 26.89, 129],
-    [9.02, 43.49, 148],
-    [9.86, null, 168],
-    [11.4, null, 206],
-    [12.28, null, 246],
-    [12.96, null, 287],
-    [13.88, null, 327],
-    [14.51, null, 368],
-    [14.57, null, 456],
-    [13.52, null, 553],
-    [12.05, null, 653],
-    [10.38, null, 763],
-    [8.41, null, 876]
+    [8.31, 0.22, 1],
+    [8.58, 0.28, 1],
+    [10.45, 0.38, 2],
+    [13.3, 0.52, 3],
+    [14.73, 0.58, 4],
+    [16.12, 0.75, 5],
+    [17.72, 0.98, 7],
+    [18.24, 1.23, 10],
+    [17.72, 1.5, 13],
+    [16.83, 1.62, 16],
+    [15.79, 2.0, 19],
+    [14.69, 2.3, 23],
+    [13.76, 2.67, 26],
+    [13.26, 2.98, 30],
+    [12.33, 3.33, 33],
+    [11.7, 3.57, 37],
+    [11.08, 3.95, 41],
+    [10.55, 4.28, 45],
+    [9.93, 4.73, 49],
+    [9.67, 5.09, 53],
+    [9.08, 5.44, 56],
+    [8.72, 5.9, 60],
+    [8.45, 6.34, 65],
+    [8.24, 6.83, 68],
+    [8.16, 7.44, 72],
+    [7.99, 7.99, 77],
+    [7.84, 8.57, 81],
+    [7.9, 9.38, 85],
+    [7.68, 9.97, 89],
+    [7.7, 10.79, 94],
+    [7.62, 11.61, 98],
+    [7.72, 17.72, 110],
+    [8.37, 27.15, 130],
+    [9.1, 44.18, 149],
+    [9.93, null, 168],
+    [11.45, null, 208],
+    [12.35, null, 247],
+    [13.15, null, 288],
+    [13.98, null, 329],
+    [14.66, null, 371],
+    [14.64, null, 460],
+    [13.58, null, 558],
+    [12.33, null, 656],
+    [10.26, null, 768],
+    [8.66, null, 880]
    ],
    "eopoke_500": [
     null,
@@ -1301,46 +1301,46 @@
     null,
     null,
     null,
-    [6.3, 1.18, 1],
-    [7.46, 1.56, 1],
-    [9.75, 2.31, 2],
-    [11.68, 3.1, 3],
-    [13.14, 3.96, 4],
-    [14.22, 4.74, 5],
-    [15.03, 5.52, 6],
-    [15.58, 6.45, 7],
-    [15.9, 7.36, 8],
-    [16.3, 8.17, 10],
-    [16.75, 9.14, 11],
-    [17.08, 9.85, 12],
-    [17.43, 10.77, 14],
-    [17.73, 11.92, 15],
-    [17.99, 12.95, 17],
-    [18.25, 13.99, 18],
-    [18.67, 14.97, 20],
-    [18.83, 15.95, 22],
-    [18.87, 16.96, 23],
-    [18.92, 17.88, 25],
-    [19.25, 19.25, 27],
-    [19.3, 20.31, 28],
-    [19.29, 21.41, 30],
-    [19.35, 22.74, 32],
-    [19.46, 23.94, 34],
-    [19.36, 24.77, 36],
-    [19.45, 31.58, 36],
-    [19.09, 40.47, 44],
-    [18.94, 50.35, 53],
-    [18.41, null, 62],
-    [17.35, null, 82],
-    [15.99, null, 105],
-    [14.77, null, 128],
-    [13.31, null, 154],
-    [12.01, null, 181],
-    [10.0, null, 236],
-    [8.56, null, 296],
-    [7.2, null, 354],
-    [6.38, null, 415],
-    [5.54, null, 478]
+    [6.35, 1.18, 1],
+    [7.37, 1.58, 1],
+    [9.59, 2.37, 2],
+    [11.72, 3.18, 3],
+    [13.1, 3.83, 4],
+    [14.17, 4.86, 5],
+    [14.9, 5.5, 6],
+    [15.32, 6.54, 7],
+    [16.05, 7.38, 9],
+    [16.16, 8.28, 10],
+    [16.86, 9.22, 11],
+    [17.27, 10.08, 12],
+    [17.78, 11.1, 14],
+    [18.06, 12.1, 15],
+    [18.19, 13.05, 17],
+    [18.34, 14.12, 18],
+    [18.76, 14.91, 20],
+    [18.73, 15.88, 22],
+    [19.0, 17.01, 23],
+    [19.23, 18.27, 25],
+    [19.24, 19.24, 27],
+    [19.15, 20.23, 29],
+    [19.61, 21.62, 30],
+    [19.5, 22.66, 32],
+    [19.49, 23.95, 34],
+    [19.41, 25.04, 36],
+    [19.41, 31.89, 36],
+    [19.03, 40.39, 44],
+    [18.94, 50.61, 53],
+    [18.65, null, 63],
+    [17.35, null, 83],
+    [16.14, null, 105],
+    [14.7, null, 129],
+    [13.4, null, 155],
+    [12.07, null, 183],
+    [10.1, null, 238],
+    [8.32, null, 298],
+    [7.31, null, 358],
+    [6.34, null, 420],
+    [5.72, null, 479]
    ],
    "eopoke_1000": [
     null,
